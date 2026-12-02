@@ -501,6 +501,11 @@ body.in-player::before{background:var(--hero-bg)}
 .g-ex button{justify-self:start}
 .blank{display:inline-block;min-width:5.5em;border-bottom:2px solid var(--accent);color:var(--accent);text-align:center;font-weight:600;line-height:1.2}
 ul.clean{margin:0;padding-left:1.2em;display:grid;gap:4px}
+.cc-core{font-size:1.08rem;font-weight:600;line-height:1.55;margin:0}
+.cc-mine{background:var(--warn-soft);border-radius:var(--radius-sm);padding:10px 14px;font-size:.92rem;line-height:1.6}
+.cc-mine b{display:block;font-size:.78rem;color:var(--warn);margin-bottom:2px}
+.cc-pts{line-height:1.6}
+.cc-index{display:flex;flex-wrap:wrap;gap:6px}
 
 /* word card: one column; word > meaning > labelled sections */
 .wcard{display:grid;gap:16px;padding:24px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);min-width:0}
@@ -2556,9 +2561,10 @@ function viewReview() {
 async function viewNotes(tab) {
   await loadAllDays();
   await loadDiag();
-  const tabs = [['notes', T('Terms', '단어장')], ['notes-wrong', T('Missed items', '오답노트')], ['notes-affix', T('Word parts', '접사 정리')], ['notes-links', T('Resources', '추천 자료')]];
+  const tabs = [['notes', T('Terms', '단어장')], ['notes-wrong', T('Missed items', '오답노트')], ['notes-concepts', T('Concept notes', '헷갈린 개념')], ['notes-affix', T('Word parts', '접사 정리')], ['notes-links', T('Resources', '추천 자료')]];
   const head = `<div class="tabs">${tabs.map(([h, l]) => `<a href="#${h}" ${route() === h ? 'aria-current="page"' : ''}>${esc(l)}</a>`).join('')}</div>`;
   if (tab === 'wrong') return notesWrong(head);
+  if (tab === 'concepts') return notesConcepts(head);
   if (tab === 'affix') return notesAffix(head);
   if (tab === 'links') return notesLinks(head);
   const list = Object.values(S.srs).sort((a, b) => a.id < b.id ? -1 : 1);
@@ -2648,6 +2654,51 @@ function notesAffix(head) {
   const days = Object.values(S.days).sort((a, b) => a.id < b.id ? -1 : 1);
   view().innerHTML = `<div class="stack">${head}${days.map(d => `<section class="card stack"><div class="eyebrow">${T('Module', '')} ${d.day}${T('', '일차')} · ${esc(d.affix?.title || '')}</div>
     ${(d.affix?.items || []).map(it => `<div class="affix-item"><div class="row"><span class="affix-tag ${esc(it.kind || 'suffix')}">${esc(it.affix)}</span><span>${esc(it.meaning)}</span></div><div class="ex-list">${(it.examples || []).map(exHTML).join('')}</div>${compareHTML(it)}</div>`).join('')}</section>`).join('') || '<div class="empty">콘텐츠가 없습니다.</div>'}${footHTML()}</div>`;
+}
+/* Concepts the learner missed or found confusing in Claude sessions (content/concepts.json). Each card links to open site
+   misses of the same type and ends with one check question in a new sentence; the check is self-study only and is not recorded. */
+async function loadConcepts() {
+  if (S.concepts) return S.concepts;
+  try { const r = await fetch('content/concepts.json', {cache: 'no-cache'}); S.concepts = r.ok ? await r.json() : {items: []}; } catch (e) { S.concepts = {items: []}; }
+  return S.concepts;
+}
+async function notesConcepts(head) {
+  const c = await loadConcepts(), items = c.items || [];
+  const openByType = {};
+  Object.values(S.wrong).filter(w => !w.resolved).forEach(w => { const t = String(w.type || '').replace(/^Part 6 · /, ''); openByType[t] = (openByType[t] || 0) + 1; });
+  const tbl = t => t ? `<div class="tbl-wrap"><table><tr>${t.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr>${t.rows.map(r => `<tr>${r.map(x => `<td>${esc(x)}</td>`).join('')}</tr>`).join('')}</table></div>` : '';
+  const card = it => {
+    const n = (it.wrongTypes || []).reduce((a, t) => a + (openByType[t] || 0), 0), q = it.check;
+    return `<section class="card stack" id="cc-${esc(it.id)}">
+      <div class="row">${it.status === 'wrong' ? `<span class="chip bad">${T('Missed', '틀림')}</span>` : `<span class="chip warn">${T('Unclear', '헷갈림')}</span>`}<span class="small muted">${md(it.date)}</span></div>
+      <h2>${esc(it.title)}</h2>
+      <p class="cc-core">${esc(it.core)}</p>
+      ${it.mine ? `<div class="cc-mine"><b>${T('Where it went wrong', '헷갈린 지점')}</b>${esc(it.mine)}</div>` : ''}
+      ${tbl(it.table)}
+      ${(it.points || []).length ? `<ul class="clean cc-pts">${it.points.map(p => `<li>${esc(p)}</li>`).join('')}</ul>` : ''}
+      ${n ? `<p class="small">${T('Open site misses of the same type', '사이트 오답 중 같은 유형 미해결')} <b>${n}</b>${T('', '개')} · <a href="#notes-wrong">${T('Missed items', '오답노트')}</a></p>` : ''}
+      ${q ? `<details class="disc"><summary>${T('Check question', '확인 문제')}</summary><div class="stack" style="margin-top:12px" data-cq="${esc(it.id)}">
+        <div class="q-prompt"><div class="en">${blank(q.q)}</div></div>
+        <div class="opts">${q.options.map((o, j) => `<button class="opt" type="button" data-j="${j}"><b>${'ABCD'[j]}</b><span>${esc(o)}</span></button>`).join('')}</div>
+        <div class="q-explain"></div></div></details>` : ''}
+    </section>`;
+  };
+  view().innerHTML = `<div class="stack">${head}
+    <section class="card stack">${c.intro ? `<p class="small muted">${esc(c.intro)}</p>` : ''}
+      <div class="cc-index">${items.map(it => `<button class="btn sm ghost" type="button" data-jump="${esc(it.id)}">${esc(it.title)}</button>`).join('')}</div>
+    </section>
+    ${items.map(card).join('') || '<div class="empty">아직 정리한 개념이 없습니다.</div>'}${footHTML()}</div>`;
+  view().querySelectorAll('[data-jump]').forEach(b => b.addEventListener('click', () => document.getElementById('cc-' + b.dataset.jump).scrollIntoView({block: 'start', behavior: 'smooth'})));
+  view().querySelectorAll('[data-cq]').forEach(box => {
+    const q = items.find(x => x.id === box.dataset.cq).check;
+    box.querySelectorAll('.opt').forEach(b => b.addEventListener('click', () => {
+      const j = +b.dataset.j, ok = j === q.answer;
+      box.querySelectorAll('.opt').forEach((x, k) => { x.disabled = true; if (k === q.answer) x.classList.add('right'); else if (k === j) x.classList.add('wrong'); });
+      box.querySelector('.q-explain').innerHTML = `<div class="verdict ${ok ? 'ok' : 'bad'}">${ok ? T('Correct', '정답') : T('Incorrect', '오답')} · ${T('Answer', '정답')} (${'ABCD'[q.answer]})</div>
+        <p>${esc(q.why)}</p>
+        ${q.explain ? `<div class="small"><b>${T('Each option', '보기별 오답 원인')}</b><ul class="clean">${q.explain.map((x, k) => `<li><b>(${'ABCD'[k]}) ${esc(q.options[k])}</b>: ${esc(x)}</li>`).join('')}</ul></div>` : ''}`;
+    }));
+  });
 }
 
 const LINKS = [
