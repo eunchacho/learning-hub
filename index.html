@@ -976,7 +976,18 @@ function nextModule() {
   const normals = S.schedule.filter(e => e.type === 'normal');
   return normals.find(e => !modDone(e.day) && available(e.day)) || normals.find(e => !modDone(e.day)) || normals[normals.length - 1];
 }
-function behindCount() { return S.schedule.filter(e => e.type === 'normal' && e.date < S.today && !modDone(e.day)).length; }
+/* 26-12-04: modules carry no target dates. Progress is shown per week (Mon-Sun) so a missed day never piles up as "behind". */
+/* Counts finished units, not whole modules: a 3-hour module often spans days, and a count that only grows is a record, not a quota. */
+function unitsOn() {
+  const out = {};
+  Object.values(S.modules).forEach(m => Object.values((m && m.units) || {}).forEach(u => { if (u && u.done && u.at) out[u.at] = (out[u.at] || 0) + 1; }));
+  return out;
+}
+function weekUnits() {
+  const mon = addDays(S.today, -((pd(S.today).getDay() + 6) % 7)), on = unitsOn();
+  let n = 0; for (let i = 0; i < 7; i++) n += on[addDays(mon, i)] || 0;
+  return n;
+}
 function dueWords() { return Object.values(S.srs).filter(r => r.next <= S.today).sort((a, b) => a.next < b.next ? -1 : a.next > b.next ? 1 : a.box - b.box); }
 function completeUnit(day, k, extra) {
   const m = clone(S.modules[day] || {day, units: {}, completed: null});
@@ -1461,7 +1472,7 @@ function dayTypeText(e) {
 }
 /* One alert at a time: the most important thing the learner should know before starting. */
 function homeNotice(nm) {
-  const e = entryOf(S.today), behind = behindCount(), diagDone = !!(S.diag && S.diag.result);
+  const e = entryOf(S.today), diagDone = !!(S.diag && S.diag.result);
   if (!available(nm.day)) return notice(T(`Module ${nm.n} is being prepared. Practice and missed items are open meanwhile.`, `${nm.n}일차(${nm.day}) 콘텐츠가 아직 없습니다. Claude 세션에서 "다음 주 콘텐츠 추가"를 요청해 주세요. 그동안은 복습을 진행할 수 있습니다.`), `<a class="btn" href="#review">${T('Practice', '복습하기')}</a>`);
   /* Shown until the placement check is done, whatever the module progress. */
   if (!diagDone && S.diagContent) {
@@ -1469,7 +1480,6 @@ function homeNotice(nm) {
     if (dr) return notice(T(`Placement check: ${left} sections left. Resume where you stopped.`, `진단 테스트가 ${left}개 영역 남았어요. 멈춘 영역부터 이어서 풀어 주세요.`), `<a class="btn" href="#diag">${T('Resume', '이어서 풀기')}</a>`);
     return notice(T('Take the placement check (about 35 minutes). It sets the difficulty of upcoming modules.', '진단 테스트(약 35분)를 아직 풀지 않았어요. 결과로 다음 과정(12/3~)의 난이도 비율을 정하니, 이번 주 안에 풀어 주세요.'), `<a class="btn" href="#diag">${T('Start placement check', '진단 테스트 시작')}</a>`);
   }
-  if (behind > 1 || (behind === 1 && nm.date !== S.today)) return notice(T(`${behind} modules are past their target date. Continue in order from the module below.`, `계획보다 ${behind}개 모듈이 밀려 있습니다. 아래 모듈부터 순서대로 하면 됩니다. 하루에 2개를 몰아서 하기보다 복습을 빼먹지 않는 쪽이 점수에 유리합니다.`));
   if (e && e.type === 'light') return notice(T('Light day: review only.', '가벼운 학습일입니다. 새 진도는 나가지 않고 단어 복습 10~20개만 합니다.'), `<a class="btn" href="#review">${T('Practice', '복습 시작')}</a>`);
   if (e && e.type === 'weekend') return notice(T('No module is scheduled today.', '주말이라 학습 일정이 없습니다. 공부하신다면 복습 · 오답 위주로 하세요.'), `<a class="btn" href="#review">${T('Practice', '복습')}</a>`, 'info');
   return '';
@@ -1479,13 +1489,13 @@ function homeKpis() {
   const ns = normals(), total = ns.length, dd = Math.max(0, diffDays(S.today, EXAM));
   const done = ns.filter(e => modDone(e.day)).length;
   const pctAll = total ? Math.round(ns.reduce((a, e) => a + coursePct(e.day), 0) / total) : 0;
-  const planned = ns.filter(e => e.date <= S.today).length, gap = done - planned;
+  const wk = weekUnits();
   const terms = Object.keys(S.srs).length;
   const k = (val, sup, label, href, title) => `<a class="kpi" href="${href}" title="${esc(title || label)}"><b>${val}${sup ? `<sup>${sup}</sup>` : ""}</b><span>${esc(label)}</span></a>`;
   return `<div class="kpis" role="list">
-    ${k(pctAll, "%", T("Completion", "진도율"), "#plan", T(`Plan: ${planned} of ${total} modules by today`, `오늘까지 계획 ${planned}개 · 완료 ${done}개 (${gap >= 0 ? "계획대로" : -gap + "개 밀림"})`))}
+    ${k(pctAll, "%", T("Completion", "진도율"), "#catalog")}
     ${k(done, "", T("Completed Courses", "완료 모듈"), "#catalog")}
-    ${k(total - done, "", T("Incomplete Courses", "남은 모듈"), "#catalog")}
+    ${k(wk, "", T("Units This Week", "이번 주 단원"), "#plan", T("Units finished this week (Mon-Sun)", "이번 주(월~일)에 마친 단원 수"))}
     ${k(terms, "", T("Terms Learned", "등록 단어"), "#notes")}
     ${k("D-" + dd, "", T("Days to Assessment", "시험까지"), "#plan", T("Assessment", "시험") + " " + md(EXAM))}
   </div>`;
@@ -1494,13 +1504,13 @@ function viewHome() {
   const nm = nextModule(), dd = diffDays(S.today, EXAM), due = dueWords().length;
   const wrongOpen = dueWrong().length;
   const ie = indexEntry(nm.day), left = UNITS.filter(u => !unitDone(nm.day, u.k)), nextUnit = left[0];
-  const when = nm.date === S.today ? T('Due today', '오늘') : nm.date < S.today ? T('Overdue', '밀린 모듈') : T('Up next', '다음 모듈') + ' · ' + md(nm.date);
+  const when = T('Up next', '다음 차례');
   const c = currOfDay(nm.day);
   const diagDone = !!(S.diag && S.diag.result);
   const featured = `<article class="feat">
       <a href="#${nm.day}" tabindex="-1" aria-hidden="true">${thumb(pad2(nm.n), T('MODULE', 'DAY'), 'course')}</a>
       <div class="stack" style="gap:10px;min-width:0">
-        <div class="row" style="gap:8px"><span class="pill">${T('Course', '과정')}</span><span class="chip accent">${esc(when)}</span><span class="muted small">${T(`Week ${nm.week} · Module ${nm.n}`, `${nm.week}주차 · ${nm.n}일차 · ${md(nm.date)} (${WD[nm.wd]})`)}</span></div>
+        <div class="row" style="gap:8px"><span class="pill">${T('Course', '과정')}</span><span class="chip accent">${esc(when)}</span><span class="muted small">${T(`Module ${nm.n}`, `${nm.n}일차`)}</span></div>
         <h2><a href="#${nm.day}" style="color:inherit;text-decoration:none">${esc(courseTitle(nm.day))}</a></h2>
         <div class="pbar-line"><span>${coursePct(nm.day)}%</span><div class="bar"><i style="width:${coursePct(nm.day)}%"></i></div><span>${left.length ? T(`${left.length} units · ${fmtMin(minsLeft(nm.day))} left`, `남은 단원 ${left.length}개 · 약 ${fmtMin(minsLeft(nm.day))}`) : T('All units done', '모든 단원 완료')}</span></div>
         ${ie ? `<ol class="feat-units">${UNITS.map((u, i) => `<li class="${unitDone(nm.day, u.k) ? 'done' : ''} ${nextUnit && u.k === nextUnit.k ? 'cur' : ''}"><a href="#${nm.day}-${u.k}" title="${esc(T(u.w, u.f))}"><span class="ck">${unitDone(nm.day, u.k) ? '✓' : i + 1}</span><span class="nm">${esc(T(u.ws || u.w, u.fs || u.f))}</span><span class="min">${u.min}${T('m', '분')}</span></a></li>`).join('')}</ol>` : ''}
@@ -1534,7 +1544,7 @@ function courseCard(x, cur) {
     <div class="ccard-title"><a class="t" href="#${id}">${esc(courseTitle(id))}</a>${btn}</div>
     <div class="meta"><span>${UNITS.length} ${T('units', '단원')}</span><span class="sep"></span><span>~3${T('h', '시간')}</span><span class="sep"></span>${ring(p)}<span>${p}%</span></div>
     <p class="desc">${esc(courseDesc(id))}</p>
-    <div class="foot-row"><span class="pill">${T('Course', '과정')}</span><span class="small ${isCur ? '' : 'muted'}">${isCur ? `<b style="color:var(--accent)">${T('Up next', '오늘 학습')}</b> · ` : ''}${md(x.date)} (${WD[x.wd]})</span></div>
+    <div class="foot-row"><span class="pill">${T('Course', '과정')}</span><span class="small ${isCur ? '' : 'muted'}">${isCur ? `<b style="color:var(--accent)">${T('Up next', '다음 차례')}</b>` : st === 'done' ? `${T('Completed', '완료')} · ${md(S.modules[id].completed)}` : ''}</span></div>
   </article>`;
 }
 function currCard(c) {
@@ -1581,7 +1591,7 @@ function catItems() {
     && (!okQ || hit(it.text) || (it.days || []).some(wordHit)));
 }
 function viewCatalog() {
-  const f = S.cat, weeks = [...new Set(normals().map(e => e.week))];
+  const f = S.cat;
   const group = (key, title, opts) => `<details class="f-group" ${S.cat.openGroups.includes(key) ? 'open' : ''} data-g="${key}"><summary>${esc(title)}${f[key].length ? `<span class="n">${f[key].length}</span>` : ''}</summary><div class="f-opts">${opts.map(([v, l, c]) => `<label><input type="checkbox" data-f="${key}" value="${esc(v)}" ${f[key].includes(v) ? 'checked' : ''}><span>${esc(l)}</span>${c != null ? `<span class="c">${c}</span>` : ''}</label>`).join('')}</div></details>`;
   view().innerHTML = `<div class="catalog">
     <aside class="filters ${S.cat.panel ? 'open' : ''}" aria-label="${T('Filters', '필터')}">
@@ -1590,12 +1600,11 @@ function viewCatalog() {
         <div class="seg" role="group" aria-label="${T('Type', '유형')}">${[['all', T('All', '전체')], ['course', T('Course', '과정')], ['curr', T('Curriculum', '커리큘럼')]].map(([v, l]) => `<button type="button" data-type="${v}" aria-pressed="${f.type === v}">${l}</button>`).join('')}</div>
         ${group('curr', T('Curriculum', '커리큘럼'), CURR.map(c => [c.id, T((c.w.split(':')[1] || c.w).trim(), `${currIndex(c)}. ${c.f}`), coursesOf(c).length]))}
         ${group('status', T('Status', '진행 상태'), Object.keys(STATUS).map(s => [s, stLabel(s), null]))}
-        ${group('week', T('Week', '주차'), weeks.map(w => { const es = normals().filter(e => e.week === w); return [w, T(`Week ${w}`, `${w}주차`) + ` (${md(es[0].date)}~${md(es[es.length - 1].date)})`, es.length]; }))}
       </div>
     </aside>
     <section class="results">
-      ${notice(T('Progress is saved to your account as you finish each unit. Modules are designed to be taken in schedule order.', '단원을 마칠 때마다 진도가 계정에 자동 저장됩니다. 모듈은 일정 순서대로 하는 것을 권장하지만, 콘텐츠가 준비된 모듈은 언제든 열 수 있습니다.'))}
-      <div class="results-head"><span id="cnt"></span><span>${T('Sorted by schedule', '일정 순')}</span></div>
+      ${notice(T('Progress is saved to your account as you finish each unit. Modules are designed to be taken in order.', '단원을 마칠 때마다 진도가 계정에 자동 저장됩니다. 모듈은 번호 순서대로 하는 것을 권장하지만, 콘텐츠가 준비된 모듈은 언제든 열 수 있습니다.'))}
+      <div class="results-head"><span id="cnt"></span><span>${T('In order', '번호 순')}</span></div>
       <div class="cgrid" id="cg"></div>
       <div class="stripe">${T("Didn't find what you are looking for? Try using the filter options to narrow your results.", '찾는 과정이 없으면 왼쪽 필터를 바꾸거나 검색어를 줄여 보세요.')}</div>
       ${footHTML()}
@@ -1633,7 +1642,7 @@ function openCurr(cid) {
   const m = document.createElement('div'); m.className = 'cm';
   m.innerHTML = `<div class="cm-box" role="dialog" aria-modal="true" aria-labelledby="cmT">
     <div class="cm-head"><h2 id="cmT">${ICON_STACK}${esc(T(c.w, `${idx}. ${c.f}`))}</h2><p>${esc(T(c.wd, c.fd))}</p>
-      <div class="cm-meta"><span>${T('Time Estimate', '예상 시간')}: ~${cs.length * 3}${T('h', '시간')} · ${cs.length} ${T('Courses', '과정')} · ${md(cs[0].date)}~${md(cs[cs.length - 1].date)}</span><button class="btn" type="button" data-close>${T('Close', '닫기')}</button></div></div>
+      <div class="cm-meta"><span>${T('Time Estimate', '예상 시간')}: ~${cs.length * 3}${T('h', '시간')} · ${cs.length} ${T('Courses', '과정')}</span><button class="btn" type="button" data-close>${T('Close', '닫기')}</button></div></div>
     <div class="cm-body">
       <div class="stage-bar">${T('Stage', '단계')} ${idx}</div>
       <div class="stage-title">${T(`Stage ${idx}: ${c.w.split(':')[1] ? c.w.split(':')[1].trim() : c.w}`, `${idx}단계: ${c.f}`)}</div>
@@ -1641,7 +1650,7 @@ function openCurr(cid) {
         <span class="st">${st === 'done' ? '✓' : e.n}</span>
         <span class="box">${thumb(pad2(e.n), T('MODULE', 'DAY'), 'course')}<span class="bd"><b>${esc(courseTitle(e.day))}</b><p>${esc(courseDesc(e.day))}</p>
           <span class="pbar-line"><span>${p}%</span><span class="bar"><i style="width:${p}%"></i></span></span>
-          <span class="left">${st === 'done' ? T('Complete', '완료') : st === 'soon' ? T('Coming soon', '준비 중') + ' · ' + md(e.date) : `${fmtMin(minsLeft(e.day))} ${T('left', '남음')} · ${md(e.date)} (${WD[e.wd]})`}${e.day === nm.day ? ` · <b style="color:var(--accent)">${T('Up next', '오늘 학습')}</b>` : ''}</span></span></span>
+          <span class="left">${st === 'done' ? T('Complete', '완료') : st === 'soon' ? T('Coming soon', '준비 중') : `${fmtMin(minsLeft(e.day))} ${T('left', '남음')}`}${e.day === nm.day ? ` · <b style="color:var(--accent)">${T('Up next', '다음 차례')}</b>` : ''}</span></span></span>
       </a>`; }).join('')}
     </div></div>`;
   document.body.appendChild(m); S.modal = m;
@@ -1666,7 +1675,7 @@ function viewCover(id, e, d) {
   view().innerHTML = `<div class="wrap cover">
     <div class="cover-grid">
       <div class="stack" style="gap:18px;min-width:0">
-        <span class="eyebrow">${T(`Course · Week ${e.week} · Module ${e.n}`, `${e.week}주차 · ${e.n}일차 · ${md(e.date)} (${WD[e.wd]})`)} · <a href="#catalog" data-curr="${c.id}">${esc(T(c.w.split(':')[0], `${currIndex(c)}. ${c.f}`))}</a></span>
+        <span class="eyebrow">${T(`Course · Module ${e.n}`, `${e.n}일차`)} · <a href="#catalog" data-curr="${c.id}">${esc(T(c.w.split(':')[0], `${currIndex(c)}. ${c.f}`))}</a></span>
         <h1>${esc(courseTitle(id))}</h1>
         <p class="lead">${esc(courseDesc(id))}</p>
         <div class="row"><a class="btn primary pillbtn" href="${resumeHref(id)}">${modDone(id) ? T('Review course', '다시 보기') : p ? T('Continue course', '이어서 학습') : T('Start course', '학습 시작')}</a><span class="muted small">~3${T('h', '시간')} · ${UNITS.length} ${T('lessons', '단원')} · ${p}% ${T('complete', '완료')}${next && p ? ' · ' + T('next', '다음') + ': ' + esc(T(next.w, next.f)) : ''}</span></div>
@@ -1696,7 +1705,7 @@ function viewPlayer(id, e, d, k) {
     <section class="p-main">
       <div class="p-top">
         <button class="p-ham" type="button" data-ham aria-label="${T('Toggle outline', '단원 목록 열기 · 닫기')}" aria-expanded="${S.navOpen}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-        <span class="p-crumb">${T(`Module ${e.n}`, `${e.n}일차`)} · ${md(e.date)}</span>
+        <span class="p-crumb">${T(`Module ${e.n}`, `${e.n}일차`)}</span>
         <button class="p-skin" type="button" data-skin-toggle title="${T('Switch view (`)', '화면 전환 (` 키)')}">${T('Focus mode', '업무 화면')}</button>
         <a class="p-exit" href="#home">${T('Exit course', '나가기')}</a>
       </div>
@@ -2735,13 +2744,18 @@ function notesLinks(head) {
 function viewPlan() {
   const weeks = {};
   S.schedule.forEach(e => { (weeks[e.week] = weeks[e.week] || []).push(e); });
+  /* 26-12-04: the calendar records what was finished on each day. It no longer assigns a module to a date. */
+  const doneOn = {}, uOn = unitsOn();
+  Object.entries(S.modules).forEach(([id, m]) => { if (m && m.completed) (doneOn[m.completed] = doneOn[m.completed] || []).push(id); });
   const cal = Object.entries(weeks).map(([w, es]) => {
     const cells = [1, 2, 3, 4, 5, 6, 0].map(wd => es.find(e => e.wd === wd));
     return `<div class="week-label">${w}${T(' · week', '주차')}</div>` + cells.map(e => {
       if (!e) return '<div class="cell out"></div>';
-      const cls = ['cell', e.type, e.day && modDone(e.day) ? 'done' : '', e.date === S.today ? 'today' : ''].join(' ');
-      const label = e.type === 'normal' ? `${e.n}${T('', '일차')}` : e.type === 'light' ? T('light', '가벼운') : '';
-      return e.day ? `<a class="${cls}" href="#${e.day}"><span class="d">${md(e.date)}</span><span class="muted">${label}</span></a>` : `<div class="${cls}"><span class="d">${md(e.date)}</span><span class="muted">${label}</span></div>`;
+      const fin = (doneOn[e.date] || []).sort(), log = S.logs[e.date];
+      const cls = ['cell', e.type, fin.length ? 'done' : '', e.date === S.today ? 'today' : ''].join(' ');
+      const un = uOn[e.date] || 0;
+      const label = fin.length ? fin.map(d => T(`Module ${+d.slice(1)}`, `${+d.slice(1)}일차 완료`)).join(' · ') : un ? T(`${un} unit(s)`, `단원 ${un}개`) : log ? T('studied', '학습함') : e.type === 'light' ? T('light', '가벼운') : '';
+      return fin.length === 1 ? `<a class="${cls}" href="#${fin[0]}"><span class="d">${md(e.date)}</span><span class="muted">${label}</span></a>` : `<div class="${cls}"><span class="d">${md(e.date)}</span><span class="muted">${label}</span></div>`;
     }).join('');
   }).join('');
   const logs = Object.values(S.logs).sort((a, b) => a.date < b.date ? 1 : -1);
@@ -2753,8 +2767,8 @@ function viewPlan() {
     </section>`;
   const f = v => v && v[1] ? `${v[0]}/${v[1]}` : '';
   view().innerHTML = `<div class="stack">
-    <section class="card stack"><div class="row" style="justify-content:space-between"><h2>${T('Schedule', '학습 일정')}</h2>${S.diag && S.diag.result ? `<a class="btn sm" href="#diag">${T('Placement result', '진단 결과')}</a>` : ''}</div>
-      <p class="small muted">${T('Weekdays only. Light days: review only.', '평일만 진도를 나갑니다. 노란 칸은 가벼운 학습일(여행 12/18~12/22 · 12/25 · 1/1), 회색 칸은 주말입니다. 시험일 2027-01-16(토).')}</p>
+    <section class="card stack"><div class="row" style="justify-content:space-between"><h2>${T('Study calendar', '학습 달력')}</h2>${S.diag && S.diag.result ? `<a class="btn sm" href="#diag">${T('Placement result', '진단 결과')}</a>` : ''}</div>
+      <p class="small muted">${T('Each day shows the units and modules you finished. Modules have no due dates; continue from the next one in order.', '그날 마친 단원 · 모듈이 표시됩니다. 모듈에는 정해진 날짜가 없으니 다음 차례부터 이어서 하면 됩니다. 노란 칸은 가벼운 학습일(여행 12/18~12/22 · 12/25 · 1/1), 회색 칸은 주말입니다. 시험일 2027-01-16(토).')}</p>
       <div class="tbl-wrap"><div class="cal" style="min-width:560px">${['월', '화', '수', '목', '금', '토', '일'].map((x, i) => `<div class="hd">${T(['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'][i], x)}</div>`).join('')}${cal}</div></div>
     </section>
     <section class="card stack"><h2>${T('Activity log', '학습 기록')}</h2>
