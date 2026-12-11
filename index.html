@@ -214,6 +214,22 @@ main.full{padding-block:0 64px}
 .chip.warn{background:var(--warn-soft);border-color:transparent;color:var(--warn)}
 .pill{display:inline-flex;align-items:center;padding:3px 10px;border-radius:999px;font-size:.76rem;font-weight:600;color:var(--pill-ink);background:var(--pill-course);white-space:nowrap}
 .pill.curr{background:var(--pill-curr)}
+.pill.ted{background:var(--accent-soft);color:var(--accent)}
+.ted-title{font-size:1.35rem;line-height:1.3;font-family:var(--font-read);margin:0}
+.ted-meta{display:flex;flex-wrap:wrap;gap:4px 14px}
+.ted-filter{gap:10px;align-items:center}
+.ted-seg{display:flex;flex-wrap:wrap;gap:6px}
+.ted-seg button{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:999px;padding:5px 12px;font-size:.85rem;cursor:pointer;min-height:34px}
+.ted-seg button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.ted-seg .n{opacity:.75;font-size:.85em;margin-left:2px}
+.ted-filter input[type=search]{flex:1;min-width:160px}
+.ted-tbl tr[data-id]{cursor:pointer}
+.ted-tbl tr.on td{background:var(--accent-soft)}
+.ted-tbl td.ted-w{font-family:var(--font-read);font-weight:600;white-space:nowrap}
+.ted-tbl td{line-height:1.45}
+.ted-tbl td.ted-q{font-family:var(--font-read);min-width:220px}
+.ted-tbl td.ted-q .ko{display:block;color:var(--muted);font-family:var(--font-ui);font-size:.85em;margin-top:3px}
+.ted-tags{display:flex;flex-wrap:wrap;gap:4px}
 .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
 .tbl-wrap{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:.92rem}
@@ -726,7 +742,7 @@ const UNITS = [
   {k: 'lc', w: 'Listening Lab', f: 'LC', min: 60},
   {k: 'wrap', w: 'Module Wrap-up', f: '정리', min: 10},
 ];
-const POS = {n: ['noun', '명사'], v: ['verb', '동사'], a: ['adj.', '형용사'], ad: ['adv.', '부사'], prep: ['prep.', '전치사'], conj: ['conj.', '접속사']};
+const POS = {n: ['noun', '명사'], v: ['verb', '동사'], a: ['adj.', '형용사'], ad: ['adv.', '부사'], prep: ['prep.', '전치사'], conj: ['conj.', '접속사'], phr: ['phrase', '표현']};
 
 const ds = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
 const pd = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
@@ -1324,8 +1340,10 @@ function thumb(big, small, kind) {
     ? `<rect x="118" y="34" width="96" height="66" rx="6" style="fill:none;stroke:var(--thumb-ink)" stroke-width="2" opacity=".35"/><rect x="110" y="40" width="96" height="66" rx="6" style="fill:none;stroke:var(--thumb-ink)" stroke-width="2" opacity=".6"/><rect x="102" y="46" width="96" height="66" rx="6" style="fill:var(--thumb-a);stroke:var(--thumb-ink)" stroke-width="2.5"/>`
     : kind === 'check'
       ? `<circle cx="160" cy="62" r="36" style="fill:var(--thumb-a);stroke:var(--thumb-ink)" stroke-width="2.5"/><circle cx="160" cy="62" r="44" style="fill:none;stroke:var(--thumb-ink)" stroke-width="1.5" opacity=".4" stroke-dasharray="4 6"/>`
+      : kind === 'ted'
+        ? `<rect x="98" y="28" width="124" height="74" rx="8" style="fill:var(--thumb-a);stroke:var(--thumb-ink)" stroke-width="2.5"/><path d="M146 110 h28" style="stroke:var(--thumb-ink)" stroke-width="2.5" stroke-linecap="round"/>`
       : `<polygon points="${hex(160, 70, 52)}" style="fill:var(--thumb-a);stroke:var(--thumb-ink)" stroke-width="2.5"/><polygon points="${hex(160, 70, 60)}" style="fill:none;stroke:var(--thumb-ink)" stroke-width="1.2" opacity=".35"/>`;
-  const ty = kind === 'curr' ? 86 : kind === 'check' ? 73 : 78, sy = kind === 'curr' ? 102 : kind === 'check' ? 128 : 96;
+  const ty = kind === 'curr' ? 86 : kind === 'check' ? 73 : kind === 'ted' ? 72 : 78, sy = kind === 'curr' ? 102 : kind === 'check' ? 128 : kind === 'ted' ? 90 : 96;
   return `<svg class="thumb" viewBox="0 0 320 140" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${esc(small + ' ' + big)}">
     <rect width="320" height="140" style="fill:var(--thumb-a)"/>
     <path d="M150 140 L250 0 L320 0 L320 140Z" style="fill:var(--thumb-b)" opacity=".7"/>
@@ -1411,6 +1429,7 @@ const isPlayer = r => /^d\d\d-\w+$/.test(r);
 function pageBar(r) {
   if (r === 'home' || /^d\d\d/.test(r)) return null;
   if (r === 'catalog') return {t: T('Browse Catalog', '전체 과정'), icon: ICON_SEARCH, search: true};
+  if (/^ted\d\d$/.test(r)) return {t: 'TED', icon: ICON_STACK};
   if (r === 'review') return {t: T('Practice', '단어 복습'), icon: ICON_STACK};
   if (r.startsWith('notes')) return {t: T('Library', '노트'), icon: ICON_STACK};
   if (r === 'plan') return {t: T('Schedule', '학습 계획'), icon: ICON_STACK};
@@ -1424,7 +1443,7 @@ function renderChrome() {
   document.getElementById('brand').innerHTML = MARK + `<span class="bt"><b>${T('Learning Camp', 'TOEIC 800')}</b><small>${T('Learner Portal', '시험 1/16 (토)')}</small></span>`;
   const items = [['home', T('Home', '홈')], ['catalog', T('Browse Catalog', '전체 과정')], [nm.day, T('My Module', '오늘 학습')], ['review', T('Practice', '단어 학습')], ['notes', T('Library', '노트')], ['plan', T('Schedule', '계획')]];
   document.getElementById('nav').innerHTML = items.map(([h, l]) => {
-    const cur = (h === 'notes' && r.startsWith('notes')) || (h === nm.day && /^d\d\d/.test(r)) || r === h;
+    const cur = (h === 'notes' && r.startsWith('notes')) || (h === nm.day && /^d\d\d/.test(r)) || (h === 'catalog' && /^ted\d\d$/.test(r)) || r === h;
     return `<a href="#${h}" ${cur ? 'aria-current="page"' : ''}>${esc(l)}</a>`;
   }).join('');
   document.getElementById('dday').textContent = dd > 0 ? 'D-' + dd : dd === 0 ? 'D-DAY' : '';
@@ -1439,7 +1458,7 @@ function renderChrome() {
   applyLayout();
   const nmTab = nextModule().day;
   document.getElementById('tabbar').innerHTML = [['home', 'home', T('Home', '홈')], ['catalog', 'catalog', T('Catalog', '전체 과정')], [nmTab, 'today', T('My Module', '오늘 학습')], ['review', 'review', T('Practice', '단어')], ['notes', 'notes', T('Library', '노트')], ['plan', 'plan', T('Schedule', '계획')]].map(([h, ic, l]) => {
-    const cur = (h === 'notes' && r.startsWith('notes')) || (ic === 'today' && /^d\d\d/.test(r)) || r === h;
+    const cur = (h === 'notes' && r.startsWith('notes')) || (ic === 'today' && /^d\d\d/.test(r)) || (h === 'catalog' && /^ted\d\d$/.test(r)) || r === h;
     return `<a href="#${h}" ${cur ? 'aria-current="page"' : ''}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${TAB_ICON[ic]}</svg><span>${esc(l)}</span></a>`;
   }).join('');
   bell.title = bell.getAttribute('aria-label');
@@ -1583,6 +1602,7 @@ function catItems() {
   const items = [];
   if (S.diagContent) items.push({type: 'course', html: checkCard(), status: S.diag && S.diag.result ? 'done' : diagProgress().draft ? 'progress' : 'todo', curr: null, weeks: [], text: T('Placement Check', '진단 테스트')});
   CURR.forEach(c => { const cs = coursesOf(c); items.push({type: 'curr', html: currCard(c), status: currStatus(c), curr: c.id, weeks: [...new Set(cs.map(e => e.week))], text: c.w + ' ' + c.f + ' ' + c.wd + ' ' + c.fd, days: cs.map(e => e.day)}); });
+  tedTalks().forEach(t => items.push({type: 'ted', html: tedCard(t), status: 'todo', curr: null, weeks: [], text: ['TED', t.title, t.titleKo, t.speaker, t.summary, ...t.words.map(w => w.word + ' ' + w.meaning)].join(' ')}));
   normals().forEach(e => items.push({type: 'course', html: courseCard(e, nm.day), status: courseStatus(e.day), curr: currOfDay(e.day).id, weeks: [e.week], text: courseTitle(e.day) + ' ' + courseDesc(e.day) + ' ' + (indexEntry(e.day) ? indexEntry(e.day).title + ' ' + indexEntry(e.day).workTitle : ''), days: [e.day]}));
   return items.filter(it => (f.type === 'all' || it.type === f.type)
     && (!f.curr.length || f.curr.includes(it.curr))
@@ -1597,7 +1617,7 @@ function viewCatalog() {
     <aside class="filters ${S.cat.panel ? 'open' : ''}" aria-label="${T('Filters', '필터')}">
       <div class="f-head"><span>${T('Filters', '필터')}</span><span class="row" style="gap:4px"><button type="button" class="f-toggle" data-panel>${S.cat.panel ? T('Hide', '접기') : T('Show', '펼치기')}</button><button type="button" data-reset>${T('Reset All', '초기화')}</button></span></div>
       <div class="f-body">
-        <div class="seg" role="group" aria-label="${T('Type', '유형')}">${[['all', T('All', '전체')], ['course', T('Course', '과정')], ['curr', T('Curriculum', '커리큘럼')]].map(([v, l]) => `<button type="button" data-type="${v}" aria-pressed="${f.type === v}">${l}</button>`).join('')}</div>
+        <div class="seg" role="group" aria-label="${T('Type', '유형')}">${[['all', T('All', '전체')], ['course', T('Course', '과정')], ['curr', T('Curriculum', '커리큘럼')], ...(tedTalks().length ? [['ted', 'TED']] : [])].map(([v, l]) => `<button type="button" data-type="${v}" aria-pressed="${f.type === v}">${l}</button>`).join('')}</div>
         ${group('curr', T('Curriculum', '커리큘럼'), CURR.map(c => [c.id, T((c.w.split(':')[1] || c.w).trim(), `${currIndex(c)}. ${c.f}`), coursesOf(c).length]))}
         ${group('status', T('Status', '진행 상태'), Object.keys(STATUS).map(s => [s, stLabel(s), null]))}
       </div>
@@ -1633,6 +1653,93 @@ function drawCatalog() {
   cg.innerHTML = items.map(it => it.html).join('') || `<div class="empty" style="grid-column:1/-1">${T('No items match these filters.', '조건에 맞는 과정이 없습니다.')}</div>`;
 }
 document.addEventListener('click', e => { const b = e.target.closest('[data-curr]'); if (b) { e.preventDefault(); openCurr(b.dataset.curr); } });
+
+/* ----- TED talks (26-12-11 user request): word lists from talks, kept apart from the modules and the review queue.
+   Words already taught in a module stay in the list with a module tag. Quotes are short phrases; the full transcript is linked. ----- */
+async function loadTed() {
+  if (S.ted) return S.ted;
+  try { const r = await fetch('content/ted.json', {cache: 'no-cache'}); S.ted = r.ok ? await r.json() : {talks: []}; } catch (e) { S.ted = {talks: []}; }
+  return S.ted;
+}
+const tedTalks = () => (S.ted && S.ted.talks) || [];
+const tedTalk = id => tedTalks().find(t => t.id === id);
+function tedCard(t) {
+  return `<article class="ccard">
+    <a href="#${t.id}" tabindex="-1" aria-hidden="true">${thumb('TED', T('TALK', '강연'), 'ted')}</a>
+    <div class="ccard-title"><a class="t" href="#${t.id}">${esc(T(t.title, t.titleKo))}</a><a class="btn sm primary" href="#${t.id}">${T('Open', '보기')}</a></div>
+    <div class="meta"><span>${esc(t.speaker)}</span><span class="sep"></span><span>${esc(t.length)}</span><span class="sep"></span><span>${t.words.length} ${T('terms', '단어')}</span></div>
+    <p class="desc">${esc(t.summary)}</p>
+    <div class="foot-row"><span class="pill ted">TED</span><span class="small muted">${md(t.published)} ${T('release', '공개')}</span></div>
+  </article>`;
+}
+function tedTags(w) {
+  const mod = w.mod ? w.mod.split(' ') : null;
+  return `<span class="ted-tags">${w.tsl ? `<span class="chip ok" title="${T('TOEIC Service List rank', '토익 단어 목록(TSL) 순위')}">TSL ${w.tsl}</span>` : ''}${mod ? `<a class="chip accent" href="#${mod[0]}" title="${esc(T('Taught in module', '모듈에서 배운 단어') + ': ' + mod[1])}">${T('Module', '')} ${+mod[0].slice(1)}${T('', '일차')} ${esc(mod[1])}</a>` : ''}</span>`;
+}
+async function viewTed(id) {
+  await loadTed();
+  const t = tedTalk(id);
+  if (!t) { view().innerHTML = `<div class="empty" style="margin-top:24px">${T('Talk not found.', '없는 강연입니다.')} <a href="#catalog">${T('Catalog', '전체 과정')}</a></div>`; return; }
+  const f = S.tedF || (S.tedF = {g: 'all', mod: false, q: ''});
+  const G = t.groups || [], cnt = k => k === 'all' ? t.words.length : t.words.filter(w => w.g === k).length;
+  view().innerHTML = `<div class="stack">
+    <section class="card stack">
+      <span class="eyebrow">${esc(t.show)} · ${md(t.published)} ${T('release', '공개')}</span>
+      <h1 class="ted-title">${esc(t.title)}</h1>
+      <p class="muted">${esc(t.titleKo)} · <b>${esc(t.speaker)}</b> (${esc(t.role)})</p>
+      <div class="ted-meta small muted"><span>${esc(t.event)}</span><span>${T('Length', '강연 길이')} ${esc(t.length)}</span><span>${T('Terms', '단어')} ${t.words.length}${T('', '개')}</span></div>
+      <p>${esc(t.summary)}</p>
+      <div class="row"><a class="btn" href="${esc(t.talkUrl)}" target="_blank" rel="noopener">${T('Talk page', 'TED 강연 페이지')}</a><a class="btn" href="${esc(t.transcriptUrl)}" target="_blank" rel="noopener">${T('Full transcript', '대본 전문 (HappyScribe)')}</a></div>
+      <p class="small muted">${esc(t.range)}</p>
+    </section>
+    <section class="card stack" id="tedBox"></section>
+    ${(t.notes || []).length ? `<details class="disc"><summary>${T('Transcript notes', '대본 메모 (자동 인식 오류)')}</summary><ul class="clean" style="margin-top:10px">${t.notes.map(n => `<li class="small">${esc(n)}</li>`).join('')}</ul></details>` : ''}
+    ${footHTML()}</div>`;
+  const box = document.getElementById('tedBox');
+  const list = () => t.words.filter(w => (f.g === 'all' || w.g === f.g) && (!f.mod || w.mod)
+    && (!f.q || (w.word + ' ' + w.meaning + ' ' + w.example.en).toLowerCase().includes(f.q.toLowerCase())));
+  const drawList = () => {
+    box.innerHTML = `<div class="row ted-filter">
+        <div class="ted-seg" role="group" aria-label="${T('Group', '구분')}">${[['all', T('All', '전체')], ...G.map(x => [x.k, x.title])].map(([v, l]) => `<button type="button" data-g="${v}" aria-pressed="${f.g === v}">${esc(l)}<span class="n">${cnt(v)}</span></button>`).join('')}</div>
+        <label class="small"><input type="checkbox" id="tedMod" ${f.mod ? 'checked' : ''}> ${T('Module terms only', '모듈에서 배운 단어만')}</label>
+        <input type="search" id="tedQ" placeholder="${T('Search terms', '단어 · 뜻 검색')}" value="${esc(f.q)}" autocomplete="off">
+      </div>
+      <p class="small muted" id="tedDesc"></p>
+      <div class="row"><button class="btn primary" type="button" id="tedGo"></button></div>
+      <div class="tbl-wrap"><table class="ted-tbl" id="tedT"></table></div>
+      <div id="tedW"></div>`;
+    const rows = () => {
+      const ws = list(), g = G.find(x => x.k === f.g);
+      document.getElementById('tedDesc').textContent = g ? g.desc : (S.ted.intro || '');
+      const go = document.getElementById('tedGo');
+      go.textContent = T(`Study ${ws.length} as cards`, `카드로 익히기 (${ws.length}개)`); go.disabled = !ws.length;
+      document.getElementById('tedT').innerHTML = `<tr><th class="num">${T('Time', '시점')}</th><th>${T('Term', '단어')}</th><th>${T('POS', '품사')}</th><th>${T('Meaning', '뜻')}</th><th>${T('In the talk', '강연 구절')}</th><th></th></tr>` +
+        (ws.map(w => `<tr data-id="${esc(w.id)}"><td class="num small muted">${esc(w.time)}</td><td class="ted-w">${esc(w.word)}</td><td class="small">${esc(posLabel(w.pos))}</td><td>${esc(w.meaning)}</td><td class="ted-q">${esc(w.example.en)}<span class="ko">${esc(w.example.ko)}</span></td><td>${tedTags(w)}</td></tr>`).join('')
+        || `<tr><td colspan="6" class="muted">${T('No terms match.', '조건에 맞는 단어가 없습니다.')}</td></tr>`);
+      document.getElementById('tedW').innerHTML = '';
+    };
+    rows();
+    box.querySelectorAll('[data-g]').forEach(b => b.addEventListener('click', () => { f.g = b.dataset.g; box.querySelectorAll('[data-g]').forEach(x => x.setAttribute('aria-pressed', x === b)); rows(); }));
+    document.getElementById('tedMod').addEventListener('change', e => { f.mod = e.target.checked; rows(); });
+    document.getElementById('tedQ').addEventListener('input', e => { f.q = e.target.value.trim(); rows(); });
+    document.getElementById('tedT').addEventListener('click', e => {
+      if (e.target.closest('a')) return;
+      const tr = e.target.closest('tr[data-id]'); if (!tr) return;
+      const w = t.words.find(x => x.id === tr.dataset.id), wd = document.getElementById('tedW');
+      box.querySelectorAll('tr.on').forEach(x => x.classList.remove('on')); tr.classList.add('on');
+      wd.innerHTML = wordCard(w); wd.scrollIntoView({block: 'nearest', behavior: 'smooth'});
+    });
+    document.getElementById('tedGo').addEventListener('click', () => {
+      const ws = list(); if (!ws.length) return;
+      box.innerHTML = `<span class="eyebrow">TED · ${esc(t.speaker)}</span><div id="tedC"></div>`;
+      cardSession(document.getElementById('tedC'), shuffle(ws), {label: T('TED terms', 'TED 단어'), onDone: r => {
+        box.innerHTML = `<div class="summary"><div class="eyebrow">${T('Cards done', '카드 학습 완료')}</div><div class="row"><span class="score">${r.total}</span><span class="muted">${T('terms', '개')}</span></div>${r.again ? `<p class="small muted">${T('Cards repeated', '다시 본 횟수')} ${r.again}</p>` : ''}</div><div class="row"><button class="btn primary" type="button" id="tedBack">${T('Back to list', '목록으로')}</button></div>`;
+        document.getElementById('tedBack').addEventListener('click', drawList);
+      }});
+    });
+  };
+  drawList();
+}
 
 /* curriculum dialog */
 function openCurr(cid) {
@@ -2787,6 +2894,7 @@ async function render() {
   view().className = (m || r === 'home' || r === 'catalog') ? 'full' : 'wrap';
   if (m) await viewDay(m[1], m[2] && UNITS.some(u => u.k === m[2]) ? m[2] : null);
   else if (r === 'catalog') viewCatalog();
+  else if (/^ted\d\d$/.test(r)) await viewTed(r);
   else if (r === 'review') viewReview();
   else if (r === 'diag') await viewDiag();
   else if (r.startsWith('notes')) await viewNotes(r.split('-')[1]);
@@ -2839,7 +2947,7 @@ document.getElementById('stopBtn').addEventListener('click', () => {
   document.documentElement.dataset.skin = S.skin;
   setInterval(() => { const t = ds(new Date()); if (t !== S.today) { S.today = t; passiveRefresh(); } }, 60000);
   await loadIndex();
-  await Promise.all([loadDiag(), loadAllDays(), loadTsl()]);
+  await Promise.all([loadDiag(), loadAllDays(), loadTsl(), loadTed()]);
   let booted = false;
   const ttsP = (async () => { try { return window.claude?.use ? await window.claude.use('tts') : null; } catch (e) { return null; } })();
   await Store.init(() => { if (booted) passiveRefresh(); });
