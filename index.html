@@ -1119,8 +1119,15 @@ function wsSpeak(lines) {
     WS.speak(u);
   });
 }
+/* Stop whatever is playing. Called before every new playback, on each new Part 1 · 2 question and on every screen change,
+   so audio from an earlier question never runs on into the next one (26-11-27 fix request). */
+function stopAudio() {
+  if (S.tts) S.tts.stop().catch(() => {});
+  if (WS) { try { WS.cancel(); } catch (e) { /* ignore */ } const bar = document.getElementById('stopbar'); if (bar) bar.hidden = true; }
+}
 async function say(lines) {
   if (!S.tts) { if (WS) wsSpeak(lines); return; }
+  try { await S.tts.stop(); } catch (e) { /* nothing playing */ }
   try { await S.tts.speak(lines, {language: 'en'}); }
   catch (e) {
     if (e && (e.code === 'not_granted' || e.code === 'unavailable')) { S.tts = null; if (!WS) document.body.classList.add('no-tts'); }
@@ -1901,11 +1908,14 @@ function markUnitNav(id, k) {
 }
 
 /* unit 1: review */
-/* Warm-up = due words, then due missed items (up to 10). Both come back on their own schedule, so nothing has to be remembered. */
+/* Warm-up = due words (up to REVIEW_CAP), then due missed items (up to 10). Both come back on their own schedule, so nothing has to be remembered.
+   The caps keep a return after days off from turning into one huge session (26-12-11): the most overdue come first, the rest stay due. */
+const REVIEW_CAP = 30;
 function unitReview(el, d, id) {
   const due = dueWords().length, wd = dueWrong().length;
+  const rest = Math.max(0, due - REVIEW_CAP) + Math.max(0, wd - 10);
   el.innerHTML = unitHead('review', T('Spaced review of terms and missed items that are due today.', '오늘 차례가 된 단어와 오답을 다시 풉니다. 단어는 맞히면 박스가 올라가고 틀리면 1번 박스로 돌아갑니다. 오답은 1일 · 3일 · 7일 뒤에 같은 규칙의 다른 문장으로 나오고, 세 번 연속 맞히면 해결됩니다.')) +
-    (due || wd ? `<div class="tbl-wrap"><table><tr><th>${T('Step', '순서')}</th><th class="num">${T('Due', '오늘 대상')}</th></tr><tr><td>1. ${T('Terms', '단어 복습')}</td><td class="num">${due}</td></tr><tr><td>2. ${T('Missed items', '오답 다시 풀기')}</td><td class="num">${Math.min(10, wd)}${wd > 10 ? ` / ${wd}` : ''}</td></tr></table></div><div class="row"><button class="btn primary" data-go>${T('Start review', '복습 시작')}</button></div>`
+    (due || wd ? `<div class="tbl-wrap"><table><tr><th>${T('Step', '순서')}</th><th class="num">${T('Due', '오늘 대상')}</th></tr><tr><td>1. ${T('Terms', '단어 복습')}</td><td class="num">${Math.min(REVIEW_CAP, due)}${due > REVIEW_CAP ? ` / ${due}` : ''}</td></tr><tr><td>2. ${T('Missed items', '오답 다시 풀기')}</td><td class="num">${Math.min(10, wd)}${wd > 10 ? ` / ${wd}` : ''}</td></tr></table></div>${rest ? `<p class="small muted">${T('The most overdue come first. The rest stay due for the next review.', '오래 밀린 것부터 냅니다. 남은 것은 다음 복습 때 이어서 나옵니다.')}</p>` : ''}<div class="row"><button class="btn primary" data-go>${T('Start review', '복습 시작')}</button></div>`
       : `<div class="empty">${T('Nothing due today. New terms from Unit 3 become due tomorrow.', '오늘 복습할 단어와 오답이 없습니다. 3단원(새 단어)에서 등록한 단어와 오늘 틀린 문제는 다음 날부터 여기에 나옵니다.')}</div><div class="row"><button class="btn primary" data-skip>${T('Mark complete', '완료로 표시')}</button></div>`);
   el.querySelector('[data-skip]')?.addEventListener('click', () => finishUnit(el, id, 'review', {score: [0, 0]}));
   el.querySelector('[data-go]')?.addEventListener('click', () => {
@@ -1921,7 +1931,7 @@ function unitReview(el, d, id) {
       wrongQuiz(box.lastElementChild, items, done);
     };
     if (!dueWords().length) return wrongStep([]);
-    reviewSession(box, 999, wrongStep);
+    reviewSession(box, REVIEW_CAP, wrongStep);
   });
 }
 async function reviewSession(box, cap, onFinish) {
@@ -2388,7 +2398,7 @@ function lcBuild(q) {
         return {tag: 'Part ' + q.part, hideText: audio, prompt: prompt + (audio ? `<div class="row" style="margin-top:8px"><button class="btn sm" type="button" data-play>▶ ${T('Play', '듣기')}</button></div>` : ''),
           options: q.options, answer: q.answer,
           explain: () => `${q.part === 2 ? `<div class="en">${esc(q.prompt)}</div>` : ''}<dl><dt>${T('Why', '근거')}</dt><dd>${esc(q.why)}</dd>${q.trap ? `<dt>${T('Trap', '함정')}</dt><dd>${esc(q.trap)}</dd>` : ''}</dl>`,
-          mount: m => { const b = m.querySelector('[data-play]'); if (b) { b.addEventListener('click', () => say(lcLines(q))); say(lcLines(q)); } }};
+          mount: m => { stopAudio(); const b = m.querySelector('[data-play]'); if (b) b.addEventListener('click', () => say(lcLines(q))); }};
 }
 
 /* unit 7: wrap */
@@ -2671,7 +2681,7 @@ function viewReview() {
         <div class="pick">
           <span class="eyebrow">${T('1. Due review', '1. 오늘 복습 차례')}</span><span class="big">${due.length}</span>
           <p class="small muted">${T('Words come back just before you would forget them: 1, 3, 7, 14, then 30 days. Missed words return as cards right away.', '잊어버리기 직전에 다시 보도록 1 · 3 · 7 · 14 · 30일 간격으로 돌아옵니다. 틀린 단어는 그 자리에서 카드로 한 번 더 익힙니다.')}</p>
-          <div class="row">${due.length ? `<button class="btn primary" type="button" data-go="${light ? 20 : 999}">${T('Start', '복습 시작')} (${light ? Math.min(20, due.length) : due.length})</button>${due.length > 20 && !light ? `<button class="btn" type="button" data-go="20">${T('Quick 20', '20개만')}</button>` : ''}` : `<span class="muted small">${known ? T('Nothing due. Come back tomorrow.', '오늘 복습할 단어가 없습니다. 내일 다시 오세요.') : T('No terms yet. Start with a preview.', '아직 등록한 단어가 없습니다. 오른쪽에서 미리 익히기로 시작하세요.')}</span>`}</div>
+          <div class="row">${due.length ? `<button class="btn primary" type="button" data-go="${light ? 20 : REVIEW_CAP}">${T('Start', '복습 시작')} (${Math.min(light ? 20 : REVIEW_CAP, due.length)})</button>${due.length > (light ? 20 : REVIEW_CAP) ? `<button class="btn" type="button" data-go="999">${T('All', '전체')} (${due.length})</button>` : ''}` : `<span class="muted small">${known ? T('Nothing due. Come back tomorrow.', '오늘 복습할 단어가 없습니다. 내일 다시 오세요.') : T('No terms yet. Start with a preview.', '아직 등록한 단어가 없습니다. 오른쪽에서 미리 익히기로 시작하세요.')}</span>`}</div>
         </div>
         <div class="pick">
           <span class="eyebrow">${T('2. Preview upcoming terms', '2. 새 단어 미리 익히기')}</span><span class="big">${up.length}${up.length >= 40 ? '+' : ''}</span>
@@ -2970,10 +2980,8 @@ document.addEventListener('keydown', e => {
   if (e.key === '`' && !typing) { e.preventDefault(); setSkin(S.skin === 'work' ? 'focus' : 'work'); return; }
   if (!typing && S.kbd && !e.metaKey && !e.ctrlKey && !e.altKey) S.kbd(e);
 });
-document.getElementById('stopBtn').addEventListener('click', () => {
-  if (S.tts) S.tts.stop().catch(() => {});
-  if (WS) { try { WS.cancel(); } catch (e) { /* ignore */ } document.getElementById('stopbar').hidden = true; }
-});
+document.getElementById('stopBtn').addEventListener('click', stopAudio);
+window.addEventListener('hashchange', stopAudio);
 
 /* ---------- boot ---------- */
 (async () => {
