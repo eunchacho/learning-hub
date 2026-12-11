@@ -230,6 +230,14 @@ main.full{padding-block:0 64px}
 .ted-tbl td.ted-q{font-family:var(--font-read);min-width:220px}
 .ted-tbl td.ted-q .ko{display:block;color:var(--muted);font-family:var(--font-ui);font-size:.85em;margin-top:3px}
 .ted-tags{display:flex;flex-wrap:wrap;gap:4px}
+.ted-time{border:0;background:none;padding:2px 0;color:var(--accent);font:inherit;font-variant-numeric:tabular-nums;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.ted-script{display:grid;gap:14px;max-width:72ch}
+.ted-para{display:grid;grid-template-columns:3.2em 1fr;gap:4px 12px;scroll-margin-top:90px}
+.ted-para .ted-stamp{font-size:.78rem;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:.3em}
+.ted-para p{margin:0;font-family:var(--font-read);line-height:1.75}
+.ted-para .ted-pop{grid-column:2}
+.ted-hl{border:0;background:none;padding:0 1px;margin:0;font:inherit;color:inherit;line-height:inherit;cursor:pointer;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:4px;border-radius:3px}
+.ted-hl[aria-expanded="true"],.ted-hl.flash{background:var(--accent-soft);color:var(--accent)}
 .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
 .tbl-wrap{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:.92rem}
@@ -1655,7 +1663,8 @@ function drawCatalog() {
 document.addEventListener('click', e => { const b = e.target.closest('[data-curr]'); if (b) { e.preventDefault(); openCurr(b.dataset.curr); } });
 
 /* ----- TED talks (26-12-11 user request): word lists from talks, kept apart from the modules and the review queue.
-   Words already taught in a module stay in the list with a module tag. Quotes are short phrases; the full transcript is linked. ----- */
+   Words already taught in a module stay in the list with a module tag. The talk part of the transcript is shown
+   (TED talks are CC BY-NC-ND: non-commercial, credited, wording kept); each term's `hit` is underlined in it. ----- */
 async function loadTed() {
   if (S.ted) return S.ted;
   try { const r = await fetch('content/ted.json', {cache: 'no-cache'}); S.ted = r.ok ? await r.json() : {talks: []}; } catch (e) { S.ted = {talks: []}; }
@@ -1680,8 +1689,10 @@ async function viewTed(id) {
   await loadTed();
   const t = tedTalk(id);
   if (!t) { view().innerHTML = `<div class="empty" style="margin-top:24px">${T('Talk not found.', '없는 강연입니다.')} <a href="#catalog">${T('Catalog', '전체 과정')}</a></div>`; return; }
-  const f = S.tedF || (S.tedF = {g: 'all', mod: false, q: ''});
+  const f = S.tedF || (S.tedF = {g: 'all', mod: false, q: '', tab: 'words'});
   const G = t.groups || [], cnt = k => k === 'all' ? t.words.length : t.words.filter(w => w.g === k).length;
+  const hasTr = !!(t.transcript && t.transcript.length);
+  if (!hasTr) f.tab = 'words';
   view().innerHTML = `<div class="stack">
     <section class="card stack">
       <span class="eyebrow">${esc(t.show)} · ${md(t.published)} ${T('release', '공개')}</span>
@@ -1689,9 +1700,10 @@ async function viewTed(id) {
       <p class="muted">${esc(t.titleKo)} · <b>${esc(t.speaker)}</b> (${esc(t.role)})</p>
       <div class="ted-meta small muted"><span>${esc(t.event)}</span><span>${T('Length', '강연 길이')} ${esc(t.length)}</span><span>${T('Terms', '단어')} ${t.words.length}${T('', '개')}</span></div>
       <p>${esc(t.summary)}</p>
-      <div class="row"><a class="btn" href="${esc(t.talkUrl)}" target="_blank" rel="noopener">${T('Talk page', 'TED 강연 페이지')}</a><a class="btn" href="${esc(t.transcriptUrl)}" target="_blank" rel="noopener">${T('Full transcript', '대본 전문 (HappyScribe)')}</a></div>
+      <div class="row"><a class="btn" href="${esc(t.talkUrl)}" target="_blank" rel="noopener">${T('Talk page', 'TED 강연 페이지')}</a></div>
       <p class="small muted">${esc(t.range)}</p>
     </section>
+    ${hasTr ? `<div class="ted-seg" role="group" aria-label="${T('View', '보기')}">${[['words', T('Terms', '단어 목록'), t.words.length], ['script', T('Transcript', '대본 전문'), null]].map(([v, l, n]) => `<button type="button" data-tab="${v}" aria-pressed="${f.tab === v}">${l}${n ? `<span class="n">${n}</span>` : ''}</button>`).join('')}</div>` : ''}
     <section class="card stack" id="tedBox"></section>
     ${(t.notes || []).length ? `<details class="disc"><summary>${T('Transcript notes', '대본 메모 (자동 인식 오류)')}</summary><ul class="clean" style="margin-top:10px">${t.notes.map(n => `<li class="small">${esc(n)}</li>`).join('')}</ul></details>` : ''}
     ${footHTML()}</div>`;
@@ -1714,7 +1726,7 @@ async function viewTed(id) {
       const go = document.getElementById('tedGo');
       go.textContent = T(`Study ${ws.length} as cards`, `카드로 익히기 (${ws.length}개)`); go.disabled = !ws.length;
       document.getElementById('tedT').innerHTML = `<tr><th class="num">${T('Time', '시점')}</th><th>${T('Term', '단어')}</th><th>${T('POS', '품사')}</th><th>${T('Meaning', '뜻')}</th><th>${T('In the talk', '강연 구절')}</th><th></th></tr>` +
-        (ws.map(w => `<tr data-id="${esc(w.id)}"><td class="num small muted">${esc(w.time)}</td><td class="ted-w">${esc(w.word)}</td><td class="small">${esc(posLabel(w.pos))}</td><td>${esc(w.meaning)}</td><td class="ted-q">${esc(w.example.en)}<span class="ko">${esc(w.example.ko)}</span></td><td>${tedTags(w)}</td></tr>`).join('')
+        (ws.map(w => `<tr data-id="${esc(w.id)}"><td class="num small">${hasTr && w.hit ? `<button type="button" class="ted-time" data-jump="${esc(w.id)}" title="${T('Show in transcript', '대본에서 보기')}">${esc(w.time)}</button>` : `<span class="muted">${esc(w.time)}</span>`}</td><td class="ted-w">${esc(w.word)}</td><td class="small">${esc(posLabel(w.pos))}</td><td>${esc(w.meaning)}</td><td class="ted-q">${esc(w.example.en)}<span class="ko">${esc(w.example.ko)}</span></td><td>${tedTags(w)}</td></tr>`).join('')
         || `<tr><td colspan="6" class="muted">${T('No terms match.', '조건에 맞는 단어가 없습니다.')}</td></tr>`);
       document.getElementById('tedW').innerHTML = '';
     };
@@ -1724,6 +1736,7 @@ async function viewTed(id) {
     document.getElementById('tedQ').addEventListener('input', e => { f.q = e.target.value.trim(); rows(); });
     document.getElementById('tedT').addEventListener('click', e => {
       if (e.target.closest('a')) return;
+      const j = e.target.closest('[data-jump]'); if (j) { setTab('script', j.dataset.jump); return; }
       const tr = e.target.closest('tr[data-id]'); if (!tr) return;
       const w = t.words.find(x => x.id === tr.dataset.id), wd = document.getElementById('tedW');
       box.querySelectorAll('tr.on').forEach(x => x.classList.remove('on')); tr.classList.add('on');
@@ -1738,7 +1751,40 @@ async function viewTed(id) {
       }});
     });
   };
-  drawList();
+  /* transcript: each term's `hit` is underlined in its paragraph (searched from where its quoted phrase starts) */
+  const drawScript = focusId => {
+    const marked = p => {
+      const L = p.text.toLowerCase(), rs = [];
+      t.words.filter(w => w.time === p.t && w.hit).forEach(w => {
+        const from = Math.max(0, L.indexOf(w.example.en.toLowerCase())), i = L.indexOf(w.hit.toLowerCase(), from);
+        if (i >= 0) rs.push({i, e: i + w.hit.length, w});
+      });
+      rs.sort((a, b) => a.i - b.i);
+      let out = '', at = 0;
+      rs.forEach(r => { if (r.i < at) return; out += esc(p.text.slice(at, r.i)) + `<button type="button" class="ted-hl" data-w="${esc(r.w.id)}" aria-expanded="false">${esc(p.text.slice(r.i, r.e))}</button>`; at = r.e; });
+      return out + esc(p.text.slice(at));
+    };
+    box.innerHTML = `<div class="ted-script">${t.transcript.map(p => `<div class="ted-para"><span class="ted-stamp">${esc(p.t)}</span><p>${marked(p)}</p></div>`).join('')}</div>
+      <p class="small muted">${T('Source', '출처')}: ${esc(t.transcriptSrc || '')}</p>`;
+    const close = () => { box.querySelectorAll('.ted-pop').forEach(x => x.remove()); box.querySelectorAll('.ted-hl[aria-expanded="true"]').forEach(x => x.setAttribute('aria-expanded', 'false')); };
+    const open = b => {
+      const was = b.getAttribute('aria-expanded') === 'true'; close(); if (was) return;
+      const w = t.words.find(x => x.id === b.dataset.w); b.setAttribute('aria-expanded', 'true');
+      b.closest('.ted-para').insertAdjacentHTML('beforeend', `<div class="ted-pop stack" style="gap:6px">${wordCard(w)}${tedTags(w)}</div>`);
+    };
+    box.querySelector('.ted-script').addEventListener('click', e => { const b = e.target.closest('.ted-hl'); if (b) open(b); });
+    if (focusId) {
+      const b = box.querySelector(`.ted-hl[data-w="${focusId}"]`);
+      if (b) { b.classList.add('flash'); setTimeout(() => b.classList.remove('flash'), 1600); b.closest('.ted-para').scrollIntoView({block: 'start'}); }
+    }
+  };
+  const setTab = (tab, focusId) => {
+    f.tab = tab;
+    view().querySelectorAll('[data-tab]').forEach(x => x.setAttribute('aria-pressed', x.dataset.tab === tab));
+    if (tab === 'script') drawScript(focusId); else drawList();
+  };
+  view().querySelectorAll('[data-tab]').forEach(b => b.addEventListener('click', () => setTab(b.dataset.tab)));
+  setTab(f.tab);
 }
 
 /* curriculum dialog */
