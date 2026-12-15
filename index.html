@@ -241,6 +241,8 @@ main.full{padding-block:0 64px}
 .ted-para .ted-stamp{font-size:.78rem;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:.3em}
 .ted-para p{margin:0;font-family:var(--font-read);line-height:1.75}
 .ted-para .ted-pop{grid-column:2}
+.ted-tbl tr.ted-xrow td{padding:4px 8px 14px;background:transparent}
+.ted-tbl tr.ted-xrow td > *{max-width:640px}
 .ted-para .ted-who{display:block;font-family:var(--font-ui);font-size:.78rem;font-weight:600;color:var(--accent)}
 .ted-hl{border:0;background:none;padding:0 1px;margin:0;font:inherit;color:inherit;line-height:inherit;cursor:pointer;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:4px;border-radius:3px}
 .ted-hl[aria-expanded="true"],.ted-hl.flash{background:var(--accent-soft);color:var(--accent)}
@@ -1756,8 +1758,7 @@ async function viewTed(id) {
       </div>
       <p class="small muted" id="tedDesc"></p>
       <div class="row"><button class="btn primary" type="button" id="tedGo"></button></div>
-      <div class="tbl-wrap"><table class="ted-tbl" id="tedT"></table></div>
-      <div id="tedW"></div>`;
+      <div class="tbl-wrap"><table class="ted-tbl" id="tedT"></table></div>`;
     const rows = () => {
       const ws = list(), g = G.find(x => x.k === f.g);
       document.getElementById('tedDesc').textContent = g ? g.desc : (S.ted.intro || '');
@@ -1766,7 +1767,6 @@ async function viewTed(id) {
       document.getElementById('tedT').innerHTML = `<tr><th class="num">${T('Time', '시점')}</th><th>${T('Term', '단어')}</th><th>${T('POS', '품사')}</th><th>${T('Meaning', '뜻')}</th><th>${T('In the talk', '강연 구절')}</th><th></th></tr>` +
         (ws.map(w => `<tr data-id="${esc(w.id)}"><td class="num small">${hasTr && w.hit ? `<button type="button" class="ted-time" data-jump="${esc(w.id)}" title="${T('Show in transcript', '대본에서 보기')}">${esc(w.time)}</button>` : `<span class="muted">${esc(w.time)}</span>`}</td><td class="ted-w">${esc(w.word)}</td><td class="small">${esc(posLabel(w.pos))}</td><td>${esc(w.meaning)}</td><td class="ted-q">${esc(w.example.en)}<span class="ko">${esc(w.example.ko)}</span></td><td>${tedTags(w)}</td></tr>`).join('')
         || `<tr><td colspan="6" class="muted">${T('No terms match.', '조건에 맞는 단어가 없습니다.')}</td></tr>`);
-      document.getElementById('tedW').innerHTML = '';
     };
     rows();
     box.querySelectorAll('[data-g]').forEach(b => b.addEventListener('click', () => { f.g = b.dataset.g; box.querySelectorAll('[data-g]').forEach(x => x.setAttribute('aria-pressed', x === b)); rows(); }));
@@ -1776,9 +1776,12 @@ async function viewTed(id) {
       if (e.target.closest('a')) return;
       const j = e.target.closest('[data-jump]'); if (j) { setTab('script', j.dataset.jump); return; }
       const tr = e.target.closest('tr[data-id]'); if (!tr) return;
-      const w = t.words.find(x => x.id === tr.dataset.id), wd = document.getElementById('tedW');
-      box.querySelectorAll('tr.on').forEach(x => x.classList.remove('on')); tr.classList.add('on');
-      wd.innerHTML = wordCard(w); wd.scrollIntoView({block: 'nearest', behavior: 'smooth'});
+      // The card opens in a row right under the clicked term (no scrolling); clicking the term again closes it.
+      const was = tr.classList.contains('on');
+      box.querySelectorAll('tr.ted-xrow').forEach(x => x.remove()); box.querySelectorAll('tr.on').forEach(x => x.classList.remove('on'));
+      if (was) return;
+      const w = t.words.find(x => x.id === tr.dataset.id); tr.classList.add('on');
+      tr.insertAdjacentHTML('afterend', `<tr class="ted-xrow"><td colspan="6">${wordCard(w)}</td></tr>`);
     });
     document.getElementById('tedGo').addEventListener('click', () => {
       const ws = list(); if (!ws.length) return;
