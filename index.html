@@ -236,6 +236,7 @@ main.full{padding-block:0 64px}
 .ted-para .ted-stamp{font-size:.78rem;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:.3em}
 .ted-para p{margin:0;font-family:var(--font-read);line-height:1.75}
 .ted-para .ted-pop{grid-column:2}
+.ted-para .ted-who{display:block;font-family:var(--font-ui);font-size:.78rem;font-weight:600;color:var(--accent)}
 .ted-hl{border:0;background:none;padding:0 1px;margin:0;font:inherit;color:inherit;line-height:inherit;cursor:pointer;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:4px;border-radius:3px}
 .ted-hl[aria-expanded="true"],.ted-hl.flash{background:var(--accent-soft);color:var(--accent)}
 .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
@@ -1771,7 +1772,7 @@ async function viewTed(id) {
       rs.forEach(r => { if (r.i < at) return; out += esc(p.text.slice(at, r.i)) + `<button type="button" class="ted-hl" data-w="${esc(r.w.id)}" aria-expanded="false">${esc(p.text.slice(r.i, r.e))}</button>`; at = r.e; });
       return out + esc(p.text.slice(at));
     };
-    box.innerHTML = `<div class="ted-script">${t.transcript.map(p => `<div class="ted-para"><span class="ted-stamp">${esc(p.t)}</span><p>${marked(p)}</p></div>`).join('')}</div>
+    box.innerHTML = `<div class="ted-script">${t.transcript.map(p => `<div class="ted-para"><span class="ted-stamp">${esc(p.t)}</span><p>${p.who ? `<span class="ted-who">${esc(p.who)}</span>` : ''}${marked(p)}</p></div>`).join('')}</div>
       <p class="small muted">${T('Source', '출처')}: ${esc(t.transcriptSrc || '')}</p>`;
     const close = () => { box.querySelectorAll('.ted-pop').forEach(x => x.remove()); box.querySelectorAll('.ted-hl[aria-expanded="true"]').forEach(x => x.setAttribute('aria-expanded', 'false')); };
     const open = b => {

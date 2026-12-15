@@ -1295,6 +1295,1557 @@
       "transcriptSrc": "TED Talks Daily (TED) · 자동 전사 HappyScribe · CC BY-NC-ND 4.0"
     },
     {
+      "id": "ted03",
+      "title": "Clean energy got 99% cheaper. Why aren't we using it more?",
+      "titleKo": "청정 에너지는 99% 싸졌다. 왜 더 많이 쓰지 않을까?",
+      "speaker": "Tom Steyer · Amy Harder",
+      "role": "투자자 · 기후 활동가와 에너지 전문 기자의 대담",
+      "event": "TED Countdown: The Next 10 (캘리포니아 버클리, 2026년)",
+      "published": "2026-12-10",
+      "length": "12:50",
+      "show": "TED Talks Daily",
+      "talkUrl": "https://www.ted.com/talks/tom_steyer_amy_harder_clean_energy_got_99_cheaper_why_aren_t_we_using_it_more",
+      "range": "팟캐스트 04:06 ~ 16:37 (앞뒤는 진행자 소개 · 광고)",
+      "summary": "태양광 · 풍력 · 배터리 비용은 2000년 이후 99% 내려갔고, 세계 새 발전량의 90% 넘게가 재생 에너지예요. 그런데도 미국은 데이터 센터용 천연가스 발전소를 크게 늘리고 있어요. Steyer 는 유권자에게는 기후보다 전기 요금 같은 생활비로 말해야 하고, 전력망 정보 기술로 공급 안정 문제를 풀 수 있다고 말해요.",
+      "notes": [
+        "대본은 HappyScribe 음성 자동 인식 결과예요. TED 공식 대본이 아직 없어요. 강연 부분(팟캐스트 04:06~16:37)만 실었어요.",
+        "두 사람의 대담이라 문단마다 말한 사람을 표시했어요.",
+        "말하다 끊기거나 고쳐 말한 곳(The availability and reliability of supplies as being very we don't think there's going to be no one here thinks 등)은 들린 대로 두었어요. 예문으로 외우지 마세요.",
+        "a job one 은 job one(가장 먼저 할 일)으로 들리지만 확인할 수 없어 들린 대로 두었어요."
+      ],
+      "groups": [
+        {
+          "k": "toeic",
+          "title": "토익 빈출 단어",
+          "desc": "TSL(토익 단어 목록) · NGSL 상위 단어 중 비즈니스 지문에 자주 나오는 단어예요. 먼저 보세요."
+        },
+        {
+          "k": "talk",
+          "title": "강연 이해용 단어",
+          "desc": "토익에는 덜 나오지만 이 강연을 이해하는 데 필요한 단어예요."
+        },
+        {
+          "k": "phrase",
+          "title": "표현",
+          "desc": "두 단어 이상이 묶여 한 뜻이 되는 표현이에요."
+        }
+      ],
+      "words": [
+        {
+          "id": "ted03-001",
+          "g": "phrase",
+          "word": "wear many hats",
+          "pos": "phr",
+          "meaning": "여러 역할을 맡다",
+          "time": "04:06",
+          "example": {
+            "en": "You have worn a lot of hats in your career",
+            "ko": "당신은 경력에서 여러 역할을 맡아 왔다"
+          },
+          "hit": "worn a lot of hats"
+        },
+        {
+          "id": "ted03-002",
+          "g": "toeic",
+          "word": "investor",
+          "pos": "n",
+          "meaning": "투자자",
+          "time": "04:06",
+          "mod": "d01 investment",
+          "example": {
+            "en": "You have an investor hat",
+            "ko": "당신은 투자자이기도 하다"
+          },
+          "hit": "investor"
+        },
+        {
+          "id": "ted03-003",
+          "g": "phrase",
+          "word": "make progress",
+          "pos": "phr",
+          "meaning": "진전을 이루다",
+          "time": "04:06",
+          "example": {
+            "en": "why do you think it has been so difficult to make progress on climate change?",
+            "ko": "기후 변화 문제에서 진전을 이루기가 왜 그렇게 어려웠다고 보나?"
+          },
+          "hit": "make progress"
+        },
+        {
+          "id": "ted03-004",
+          "g": "toeic",
+          "word": "roughly",
+          "pos": "ad",
+          "meaning": "대략",
+          "time": "04:27",
+          "ngsl": 2450,
+          "example": {
+            "en": "which is roughly 20 years",
+            "ko": "대략 20년"
+          },
+          "hit": "roughly"
+        },
+        {
+          "id": "ted03-005",
+          "g": "toeic",
+          "word": "dramatically",
+          "pos": "ad",
+          "meaning": "크게, 극적으로",
+          "time": "04:27",
+          "ngsl": 2524,
+          "example": {
+            "en": "the facts on the ground have dramatically changed",
+            "ko": "현장의 사실이 크게 바뀌었다"
+          },
+          "hit": "dramatically"
+        },
+        {
+          "id": "ted03-006",
+          "g": "toeic",
+          "word": "originally",
+          "pos": "ad",
+          "meaning": "원래, 처음에는",
+          "time": "04:27",
+          "ngsl": 1943,
+          "example": {
+            "en": "originally the issue was that renewable energy",
+            "ko": "원래 문제는 재생 에너지가"
+          },
+          "hit": "originally"
+        },
+        {
+          "id": "ted03-007",
+          "g": "toeic",
+          "word": "renewable",
+          "pos": "a",
+          "meaning": "재생 가능한; (계약이) 갱신 가능한",
+          "time": "04:27",
+          "mod": "d02 renewal",
+          "example": {
+            "en": "renewable energy and the technology straight up didn't compete with fossil fuels",
+            "ko": "재생 에너지와 기술은 화석 연료와 아예 경쟁이 되지 않았다"
+          },
+          "hit": "renewable"
+        },
+        {
+          "id": "ted03-008",
+          "g": "toeic",
+          "word": "compete",
+          "pos": "v",
+          "meaning": "경쟁하다",
+          "time": "04:27",
+          "ngsl": 1683,
+          "example": {
+            "en": "didn't compete with fossil fuels",
+            "ko": "화석 연료와 경쟁이 되지 않았다"
+          },
+          "hit": "compete"
+        },
+        {
+          "id": "ted03-009",
+          "g": "talk",
+          "word": "fossil fuel",
+          "pos": "n",
+          "meaning": "화석 연료(석유 · 석탄 · 가스)",
+          "time": "04:27",
+          "example": {
+            "en": "didn't compete with fossil fuels",
+            "ko": "화석 연료와 경쟁이 되지 않았다"
+          },
+          "hit": "fossil fuels"
+        },
+        {
+          "id": "ted03-010",
+          "g": "toeic",
+          "word": "battery",
+          "pos": "n",
+          "meaning": "배터리, 전지",
+          "time": "04:27",
+          "tsl": 165,
+          "example": {
+            "en": "the cost of solar and wind and batteries have all gone down by 99 percent",
+            "ko": "태양광 · 풍력 · 배터리 비용이 모두 99% 내려갔다"
+          },
+          "hit": "batteries"
+        },
+        {
+          "id": "ted03-011",
+          "g": "phrase",
+          "word": "playing field",
+          "pos": "phr",
+          "meaning": "경쟁 조건, 경쟁의 장",
+          "time": "04:27",
+          "example": {
+            "en": "So the playing field, the competitive market, has completely changed",
+            "ko": "그래서 경쟁 조건, 즉 경쟁 시장이 완전히 바뀌었다"
+          },
+          "hit": "playing field"
+        },
+        {
+          "id": "ted03-012",
+          "g": "toeic",
+          "word": "competitive",
+          "pos": "a",
+          "meaning": "경쟁의, 경쟁력 있는",
+          "time": "04:27",
+          "ngsl": 1824,
+          "example": {
+            "en": "the competitive market",
+            "ko": "경쟁 시장"
+          },
+          "hit": "competitive"
+        },
+        {
+          "id": "ted03-013",
+          "g": "toeic",
+          "word": "adoption",
+          "pos": "n",
+          "meaning": "채택, 도입",
+          "time": "05:00",
+          "example": {
+            "en": "what was causing the adoption of renewables to be slower",
+            "ko": "재생 에너지 도입을 더디게 만들던 것"
+          },
+          "hit": "adoption"
+        },
+        {
+          "id": "ted03-014",
+          "g": "phrase",
+          "word": "on one's side",
+          "pos": "phr",
+          "meaning": "~에게 유리한, ~의 편인",
+          "time": "05:00",
+          "example": {
+            "en": "the technology and the costs are on our side",
+            "ko": "기술과 비용이 우리에게 유리하다"
+          },
+          "hit": "on our side"
+        },
+        {
+          "id": "ted03-015",
+          "g": "toeic",
+          "word": "existing",
+          "pos": "a",
+          "meaning": "기존의",
+          "time": "05:00",
+          "example": {
+            "en": "the existing fossil fuel interests",
+            "ko": "기존 화석 연료 업계"
+          },
+          "hit": "existing"
+        },
+        {
+          "id": "ted03-016",
+          "g": "toeic",
+          "word": "subsidize",
+          "pos": "v",
+          "meaning": "보조금을 주다",
+          "time": "05:00",
+          "tsl": 1087,
+          "example": {
+            "en": "using government to subsidize them",
+            "ko": "정부를 이용해 자신들에게 보조금을 주게 한다"
+          },
+          "hit": "subsidize"
+        },
+        {
+          "id": "ted03-017",
+          "g": "toeic",
+          "word": "campaign",
+          "pos": "n",
+          "meaning": "(선거 · 광고) 캠페인",
+          "time": "05:28",
+          "example": {
+            "en": "you ran your campaign for governor on affordability",
+            "ko": "당신은 생활비 부담을 내세워 주지사 선거 운동을 했다"
+          },
+          "hit": "campaign"
+        },
+        {
+          "id": "ted03-018",
+          "g": "toeic",
+          "word": "affordability",
+          "pos": "n",
+          "meaning": "감당할 수 있는 가격, 생활비 부담",
+          "time": "05:28",
+          "mod": "d03 affordable",
+          "example": {
+            "en": "They're focusing on affordability",
+            "ko": "그들은 생활비 부담 문제에 집중하고 있다"
+          },
+          "hit": "affordability"
+        },
+        {
+          "id": "ted03-019",
+          "g": "phrase",
+          "word": "resonate with",
+          "pos": "phr",
+          "meaning": "~의 공감을 얻다",
+          "time": "05:28",
+          "example": {
+            "en": "climate change just doesn't resonate with voters",
+            "ko": "기후 변화가 유권자의 공감을 얻지 못한다"
+          },
+          "hit": "resonate with"
+        },
+        {
+          "id": "ted03-020",
+          "g": "toeic",
+          "word": "reasonably",
+          "pos": "ad",
+          "meaning": "꽤, 상당히; 합리적으로",
+          "time": "05:45",
+          "ngsl": 2718,
+          "example": {
+            "en": "points that are reasonably far off",
+            "ko": "꽤 먼 이야기로 느껴지는 논점"
+          },
+          "hit": "reasonably"
+        },
+        {
+          "id": "ted03-021",
+          "g": "toeic",
+          "word": "internal",
+          "pos": "a",
+          "meaning": "내부의; (엔진) 내연의",
+          "time": "05:45",
+          "ngsl": 1517,
+          "example": {
+            "en": "If they're still driving an internal combustion car",
+            "ko": "아직 내연 기관 차를 몬다면"
+          },
+          "hit": "internal"
+        },
+        {
+          "id": "ted03-022",
+          "g": "toeic",
+          "word": "gasoline",
+          "pos": "n",
+          "meaning": "휘발유",
+          "time": "05:45",
+          "tsl": 575,
+          "example": {
+            "en": "they know their gasoline costs",
+            "ko": "그들은 휘발유 값을 안다"
+          },
+          "hit": "gasoline"
+        },
+        {
+          "id": "ted03-023",
+          "g": "toeic",
+          "word": "insure",
+          "pos": "v",
+          "meaning": "보험에 들다",
+          "time": "05:45",
+          "ngsl": 2805,
+          "example": {
+            "en": "how much it costs to insure their houses against fire and flood",
+            "ko": "집에 화재 · 홍수 보험을 드는 데 얼마가 드는지"
+          },
+          "hit": "insure"
+        },
+        {
+          "id": "ted03-024",
+          "g": "phrase",
+          "word": "to a large extent",
+          "pos": "phr",
+          "meaning": "상당 부분, 대체로",
+          "time": "05:45",
+          "example": {
+            "en": "They know to a large extent that food prices are going up",
+            "ko": "식료품 가격이 오르고 있다는 것은 대체로 안다"
+          },
+          "hit": "to a large extent"
+        },
+        {
+          "id": "ted03-025",
+          "g": "phrase",
+          "word": "stretched for money",
+          "pos": "phr",
+          "meaning": "돈에 쪼들리는",
+          "time": "06:20",
+          "example": {
+            "en": "people are absolutely stretched for money",
+            "ko": "사람들이 몹시 돈에 쪼들린다"
+          },
+          "hit": "stretched for money"
+        },
+        {
+          "id": "ted03-026",
+          "g": "toeic",
+          "word": "deploy",
+          "pos": "v",
+          "meaning": "(기술 · 인력을) 배치하다, 도입하다",
+          "time": "06:20",
+          "example": {
+            "en": "how deploying them can drop their costs",
+            "ko": "그 기술을 도입하면 비용을 어떻게 낮출 수 있는지"
+          },
+          "hit": "deploying"
+        },
+        {
+          "id": "ted03-027",
+          "g": "phrase",
+          "word": "take control of",
+          "pos": "phr",
+          "meaning": "~을 장악하다, 통제권을 잡다",
+          "time": "06:55",
+          "example": {
+            "en": "if we see some Democrats take control of a greater part of Washington",
+            "ko": "민주당이 워싱턴의 더 큰 부분을 장악한다면"
+          },
+          "hit": "take control of"
+        },
+        {
+          "id": "ted03-028",
+          "g": "toeic",
+          "word": "legislation",
+          "pos": "n",
+          "meaning": "법률, 입법",
+          "time": "07:03",
+          "ngsl": 1735,
+          "example": {
+            "en": "what kind of legislation people can pass",
+            "ko": "어떤 법을 통과시킬 수 있는지"
+          },
+          "hit": "legislation"
+        },
+        {
+          "id": "ted03-029",
+          "g": "talk",
+          "word": "moot",
+          "pos": "a",
+          "meaning": "논의할 의미가 없는",
+          "time": "07:03",
+          "example": {
+            "en": "is mostly moot",
+            "ko": "대체로 논의할 의미가 없다"
+          },
+          "hit": "moot"
+        },
+        {
+          "id": "ted03-030",
+          "g": "toeic",
+          "word": "oversight",
+          "pos": "n",
+          "meaning": "감독; 실수, 간과",
+          "time": "07:03",
+          "example": {
+            "en": "we can have oversight",
+            "ko": "감독은 할 수 있다"
+          },
+          "hit": "oversight"
+        },
+        {
+          "id": "ted03-031",
+          "g": "phrase",
+          "word": "insist on",
+          "pos": "phr",
+          "meaning": "~을 강하게 요구하다, 고집하다",
+          "time": "07:03",
+          "example": {
+            "en": "we can have people insisting on learning things",
+            "ko": "사실을 알아내라고 강하게 요구할 수 있다"
+          },
+          "hit": "insisting on"
+        },
+        {
+          "id": "ted03-032",
+          "g": "phrase",
+          "word": "set the stage for",
+          "pos": "phr",
+          "meaning": "~의 발판을 마련하다",
+          "time": "07:03",
+          "example": {
+            "en": "we can set the stage for a time when legislation can actually happen",
+            "ko": "실제로 법이 만들어질 때를 위한 발판을 마련할 수 있다"
+          },
+          "hit": "set the stage for"
+        },
+        {
+          "id": "ted03-033",
+          "g": "toeic",
+          "word": "framework",
+          "pos": "n",
+          "meaning": "틀, 체계",
+          "time": "07:03",
+          "ngsl": 2044,
+          "example": {
+            "en": "can we change the framework for people thinking about energy",
+            "ko": "사람들이 에너지를 생각하는 틀을 바꿀 수 있을까"
+          },
+          "hit": "framework"
+        },
+        {
+          "id": "ted03-034",
+          "g": "toeic",
+          "word": "establish",
+          "pos": "v",
+          "meaning": "확립하다; 설립하다",
+          "time": "07:36",
+          "example": {
+            "en": "if we establish that, we're going to get a lot of good legislation",
+            "ko": "그것을 확립하면 좋은 법이 많이 나올 것이다"
+          },
+          "hit": "establish"
+        },
+        {
+          "id": "ted03-035",
+          "g": "toeic",
+          "word": "permit",
+          "pos": "v",
+          "meaning": "허가하다; (n) 허가증",
+          "time": "07:48",
+          "ngsl": 1589,
+          "example": {
+            "en": "it's debating a permitting bill",
+            "ko": "인허가 법안을 논의하고 있다"
+          },
+          "hit": "permitting"
+        },
+        {
+          "id": "ted03-036",
+          "g": "toeic",
+          "word": "bill",
+          "pos": "n",
+          "meaning": "법안; 청구서, 계산서",
+          "time": "07:48",
+          "ngsl": 888,
+          "example": {
+            "en": "it's debating a permitting bill",
+            "ko": "인허가 법안을 논의하고 있다"
+          },
+          "hit": "bill"
+        },
+        {
+          "id": "ted03-037",
+          "g": "phrase",
+          "word": "to the degree that",
+          "pos": "phr",
+          "meaning": "~하는 한, ~하는 만큼",
+          "time": "07:48",
+          "example": {
+            "en": "to the degree that you've been following this debate",
+            "ko": "당신이 이 논쟁을 지켜봐 온 만큼"
+          },
+          "hit": "to the degree that"
+        },
+        {
+          "id": "ted03-038",
+          "g": "toeic",
+          "word": "balance",
+          "pos": "v",
+          "meaning": "균형을 맞추다",
+          "time": "07:48",
+          "ngsl": 907,
+          "example": {
+            "en": "how do you balance the need to build new clean energy",
+            "ko": "새 청정 에너지를 지을 필요와 어떻게 균형을 맞추나"
+          },
+          "hit": "balance"
+        },
+        {
+          "id": "ted03-039",
+          "g": "toeic",
+          "word": "ensure",
+          "pos": "v",
+          "meaning": "보장하다, 확실히 하다",
+          "time": "07:48",
+          "ngsl": 1153,
+          "example": {
+            "en": "the need to ensure that communities have a say",
+            "ko": "지역 사회가 발언권을 갖도록 보장할 필요"
+          },
+          "hit": "ensure"
+        },
+        {
+          "id": "ted03-040",
+          "g": "phrase",
+          "word": "have a say in",
+          "pos": "phr",
+          "meaning": "~에 발언권이 있다",
+          "time": "07:48",
+          "example": {
+            "en": "communities have a say in the infrastructure that's built around them",
+            "ko": "지역 사회가 주변에 지어지는 시설에 발언권을 갖다"
+          },
+          "hit": "have a say in"
+        },
+        {
+          "id": "ted03-041",
+          "g": "toeic",
+          "word": "infrastructure",
+          "pos": "n",
+          "meaning": "기반 시설, 인프라",
+          "time": "07:48",
+          "example": {
+            "en": "the infrastructure that's built around them",
+            "ko": "주변에 지어지는 기반 시설"
+          },
+          "hit": "infrastructure"
+        },
+        {
+          "id": "ted03-042",
+          "g": "phrase",
+          "word": "by the time",
+          "pos": "phr",
+          "meaning": "~할 때쯤에는 (뒤에 완료 시제가 자주 온다)",
+          "time": "08:18",
+          "example": {
+            "en": "by the time we've built it and permitted it and it's in use",
+            "ko": "그것을 짓고 허가하고 쓰기 시작할 때쯤에는"
+          },
+          "hit": "by the time"
+        },
+        {
+          "id": "ted03-043",
+          "g": "toeic",
+          "word": "afford",
+          "pos": "v",
+          "meaning": "(~할) 여유가 있다",
+          "time": "08:18",
+          "mod": "d03 affordable",
+          "example": {
+            "en": "way longer than we can afford",
+            "ko": "우리가 감당할 수 있는 것보다 훨씬 오래"
+          },
+          "hit": "afford"
+        },
+        {
+          "id": "ted03-044",
+          "g": "toeic",
+          "word": "marketplace",
+          "pos": "n",
+          "meaning": "시장",
+          "time": "08:18",
+          "example": {
+            "en": "in the marketplace we have much cheaper renewables",
+            "ko": "시장에는 훨씬 싼 재생 에너지가 있다"
+          },
+          "hit": "marketplace"
+        },
+        {
+          "id": "ted03-045",
+          "g": "toeic",
+          "word": "generation",
+          "pos": "n",
+          "meaning": "(전기) 생산, 발전; 세대",
+          "time": "08:18",
+          "ngsl": 998,
+          "example": {
+            "en": "over 90 percent of new electricity generation",
+            "ko": "새 발전량의 90% 넘게"
+          },
+          "hit": "generation"
+        },
+        {
+          "id": "ted03-046",
+          "g": "talk",
+          "word": "outlier",
+          "pos": "n",
+          "meaning": "이례적인 예외",
+          "time": "08:57",
+          "example": {
+            "en": "the United States is an extreme outlier",
+            "ko": "미국은 극단적인 예외다"
+          },
+          "hit": "outlier"
+        },
+        {
+          "id": "ted03-047",
+          "g": "toeic",
+          "word": "vehicle",
+          "pos": "n",
+          "meaning": "차량",
+          "time": "08:57",
+          "ngsl": 1408,
+          "example": {
+            "en": "the slow movement towards electric vehicles",
+            "ko": "전기차로 가는 더딘 움직임"
+          },
+          "hit": "vehicles"
+        },
+        {
+          "id": "ted03-048",
+          "g": "toeic",
+          "word": "adopt",
+          "pos": "v",
+          "meaning": "채택하다, 도입하다",
+          "time": "08:57",
+          "ngsl": 1243,
+          "example": {
+            "en": "We are extremely slow in adopting all of the new electricity-based products",
+            "ko": "우리는 전기 기반 신제품 도입이 몹시 느리다"
+          },
+          "hit": "adopting"
+        },
+        {
+          "id": "ted03-049",
+          "g": "toeic",
+          "word": "administration",
+          "pos": "n",
+          "meaning": "행정부; 관리, 운영",
+          "time": "08:57",
+          "ngsl": 1046,
+          "example": {
+            "en": "our administration is trying to convince us of something that is not true",
+            "ko": "우리 행정부는 사실이 아닌 것을 믿게 하려 한다"
+          },
+          "hit": "administration"
+        },
+        {
+          "id": "ted03-050",
+          "g": "toeic",
+          "word": "convince",
+          "pos": "v",
+          "meaning": "납득시키다, 설득하다",
+          "time": "08:57",
+          "ngsl": 1358,
+          "example": {
+            "en": "trying to convince us of something that is not true",
+            "ko": "사실이 아닌 것을 믿게 하려 한다"
+          },
+          "hit": "convince"
+        },
+        {
+          "id": "ted03-051",
+          "g": "toeic",
+          "word": "prosperous",
+          "pos": "a",
+          "meaning": "번영하는, 번창하는",
+          "time": "08:57",
+          "example": {
+            "en": "most prosperous and secure",
+            "ko": "가장 번영하고 안전한"
+          },
+          "hit": "prosperous"
+        },
+        {
+          "id": "ted03-052",
+          "g": "toeic",
+          "word": "secure",
+          "pos": "a",
+          "meaning": "안전한, 안정된",
+          "time": "08:57",
+          "mod": "d02 security",
+          "example": {
+            "en": "most prosperous and secure",
+            "ko": "가장 번영하고 안전한"
+          },
+          "hit": "secure"
+        },
+        {
+          "id": "ted03-053",
+          "g": "talk",
+          "word": "buildout",
+          "pos": "n",
+          "meaning": "(시설의) 대규모 확충",
+          "time": "09:32",
+          "example": {
+            "en": "a humongous buildout of natural gas for the AI boom",
+            "ko": "AI 붐에 맞춘 천연가스 시설의 엄청난 확충"
+          },
+          "hit": "buildout"
+        },
+        {
+          "id": "ted03-054",
+          "g": "toeic",
+          "word": "boom",
+          "pos": "n",
+          "meaning": "호황, 붐",
+          "time": "09:32",
+          "ngsl": 2545,
+          "example": {
+            "en": "for the AI boom",
+            "ko": "AI 붐에 맞춰"
+          },
+          "hit": "boom"
+        },
+        {
+          "id": "ted03-055",
+          "g": "toeic",
+          "word": "memo",
+          "pos": "n",
+          "meaning": "회람, 메모 (get the memo: 사정을 알아차리다)",
+          "time": "09:32",
+          "tsl": 6,
+          "example": {
+            "en": "They clearly haven't gotten your memo",
+            "ko": "그들은 당신의 메시지를 분명히 못 받은 것 같다"
+          },
+          "hit": "memo"
+        },
+        {
+          "id": "ted03-056",
+          "g": "toeic",
+          "word": "impact",
+          "pos": "n",
+          "meaning": "영향, 충격",
+          "time": "09:47",
+          "tsl": 171,
+          "example": {
+            "en": "the impact of climate change",
+            "ko": "기후 변화의 영향"
+          },
+          "hit": "impact"
+        },
+        {
+          "id": "ted03-057",
+          "g": "toeic",
+          "word": "propose",
+          "pos": "v",
+          "meaning": "제안하다",
+          "time": "09:47",
+          "mod": "d02 proposal",
+          "example": {
+            "en": "the proposed number of natural gas plants for data centers",
+            "ko": "데이터 센터용으로 제안된 천연가스 발전소 수"
+          },
+          "hit": "proposed"
+        },
+        {
+          "id": "ted03-058",
+          "g": "toeic",
+          "word": "plant",
+          "pos": "n",
+          "meaning": "공장, 발전소",
+          "time": "09:47",
+          "example": {
+            "en": "natural gas plants for data centers",
+            "ko": "데이터 센터용 천연가스 발전소"
+          },
+          "hit": "plants"
+        },
+        {
+          "id": "ted03-059",
+          "g": "phrase",
+          "word": "come to a conclusion",
+          "pos": "phr",
+          "meaning": "결론에 이르다",
+          "time": "10:43",
+          "example": {
+            "en": "people have come to the correct conclusion",
+            "ko": "사람들은 옳은 결론에 이르렀다"
+          },
+          "hit": "come to the correct conclusion"
+        },
+        {
+          "id": "ted03-060",
+          "g": "toeic",
+          "word": "availability",
+          "pos": "n",
+          "meaning": "이용 가능성, 공급 가능 여부",
+          "time": "11:21",
+          "mod": "d02 availability",
+          "tsl": 229,
+          "example": {
+            "en": "The availability and reliability of supplies",
+            "ko": "공급의 가용성과 신뢰성"
+          },
+          "hit": "availability"
+        },
+        {
+          "id": "ted03-061",
+          "g": "toeic",
+          "word": "reliability",
+          "pos": "n",
+          "meaning": "신뢰성",
+          "time": "11:21",
+          "mod": "d03 reliable",
+          "tsl": 942,
+          "example": {
+            "en": "The availability and reliability of supplies",
+            "ko": "공급의 가용성과 신뢰성"
+          },
+          "hit": "reliability"
+        },
+        {
+          "id": "ted03-062",
+          "g": "toeic",
+          "word": "supply",
+          "pos": "n",
+          "meaning": "공급; (pl.) 물품, 비품",
+          "time": "11:21",
+          "ngsl": 814,
+          "example": {
+            "en": "The availability and reliability of supplies",
+            "ko": "공급의 가용성과 신뢰성"
+          },
+          "hit": "supplies"
+        },
+        {
+          "id": "ted03-063",
+          "g": "toeic",
+          "word": "emission",
+          "pos": "n",
+          "meaning": "(가스 등의) 배출(량)",
+          "time": "11:21",
+          "example": {
+            "en": "they're actually costing out emissions",
+            "ko": "실제로 배출량을 비용으로 계산하고 있다"
+          },
+          "hit": "emissions"
+        },
+        {
+          "id": "ted03-064",
+          "g": "phrase",
+          "word": "cost out",
+          "pos": "phr",
+          "meaning": "비용을 산정하다",
+          "time": "11:21",
+          "example": {
+            "en": "they're actually costing out emissions",
+            "ko": "실제로 배출량을 비용으로 계산하고 있다"
+          },
+          "hit": "costing out"
+        },
+        {
+          "id": "ted03-065",
+          "g": "toeic",
+          "word": "approximately",
+          "pos": "ad",
+          "meaning": "대략, 거의",
+          "time": "11:21",
+          "mod": "d04 approximately",
+          "example": {
+            "en": "approximately as dirty as coal",
+            "ko": "석탄만큼 거의 더럽다"
+          },
+          "hit": "approximately"
+        },
+        {
+          "id": "ted03-066",
+          "g": "toeic",
+          "word": "blow",
+          "pos": "n",
+          "meaning": "타격",
+          "time": "11:58",
+          "example": {
+            "en": "a huge blow to our climate ambitions",
+            "ko": "기후 목표에 큰 타격"
+          },
+          "hit": "blow"
+        },
+        {
+          "id": "ted03-067",
+          "g": "talk",
+          "word": "ambition",
+          "pos": "n",
+          "meaning": "목표, 야망",
+          "time": "11:58",
+          "example": {
+            "en": "a huge blow to our climate ambitions",
+            "ko": "기후 목표에 큰 타격"
+          },
+          "hit": "ambitions"
+        },
+        {
+          "id": "ted03-068",
+          "g": "phrase",
+          "word": "bottom line",
+          "pos": "phr",
+          "meaning": "최종 손익(순이익); 핵심",
+          "time": "11:58",
+          "example": {
+            "en": "they run computer programs and they get to a bottom line",
+            "ko": "컴퓨터로 계산해서 최종 손익을 낸다"
+          },
+          "hit": "bottom line"
+        },
+        {
+          "id": "ted03-069",
+          "g": "toeic",
+          "word": "low-cost",
+          "pos": "a",
+          "meaning": "저가의",
+          "time": "12:34",
+          "example": {
+            "en": "It's a low-cost Southwest Airlines kind of airline",
+            "ko": "Southwest 항공 같은 저가 항공사다"
+          },
+          "hit": "low-cost"
+        },
+        {
+          "id": "ted03-070",
+          "g": "toeic",
+          "word": "run",
+          "pos": "v",
+          "meaning": "운영하다, 경영하다",
+          "time": "12:34",
+          "example": {
+            "en": "it's run by",
+            "ko": "~가 운영한다"
+          },
+          "hit": "run"
+        },
+        {
+          "id": "ted03-071",
+          "g": "toeic",
+          "word": "double",
+          "pos": "v",
+          "meaning": "두 배로 늘리다",
+          "time": "13:05",
+          "ngsl": 1096,
+          "example": {
+            "en": "he can double his net income",
+            "ko": "순이익을 두 배로 늘릴 수 있다"
+          },
+          "hit": "double"
+        },
+        {
+          "id": "ted03-072",
+          "g": "phrase",
+          "word": "net income",
+          "pos": "phr",
+          "meaning": "순이익",
+          "time": "13:05",
+          "example": {
+            "en": "he can double his net income",
+            "ko": "순이익을 두 배로 늘릴 수 있다"
+          },
+          "hit": "net income"
+        },
+        {
+          "id": "ted03-073",
+          "g": "toeic",
+          "word": "charge",
+          "pos": "v",
+          "meaning": "(요금을) 청구하다, 부과하다",
+          "time": "13:19",
+          "example": {
+            "en": "He's the guy who wanted to charge people to go to the bathroom on the plane",
+            "ko": "기내 화장실 이용료를 받으려던 사람이다"
+          },
+          "hit": "charge"
+        },
+        {
+          "id": "ted03-074",
+          "g": "phrase",
+          "word": "take care of",
+          "pos": "phr",
+          "meaning": "처리하다, 해결하다",
+          "time": "13:46",
+          "example": {
+            "en": "there is technology right now on the grid to take care of",
+            "ko": "지금도 전력망에 그것을 해결할 기술이 있다"
+          },
+          "hit": "take care of"
+        },
+        {
+          "id": "ted03-075",
+          "g": "talk",
+          "word": "grid",
+          "pos": "n",
+          "meaning": "전력망",
+          "time": "13:46",
+          "example": {
+            "en": "there is technology right now on the grid",
+            "ko": "지금도 전력망에 기술이 있다"
+          },
+          "hit": "grid"
+        },
+        {
+          "id": "ted03-076",
+          "g": "toeic",
+          "word": "awareness",
+          "pos": "n",
+          "meaning": "인식, 파악",
+          "time": "13:46",
+          "mod": "d02 awareness",
+          "example": {
+            "en": "there can be a degree of awareness",
+            "ko": "어느 정도 상황을 파악할 수 있다"
+          },
+          "hit": "awareness"
+        },
+        {
+          "id": "ted03-077",
+          "g": "talk",
+          "word": "underutilized",
+          "pos": "a",
+          "meaning": "충분히 활용되지 않는",
+          "time": "13:46",
+          "example": {
+            "en": "The grid's way underutilized",
+            "ko": "전력망은 한참 덜 활용되고 있다"
+          },
+          "hit": "underutilized"
+        },
+        {
+          "id": "ted03-078",
+          "g": "toeic",
+          "word": "capacity",
+          "pos": "n",
+          "meaning": "(설비) 용량, 여력",
+          "time": "13:46",
+          "mod": "d02 capacity",
+          "example": {
+            "en": "where there's no capacity on the grid",
+            "ko": "전력망에 여력이 없는 곳"
+          },
+          "hit": "capacity"
+        },
+        {
+          "id": "ted03-079",
+          "g": "talk",
+          "word": "blackout",
+          "pos": "n",
+          "meaning": "정전",
+          "time": "13:46",
+          "example": {
+            "en": "people are freaked out about brownouts and blackouts",
+            "ko": "사람들은 전압 저하와 정전을 몹시 걱정한다"
+          },
+          "hit": "blackouts"
+        },
+        {
+          "id": "ted03-080",
+          "g": "toeic",
+          "word": "dispute",
+          "pos": "v",
+          "meaning": "반박하다, 이의를 제기하다; (n) 분쟁",
+          "time": "14:17",
+          "ngsl": 2029,
+          "example": {
+            "en": "which I completely dispute",
+            "ko": "나는 그 말에 전적으로 반대한다"
+          },
+          "hit": "dispute"
+        },
+        {
+          "id": "ted03-081",
+          "g": "toeic",
+          "word": "assume",
+          "pos": "v",
+          "meaning": "가정하다, 추정하다",
+          "time": "14:17",
+          "ngsl": 870,
+          "example": {
+            "en": "But even assuming that",
+            "ko": "하지만 그렇다고 가정해도"
+          },
+          "hit": "assuming"
+        },
+        {
+          "id": "ted03-082",
+          "g": "toeic",
+          "word": "delivery",
+          "pos": "n",
+          "meaning": "배송, 전달",
+          "time": "14:17",
+          "ngsl": 1428,
+          "example": {
+            "en": "the cost and speed to delivery question",
+            "ko": "비용과 공급 속도 문제"
+          },
+          "hit": "delivery"
+        },
+        {
+          "id": "ted03-083",
+          "g": "phrase",
+          "word": "at a minimum",
+          "pos": "phr",
+          "meaning": "최소한",
+          "time": "14:47",
+          "example": {
+            "en": "At a minimum, we don't have to fight the big political fight",
+            "ko": "최소한 큰 정치 싸움을 하지 않아도 된다"
+          },
+          "hit": "At a minimum"
+        },
+        {
+          "id": "ted03-084",
+          "g": "toeic",
+          "word": "pollution",
+          "pos": "n",
+          "meaning": "오염",
+          "time": "14:47",
+          "ngsl": 2164,
+          "example": {
+            "en": "polluters paying for pollution",
+            "ko": "오염을 일으킨 쪽이 오염 비용을 내는 것"
+          },
+          "hit": "pollution"
+        },
+        {
+          "id": "ted03-085",
+          "g": "toeic",
+          "word": "succinct",
+          "pos": "a",
+          "meaning": "간결한",
+          "time": "15:00",
+          "example": {
+            "en": "You can be succinct",
+            "ko": "짧게 답해도 된다"
+          },
+          "hit": "succinct"
+        },
+        {
+          "id": "ted03-086",
+          "g": "toeic",
+          "word": "former",
+          "pos": "a",
+          "meaning": "이전의, 전직",
+          "time": "15:00",
+          "example": {
+            "en": "as a former politician",
+            "ko": "전직 정치인으로서"
+          },
+          "hit": "former"
+        },
+        {
+          "id": "ted03-087",
+          "g": "toeic",
+          "word": "viable",
+          "pos": "a",
+          "meaning": "실행 가능한, 성공 가능성이 있는",
+          "time": "15:16",
+          "example": {
+            "en": "an absolutely viable and important part of energy generation",
+            "ko": "발전에서 충분히 가능성 있고 중요한 부분"
+          },
+          "hit": "viable"
+        },
+        {
+          "id": "ted03-088",
+          "g": "phrase",
+          "word": "come through",
+          "pos": "phr",
+          "meaning": "성공하다, 실현되다",
+          "time": "15:16",
+          "example": {
+            "en": "if fusion comes through",
+            "ko": "핵융합이 실현된다면"
+          },
+          "hit": "comes through"
+        },
+        {
+          "id": "ted03-089",
+          "g": "toeic",
+          "word": "portfolio",
+          "pos": "n",
+          "meaning": "(투자) 자산 구성; 작품집",
+          "time": "15:16",
+          "example": {
+            "en": "you can have both in your portfolio",
+            "ko": "둘 다 투자 자산에 담을 수 있다"
+          },
+          "hit": "portfolio"
+        },
+        {
+          "id": "ted03-090",
+          "g": "toeic",
+          "word": "fund",
+          "pos": "v",
+          "meaning": "자금을 대다",
+          "time": "15:41",
+          "example": {
+            "en": "every investor to fund it",
+            "ko": "모든 투자자가 자금을 대도록"
+          },
+          "hit": "fund"
+        },
+        {
+          "id": "ted03-091",
+          "g": "phrase",
+          "word": "from the standpoint of",
+          "pos": "phr",
+          "meaning": "~의 관점에서",
+          "time": "15:55",
+          "example": {
+            "en": "From the standpoint of doing the right thing",
+            "ko": "옳은 일을 한다는 관점에서"
+          },
+          "hit": "From the standpoint of"
+        },
+        {
+          "id": "ted03-092",
+          "g": "phrase",
+          "word": "carbon footprint",
+          "pos": "phr",
+          "meaning": "탄소 발자국(개인 · 기업의 탄소 배출량)",
+          "time": "15:55",
+          "example": {
+            "en": "taking care of my carbon footprint",
+            "ko": "내 탄소 배출을 관리하는 것"
+          },
+          "hit": "carbon footprint"
+        },
+        {
+          "id": "ted03-093",
+          "g": "phrase",
+          "word": "in a position to",
+          "pos": "phr",
+          "meaning": "~할 수 있는 위치에 있는",
+          "time": "16:13",
+          "example": {
+            "en": "We are in a position right now to have a much better world",
+            "ko": "우리는 지금 훨씬 나은 세상을 만들 수 있는 위치에 있다"
+          },
+          "hit": "in a position"
+        },
+        {
+          "id": "ted03-094",
+          "g": "toeic",
+          "word": "preserve",
+          "pos": "v",
+          "meaning": "보존하다",
+          "time": "16:13",
+          "example": {
+            "en": "preserve the natural world",
+            "ko": "자연을 보존하다"
+          },
+          "hit": "preserve"
+        },
+        {
+          "id": "ted03-095",
+          "g": "phrase",
+          "word": "make it happen",
+          "pos": "phr",
+          "meaning": "실현하다",
+          "time": "16:13",
+          "example": {
+            "en": "see that future and then make it happen",
+            "ko": "그 미래를 보고 실현하다"
+          },
+          "hit": "make it happen"
+        }
+      ],
+      "transcript": [
+        {
+          "t": "04:06",
+          "who": "Amy Harder",
+          "text": "You have worn a lot of hats in your career. You have a politician hat on, as we all know. You have an investor hat. You even have a cattle rancher hat and a climate activist hat. So, putting all those hats on, why do you think it has been so difficult to make progress on climate change?"
+        },
+        {
+          "t": "04:27",
+          "who": "Tom Steyer",
+          "text": "Over the time that I've been working on this, which is roughly 20 years, the facts on the ground have dramatically changed. And originally the issue was that renewable energy and the technology straight up didn't compete with fossil fuels. But I think what most people in the world don't know, but the markets do know, is that the cost of solar and wind and batteries have all gone down by 99 percent since 2000. So the playing field, the competitive market, has completely changed."
+        },
+        {
+          "t": "05:00",
+          "who": "Tom Steyer",
+          "text": "So what was causing the adoption of renewables to be slower than people wanted has completely changed, and in fact, the cost curves have crossed, and now we're in a position where the technology and the costs are on our side. They're more on our side every day, and the existing fossil fuel interests are using government to subsidize them so they can continue to compete."
+        },
+        {
+          "t": "05:28",
+          "who": "Amy Harder",
+          "text": "Now, Tom, you ran your campaign for governor on affordability, and you didn't actually mention climate change very much at all. And we're seeing in the midterms that Democrats are doing that as well. They're focusing on affordability. Do you think that that's a sign that climate change just doesn't resonate with voters?"
+        },
+        {
+          "t": "05:45",
+          "who": "Tom Steyer",
+          "text": "Well, I think for most people, they don't know what climate change really means. They don't know what CO2 really means. All these kind of intellectual and scientific points that are reasonably far off are not things that make them vote or not vote. Here's what they do know: they know their electricity cost. If they're still driving an internal combustion car, they know their gasoline costs. They know how much it costs to insure their houses against fire and flood. They know whether their house burned down. They know to a large extent that food prices are going up, and there are reasons for that."
+        },
+        {
+          "t": "06:20",
+          "who": "Tom Steyer",
+          "text": "And they come back to what changes in the natural world and to climate change. So, to a large extent, for at least since 2010, I have felt that the way to talk to people about the changes in the world is how they affect them. Because those are the things, in a state where people are absolutely stretched for money and a country where people are absolutely stretched for money, we can talk about a better life for them. How using the technologies that have been built up, how deploying them can drop their costs and make them live in a healthier and safer world."
+        },
+        {
+          "t": "06:53",
+          "who": "Tom Steyer",
+          "text": "And that people really care about."
+        },
+        {
+          "t": "06:55",
+          "who": "Amy Harder",
+          "text": "So if we see some Democrats take control of a greater part of Washington after the elections, what do you think Democrats should do?"
+        },
+        {
+          "t": "07:03",
+          "who": "Tom Steyer",
+          "text": "Well, obviously we're not going to have both houses of Congress and the presidency in January of 2027. So the question about what kind of legislation people can pass, I think, is mostly moot. What we can have is we can have oversight, we can have people insisting on learning things, we can set the stage for a time when legislation can actually happen. And I think that the key thing for me: can we change the framework for people thinking about energy in our society?"
+        },
+        {
+          "t": "07:36",
+          "who": "Tom Steyer",
+          "text": "Can we change the framework for how people think their lives can be better? What are the things that can make it better and drive it in important ways? And that's what I think, if we establish that, we're going to get a lot of good legislation."
+        },
+        {
+          "t": "07:48",
+          "who": "Amy Harder",
+          "text": "We might actually see Congress right now, it's debating a permitting bill to actually build things. And we've been talking about building things. Tom, to the degree that you've been following this debate with your investor and activist hat both on, how do you balance the need to build new clean energy, but also, in this bill, would build more natural gas and oil pipelines? How do you balance that with the need to ensure that communities have a say in the infrastructure that's built around them?"
+        },
+        {
+          "t": "08:18",
+          "who": "Tom Steyer",
+          "text": "Well, let me say this: we don't need another piece of fossil fuel infrastructure. It's a really bad idea to build anymore. And the reason for that is it's in for 40 years, and we definitely don't have 40 years. And by the time we've built it and permitted it and it's in use, they're going to argue for way longer than we can afford that now we're screwing them by changing the rules. So, to a very large extent, in the marketplace we have much cheaper renewables. So, in the world, over 90 percent of new electricity generation in the last 3 years, between 90 and 95 percent, has been renewable because it's cheaper."
+        },
+        {
+          "t": "08:57",
+          "who": "Tom Steyer",
+          "text": "If you look around the world, the United States is an extreme outlier in the slow movement towards electric vehicles. We are extremely slow in adopting all of the new electricity-based products. And that's because we have a country that is, our administration is trying to convince us of something that is not true, which is, if we go back to being a petro-state and focus on that and try and dig out the most oil and gas, that that's how our future as a country is going to be most prosperous and secure."
+        },
+        {
+          "t": "09:32",
+          "who": "Amy Harder",
+          "text": "But the tech companies are building a humongous buildout of natural gas for the AI boom. They clearly haven't gotten your memo that we don't need more fossil fuels."
+        },
+        {
+          "t": "09:41",
+          "who": "Tom Steyer",
+          "text": "I think they got the memo. I think they got another memo that they took a little more seriously."
+        },
+        {
+          "t": "09:45",
+          "who": "Amy Harder",
+          "text": "And what memo is that?"
+        },
+        {
+          "t": "09:47",
+          "who": "Tom Steyer",
+          "text": "So let's talk about the size of this. Look, I think that I live in Northern California. I think everybody in Northern California actually does understand the impact of climate change, does understand the costs of climate change and the dangers of climate change. I think when you look at the buildout, the proposed number of natural gas plants for data centers, it's not some little thing. It's a very big thing. And why would it be true that everywhere else in the world we're building solar and batteries or wind or other renewables, but in the United States of America, we're talking about a huge new boom in natural gas?"
+        },
+        {
+          "t": "10:24",
+          "who": "Tom Steyer",
+          "text": "And it's markets. We spend a lot less. If you look at the cost of natural gas in Europe, it's like five to seven times what we pay here. Literally. It's not a little bit different. It's completely different. That's the first thing."
+        },
+        {
+          "t": "10:38",
+          "who": "Amy Harder",
+          "text": "But we wouldn't want to do that. We wouldn't want our natural gas to be more expensive here. That goes against the affordability argument."
+        },
+        {
+          "t": "10:43",
+          "who": "Tom Steyer",
+          "text": "Can I keep going? Second thing: in Europe, I think people have come to the correct conclusion that huge fossil fuel infrastructure is no longer secure. You know, I think we've been building out fossil fuel infrastructure around the world for 100 years, and the idea was that America's Navy and Army and Marines and Air Force and the people who are buying our military technologies could protect those big infrastructures. And what we've seen in Russia, in Iran, and in Saudi Arabia is that's not true."
+        },
+        {
+          "t": "11:21",
+          "who": "Tom Steyer",
+          "text": "And that is something which is obvious to everyone in the world. So when we think about Europe versus us, or Asia versus us, they're talking about cost being very different. They're talking about security. The availability and reliability of supplies as being very we don't think there's going to be no one here thinks somebody's going to blow up an oil and gas pipeline. We just don't think that. But the other thing that's true is, in much of the world, they're actually costing out emissions. And natural gas, if you include the leakage, is approximately as dirty as coal or maybe worse."
+        },
+        {
+          "t": "11:58",
+          "who": "Tom Steyer",
+          "text": "So when we're talking about building out 40 years of a huge amount of new natural gas, do I think that's bad? Yes, I definitely think that's a huge blow to our climate ambitions. And so why would people who definitely know everything I just said still want to do it? Well, they're in a gigantic race to win that they're absolutely focused on. And I feel as if the way the market works, the way people work in business, is they run computer programs and they get to a bottom line, and that's what drives their behavior, and that's what's driving behavior here."
+        },
+        {
+          "t": "12:34",
+          "who": "Tom Steyer",
+          "text": "And they're not including any cost for emissions. If they included cost for emissions, it's sort of like all the arithmetic changes like that. And the decisions change like that. And I'll give you an example. So the third biggest airline in the world is Ryanair. It's a low-cost Southwest Airlines kind of airline out of Ireland. And it's run by a real hardass named Michael O'Leary, who mocked environmentalists as \"sandal-wearing environmentalists.\""
+        },
+        {
+          "t": "13:05",
+          "who": "Tom Steyer",
+          "text": "I'm not a sandal-wearing environmentalist. He pays 80 euros a ton for emissions, and he thinks he can double his net income by being the most efficient airline in the world for fuel."
+        },
+        {
+          "t": "13:16",
+          "who": "Amy Harder",
+          "text": "But do they have business class?"
+        },
+        {
+          "t": "13:17",
+          "who": "Tom Steyer",
+          "text": "Excuse me?"
+        },
+        {
+          "t": "13:18",
+          "who": "Amy Harder",
+          "text": "Do they have business class?"
+        },
+        {
+          "t": "13:19",
+          "who": "Tom Steyer",
+          "text": "Hell no. He's the guy who wanted to charge people to go to the bathroom on the plane. Literally. You remember that? He wanted to have standing you don't have a seat? You want to sit down in a plane? You got to pay me. My only point being: what really is going on for people to build data centers, they have a need for extreme reliability. You know, I think people call it \"five nines.\""
+        },
+        {
+          "t": "13:39",
+          "who": "Amy Harder",
+          "text": "If we're not going to have a price on emissions, what should the government do to respond to this buildout of natural gas?"
+        },
+        {
+          "t": "13:46",
+          "who": "Tom Steyer",
+          "text": "Look, in my mind, there is technology right now on the grid to take care of the \"five nines\" issue. It's not that the grid will always be up, but there can be a degree of awareness so that we can move where people are doing or change the way the energy is being used. The grid's way underutilized. The reason that it's so underutilized, where there's no capacity on the grid, is because once or twice a year it gets to 100 percent and people are freaked out about brownouts and blackouts."
+        },
+        {
+          "t": "14:17",
+          "who": "Amy Harder",
+          "text": "How could."
+        },
+        {
+          "t": "14:17",
+          "who": "Tom Steyer",
+          "text": "And there's a way, by using information technology on the grid, to actually take care of the \"five nines\" issue. Which, if you're going to say the people who are causing climate change, who are causing people's houses to burn down, shouldn't have to pay for that, which I completely dispute. But even assuming that, is there a technological fix for the \"five nines\" problem, which puts us back into just the cost and speed to delivery question? And there is. And that's what I think."
+        },
+        {
+          "t": "14:47",
+          "who": "Tom Steyer",
+          "text": "At a minimum, we don't have to fight the big political fight about polluters paying for pollution. We can just use technology to solve the problem."
+        },
+        {
+          "t": "14:54",
+          "who": "Amy Harder",
+          "text": "Tom, in our final moments, I want to do a quick game of would you rather. Are you ready?"
+        },
+        {
+          "t": "14:59",
+          "who": "Tom Steyer",
+          "text": "No."
+        },
+        {
+          "t": "15:00",
+          "who": "Amy Harder",
+          "text": "Okay. You can be succinct. I know it. I know it's hard as a former politician. Okay. Would you."
+        },
+        {
+          "t": "15:08",
+          "who": "Tom Steyer",
+          "text": "Wow."
+        },
+        {
+          "t": "15:09",
+          "who": "Amy Harder",
+          "text": "Would you rather bet on the future of offshore wind in America or fusion?"
+        },
+        {
+          "t": "15:16",
+          "who": "Tom Steyer",
+          "text": "There's such different bets. Do I think that offshore wind is an absolutely viable and important part of energy generation in the United States? Absolutely, yes. Do I think that if fusion comes through, that it's an absolute game-changer in the best way for everybody in the world? Yes. It's a completely different bet, and you can have both in your portfolio and feel very good."
+        },
+        {
+          "t": "15:41",
+          "who": "Amy Harder",
+          "text": "Would you rather convince every politician to support clean energy or every investor to fund it?"
+        },
+        {
+          "t": "15:48",
+          "who": "Tom Steyer",
+          "text": "Investor."
+        },
+        {
+          "t": "15:49",
+          "who": "Amy Harder",
+          "text": "Would you rather spend a year without air conditioning or a year without flying?"
+        },
+        {
+          "t": "15:55",
+          "who": "Tom Steyer",
+          "text": "If I were just on the face of it, this just for me, I'd much rather keep flying. From the standpoint of doing the right thing, taking care of my carbon footprint is probably, on a personal level, a job one."
+        },
+        {
+          "t": "16:08",
+          "who": "Amy Harder",
+          "text": "And the final one, Tom: would you rather change the past or see the future?"
+        },
+        {
+          "t": "16:13",
+          "who": "Tom Steyer",
+          "text": "We ain't changing the past. We are in a position right now to have a much better world. We have the technology, we have the ability, and we can make people's lives much less expensive and preserve the natural world. I'd much rather see the future and see that future and then make it happen. That is what we're here to talk about today."
+        },
+        {
+          "t": "16:30",
+          "who": "Amy Harder",
+          "text": "Thank you, Tom."
+        }
+      ],
+      "transcriptSrc": "TED Talks Daily (TED) · 자동 전사 HappyScribe · CC BY-NC-ND 4.0"
+    },
+    {
       "id": "ted02",
       "title": "What we can learn from parents with disabilities",
       "titleKo": "장애가 있는 부모에게서 배울 수 있는 것",
