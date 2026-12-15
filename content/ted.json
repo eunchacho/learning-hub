@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-11",
-  "intro": "TED 강연에서 고른 단어를 강연 순서대로 모았어요. 모듈 진도 · 단어 복습과는 따로 보는 자료예요. 대본 전문은 링크에서 보고, 여기서는 단어가 들어간 짧은 구절만 보세요.",
+  "updated": "2026-12-15",
+  "intro": "TED 강연에서 고른 단어를 강연 순서대로 모았어요. 모듈 진도 · 단어 복습과는 따로 보는 자료예요. 대본 전문 탭에서 밑줄 친 단어를 누르면 단어 카드가 펼쳐져요.",
   "talks": [
     {
       "id": "ted01",
@@ -1293,6 +1293,1299 @@
         }
       ],
       "transcriptSrc": "TED Talks Daily (TED) · 자동 전사 HappyScribe · CC BY-NC-ND 4.0"
+    },
+    {
+      "id": "ted02",
+      "title": "What we can learn from parents with disabilities",
+      "titleKo": "장애가 있는 부모에게서 배울 수 있는 것",
+      "speaker": "Marjorie Aunos",
+      "role": "심리학자 · 장애 부모 연구자",
+      "event": "TEDxWesternU (캐나다 온타리오, 2023년)",
+      "published": "2026-12-14",
+      "length": "14:48",
+      "show": "TED Talks Daily",
+      "talkUrl": "https://www.ted.com/talks/marjorie_aunos_what_we_can_learn_from_parents_with_disabilities",
+      "range": "시점은 TED 강연 영상 기준이에요(팟캐스트에서는 03:48 부터 강연이에요).",
+      "summary": "장애가 있는 부모를 연구하던 심리학자 Aunos 는 교통사고로 척수를 다친 뒤 스스로 장애가 있는 부모가 되었어요. 그는 장애가 있는 부모들이 문제의 원인을 따지기보다 지금 쓸 수 있는 해법을 먼저 찾는다고 말해요. 이 해결 중심 방식은 장애가 없는 부모에게도 도움이 된다고 제안해요.",
+      "notes": [],
+      "groups": [
+        {
+          "k": "toeic",
+          "title": "토익 빈출 단어",
+          "desc": "TSL(토익 단어 목록) · NGSL 상위 단어 중 비즈니스 지문에 자주 나오는 단어예요. 먼저 보세요."
+        },
+        {
+          "k": "talk",
+          "title": "강연 이해용 단어",
+          "desc": "토익에는 덜 나오지만 이 강연을 이해하는 데 필요한 단어예요."
+        },
+        {
+          "k": "phrase",
+          "title": "표현",
+          "desc": "두 단어 이상이 묶여 한 뜻이 되는 표현이에요."
+        }
+      ],
+      "words": [
+        {
+          "id": "ted02-001",
+          "g": "toeic",
+          "word": "disabled",
+          "pos": "a",
+          "meaning": "장애가 있는",
+          "time": "00:00",
+          "tsl": 1124,
+          "example": {
+            "en": "None of us think we could make it as a disabled parent",
+            "ko": "우리 중 누구도 장애가 있는 부모로서 해낼 수 있다고 생각하지 않는다"
+          },
+          "hit": "disabled"
+        },
+        {
+          "id": "ted02-002",
+          "g": "phrase",
+          "word": "make it",
+          "pos": "phr",
+          "meaning": "해내다, 성공하다",
+          "time": "00:00",
+          "example": {
+            "en": "None of us think we could make it as a disabled parent",
+            "ko": "우리 중 누구도 장애가 있는 부모로서 해낼 수 있다고 생각하지 않는다"
+          },
+          "hit": "make it"
+        },
+        {
+          "id": "ted02-003",
+          "g": "talk",
+          "word": "disability",
+          "pos": "n",
+          "meaning": "장애",
+          "time": "00:00",
+          "example": {
+            "en": "when we see a parent with a disability",
+            "ko": "장애가 있는 부모를 보면"
+          },
+          "hit": "disability"
+        },
+        {
+          "id": "ted02-004",
+          "g": "toeic",
+          "word": "capacity",
+          "pos": "n",
+          "meaning": "능력, 역량; 수용력",
+          "time": "00:00",
+          "mod": "d02 capacity",
+          "example": {
+            "en": "we doubt their capacity to raise their family",
+            "ko": "우리는 그들이 가족을 부양할 능력을 의심한다"
+          },
+          "hit": "capacity"
+        },
+        {
+          "id": "ted02-005",
+          "g": "phrase",
+          "word": "turn to",
+          "pos": "phr",
+          "meaning": "~에 의지하다, ~에 도움을 구하다",
+          "time": "00:17",
+          "example": {
+            "en": "most parents will turn to expert advice",
+            "ko": "대부분의 부모는 전문가 조언에 의지한다"
+          },
+          "hit": "turn to"
+        },
+        {
+          "id": "ted02-006",
+          "g": "toeic",
+          "word": "expert",
+          "pos": "n",
+          "meaning": "전문가",
+          "time": "00:17",
+          "ngsl": 1157,
+          "example": {
+            "en": "the most useful and creative parenting solutions rarely come from experts",
+            "ko": "가장 유용하고 창의적인 육아 해법은 전문가에게서 나오는 일이 드물다"
+          },
+          "hit": "experts"
+        },
+        {
+          "id": "ted02-007",
+          "g": "toeic",
+          "word": "successfully",
+          "pos": "ad",
+          "meaning": "성공적으로",
+          "time": "00:53",
+          "mod": "d03 successful",
+          "example": {
+            "en": "I just successfully defended my PhD dissertation",
+            "ko": "나는 박사 학위 논문 심사를 막 통과했다"
+          },
+          "hit": "successfully"
+        },
+        {
+          "id": "ted02-008",
+          "g": "talk",
+          "word": "dissertation",
+          "pos": "n",
+          "meaning": "학위 논문",
+          "time": "00:53",
+          "example": {
+            "en": "I just successfully defended my PhD dissertation",
+            "ko": "나는 박사 학위 논문 심사를 막 통과했다"
+          },
+          "hit": "dissertation"
+        },
+        {
+          "id": "ted02-009",
+          "g": "talk",
+          "word": "obscure",
+          "pos": "a",
+          "meaning": "잘 알려지지 않은",
+          "time": "00:53",
+          "example": {
+            "en": "in an unpopular and obscure field",
+            "ko": "인기 없고 잘 알려지지 않은 분야에서"
+          },
+          "hit": "obscure"
+        },
+        {
+          "id": "ted02-010",
+          "g": "toeic",
+          "word": "convinced",
+          "pos": "a",
+          "meaning": "확신하는",
+          "time": "01:10",
+          "ngsl": 1358,
+          "example": {
+            "en": "I am convinced that parents with disabilities can be good parents",
+            "ko": "나는 장애가 있는 부모도 좋은 부모가 될 수 있다고 확신한다"
+          },
+          "hit": "convinced"
+        },
+        {
+          "id": "ted02-011",
+          "g": "toeic",
+          "word": "raise",
+          "pos": "v",
+          "meaning": "(아이를) 기르다; (자금을) 모으다, (가격을) 올리다",
+          "time": "01:10",
+          "ngsl": 486,
+          "example": {
+            "en": "as I see them raise their children",
+            "ko": "그들이 아이를 기르는 모습을 보면서"
+          },
+          "hit": "raise"
+        },
+        {
+          "id": "ted02-012",
+          "g": "phrase",
+          "word": "stack the odds against",
+          "pos": "phr",
+          "meaning": "~에게 불리한 조건을 만들다",
+          "time": "01:10",
+          "example": {
+            "en": "despite society stacking the odds against them",
+            "ko": "사회가 그들에게 불리한 조건을 만드는데도"
+          },
+          "hit": "stacking the odds against"
+        },
+        {
+          "id": "ted02-013",
+          "g": "phrase",
+          "word": "out of nowhere",
+          "pos": "phr",
+          "meaning": "갑자기, 난데없이",
+          "time": "01:37",
+          "example": {
+            "en": "My accident literally came out of nowhere",
+            "ko": "사고는 말 그대로 난데없이 일어났다"
+          },
+          "hit": "out of nowhere"
+        },
+        {
+          "id": "ted02-014",
+          "g": "toeic",
+          "word": "currently",
+          "pos": "ad",
+          "meaning": "현재",
+          "time": "02:36",
+          "mod": "d04 currently",
+          "example": {
+            "en": "I want to go back to the life I currently have",
+            "ko": "지금 누리는 삶으로 돌아가고 싶다"
+          },
+          "hit": "currently"
+        },
+        {
+          "id": "ted02-015",
+          "g": "toeic",
+          "word": "sustain",
+          "pos": "v",
+          "meaning": "(부상 · 손해를) 입다; 지속하다",
+          "time": "02:36",
+          "ngsl": 2273,
+          "example": {
+            "en": "they told me I had sustained a spinal cord injury",
+            "ko": "그들은 내가 척수 부상을 입었다고 말했다"
+          },
+          "hit": "sustained"
+        },
+        {
+          "id": "ted02-016",
+          "g": "toeic",
+          "word": "injury",
+          "pos": "n",
+          "meaning": "부상",
+          "time": "02:36",
+          "ngsl": 1801,
+          "example": {
+            "en": "a spinal cord injury",
+            "ko": "척수 부상"
+          },
+          "hit": "injury"
+        },
+        {
+          "id": "ted02-017",
+          "g": "talk",
+          "word": "toddler",
+          "pos": "n",
+          "meaning": "걸음마를 하는 아이(1~3세)",
+          "time": "02:36",
+          "example": {
+            "en": "I had survived to be mom to my toddler",
+            "ko": "나는 어린 아들의 엄마로 남으려고 살아남았다"
+          },
+          "hit": "toddler"
+        },
+        {
+          "id": "ted02-018",
+          "g": "phrase",
+          "word": "for a living",
+          "pos": "phr",
+          "meaning": "생계로, 직업으로",
+          "time": "03:12",
+          "example": {
+            "en": "It's what I studied for a living",
+            "ko": "그게 내가 직업으로 연구한 것이다"
+          },
+          "hit": "for a living"
+        },
+        {
+          "id": "ted02-019",
+          "g": "toeic",
+          "word": "acquire",
+          "pos": "v",
+          "meaning": "(후천적으로) 얻다, 습득하다; 인수하다",
+          "time": "03:12",
+          "ngsl": 1464,
+          "example": {
+            "en": "faced with my own acquired disability",
+            "ko": "후천적으로 장애를 갖게 되자"
+          },
+          "hit": "acquired"
+        },
+        {
+          "id": "ted02-020",
+          "g": "phrase",
+          "word": "on one's own",
+          "pos": "phr",
+          "meaning": "혼자서, 남의 도움 없이",
+          "time": "03:12",
+          "example": {
+            "en": "put him to bed at night on my own",
+            "ko": "밤에 혼자서 아이를 재우다"
+          },
+          "hit": "on my own"
+        },
+        {
+          "id": "ted02-021",
+          "g": "phrase",
+          "word": "at odds with",
+          "pos": "phr",
+          "meaning": "~와 상충하는, 어긋나는",
+          "time": "03:12",
+          "example": {
+            "en": "I was at odds with my own research",
+            "ko": "나는 내 연구와 어긋나 있었다"
+          },
+          "hit": "at odds with"
+        },
+        {
+          "id": "ted02-022",
+          "g": "talk",
+          "word": "injustice",
+          "pos": "n",
+          "meaning": "부당함, 불공평",
+          "time": "03:12",
+          "example": {
+            "en": "I would face all the injustice that parents with disabilities face",
+            "ko": "장애가 있는 부모가 겪는 부당함을 나도 겪게 될 것이다"
+          },
+          "hit": "injustice"
+        },
+        {
+          "id": "ted02-023",
+          "g": "phrase",
+          "word": "twist of fate",
+          "pos": "phr",
+          "meaning": "운명의 장난",
+          "time": "04:03",
+          "example": {
+            "en": "In a weird twist of fate",
+            "ko": "기묘한 운명의 장난으로"
+          },
+          "hit": "twist of fate"
+        },
+        {
+          "id": "ted02-024",
+          "g": "toeic",
+          "word": "lay",
+          "pos": "v",
+          "meaning": "놓다, 깔다 (lay-laid-laid)",
+          "time": "04:24",
+          "ngsl": 1105,
+          "example": {
+            "en": "I had laid blocks on the tray before him",
+            "ko": "나는 아이 앞 쟁반에 블록을 놓아 두었다"
+          },
+          "hit": "laid"
+        },
+        {
+          "id": "ted02-025",
+          "g": "toeic",
+          "word": "tray",
+          "pos": "n",
+          "meaning": "쟁반",
+          "time": "04:24",
+          "tsl": 453,
+          "example": {
+            "en": "I had laid blocks on the tray before him",
+            "ko": "나는 아이 앞 쟁반에 블록을 놓아 두었다"
+          },
+          "hit": "tray"
+        },
+        {
+          "id": "ted02-026",
+          "g": "toeic",
+          "word": "respond",
+          "pos": "v",
+          "meaning": "반응하다, 응답하다",
+          "time": "04:24",
+          "ngsl": 1116,
+          "example": {
+            "en": "waits to see how I will respond",
+            "ko": "내가 어떻게 반응할지 지켜본다"
+          },
+          "hit": "respond"
+        },
+        {
+          "id": "ted02-027",
+          "g": "phrase",
+          "word": "bend down",
+          "pos": "phr",
+          "meaning": "몸을 굽히다",
+          "time": "04:24",
+          "example": {
+            "en": "I would have just bent down, picked it up",
+            "ko": "예전 같으면 몸을 굽혀 주웠을 것이다"
+          },
+          "hit": "bent down"
+        },
+        {
+          "id": "ted02-028",
+          "g": "phrase",
+          "word": "pick up",
+          "pos": "phr",
+          "meaning": "집어 들다, 줍다",
+          "time": "04:24",
+          "example": {
+            "en": "picked it up without even thinking about it",
+            "ko": "생각할 것도 없이 주웠다"
+          },
+          "hit": "picked it up"
+        },
+        {
+          "id": "ted02-029",
+          "g": "talk",
+          "word": "shrug",
+          "pos": "v",
+          "meaning": "(어깨를) 으쓱하다",
+          "time": "05:14",
+          "example": {
+            "en": "So I looked down at the floor, then back at him, and shrugged my shoulders",
+            "ko": "바닥을 내려다보고, 아이를 다시 보고, 어깨를 으쓱했다"
+          },
+          "hit": "shrugged"
+        },
+        {
+          "id": "ted02-030",
+          "g": "talk",
+          "word": "reinvent",
+          "pos": "v",
+          "meaning": "새로 만들다, 재창조하다",
+          "time": "05:14",
+          "example": {
+            "en": "there would be rules we would need to reinvent",
+            "ko": "새로 만들어야 할 규칙이 생길 것이다"
+          },
+          "hit": "reinvent"
+        },
+        {
+          "id": "ted02-031",
+          "g": "phrase",
+          "word": "figure out",
+          "pos": "phr",
+          "meaning": "알아내다, 생각해 내다",
+          "time": "05:14",
+          "example": {
+            "en": "reinvent or figure out on our own",
+            "ko": "새로 만들거나 우리 힘으로 알아내다"
+          },
+          "hit": "figure out"
+        },
+        {
+          "id": "ted02-032",
+          "g": "toeic",
+          "word": "rapidly",
+          "pos": "ad",
+          "meaning": "빠르게",
+          "time": "05:52",
+          "ngsl": 1968,
+          "example": {
+            "en": "we rapidly realize that parenting doesn't come as naturally as we'd hope",
+            "ko": "육아가 바라는 만큼 자연스럽게 되지 않는다는 것을 금방 깨닫는다"
+          },
+          "hit": "rapidly"
+        },
+        {
+          "id": "ted02-033",
+          "g": "talk",
+          "word": "seductive",
+          "pos": "a",
+          "meaning": "솔깃한, 마음을 끄는",
+          "time": "06:17",
+          "example": {
+            "en": "no matter how seductive those \"solutions\" might be",
+            "ko": "그런 \"해법\"이 아무리 솔깃해도"
+          },
+          "hit": "seductive"
+        },
+        {
+          "id": "ted02-034",
+          "g": "phrase",
+          "word": "fall short",
+          "pos": "phr",
+          "meaning": "(기대 · 목표에) 미치지 못하다",
+          "time": "06:17",
+          "example": {
+            "en": "they usually fall short",
+            "ko": "대개 기대에 미치지 못한다"
+          },
+          "hit": "fall short"
+        },
+        {
+          "id": "ted02-035",
+          "g": "phrase",
+          "word": "take ~ into consideration",
+          "pos": "phr",
+          "meaning": "~을 고려하다",
+          "time": "06:17",
+          "mod": "d03 considerable",
+          "example": {
+            "en": "they don't take into consideration the uniqueness of our child",
+            "ko": "우리 아이만의 특성을 고려하지 않는다"
+          },
+          "hit": "take into consideration"
+        },
+        {
+          "id": "ted02-036",
+          "g": "toeic",
+          "word": "resource",
+          "pos": "n",
+          "meaning": "자원, 자료",
+          "time": "06:17",
+          "ngsl": 904,
+          "example": {
+            "en": "the resources we have available",
+            "ko": "우리가 쓸 수 있는 자원"
+          },
+          "hit": "resources"
+        },
+        {
+          "id": "ted02-037",
+          "g": "toeic",
+          "word": "available",
+          "pos": "a",
+          "meaning": "이용할 수 있는",
+          "time": "06:17",
+          "mod": "d02 availability",
+          "example": {
+            "en": "the resources we have available",
+            "ko": "우리가 쓸 수 있는 자원"
+          },
+          "hit": "available"
+        },
+        {
+          "id": "ted02-038",
+          "g": "toeic",
+          "word": "context",
+          "pos": "n",
+          "meaning": "맥락, 상황",
+          "time": "06:17",
+          "ngsl": 1049,
+          "example": {
+            "en": "the context of our own family",
+            "ko": "우리 가족의 상황"
+          },
+          "hit": "context"
+        },
+        {
+          "id": "ted02-039",
+          "g": "toeic",
+          "word": "identify",
+          "pos": "v",
+          "meaning": "파악하다, 찾아내다",
+          "time": "06:38",
+          "ngsl": 805,
+          "example": {
+            "en": "one that tries to identify the cause of the problem",
+            "ko": "문제의 원인을 찾으려는 질문"
+          },
+          "hit": "identify"
+        },
+        {
+          "id": "ted02-040",
+          "g": "toeic",
+          "word": "necessary",
+          "pos": "a",
+          "meaning": "필요한",
+          "time": "06:38",
+          "mod": "d03 necessary",
+          "example": {
+            "en": "understanding the cause of the problem may not be necessary",
+            "ko": "문제의 원인을 이해하는 것이 필요하지 않을 수도 있다"
+          },
+          "hit": "necessary"
+        },
+        {
+          "id": "ted02-041",
+          "g": "talk",
+          "word": "rehabilitation",
+          "pos": "n",
+          "meaning": "재활",
+          "time": "07:09",
+          "example": {
+            "en": "in rehabilitation, I told them I wanted to push my baby in a stroller",
+            "ko": "재활 중에 아기를 유모차에 태워 밀고 싶다고 말했다"
+          },
+          "hit": "rehabilitation"
+        },
+        {
+          "id": "ted02-042",
+          "g": "talk",
+          "word": "stroller",
+          "pos": "n",
+          "meaning": "유모차",
+          "time": "07:09",
+          "example": {
+            "en": "I wanted to push my baby in a stroller",
+            "ko": "아기를 유모차에 태워 밀고 싶었다"
+          },
+          "hit": "stroller"
+        },
+        {
+          "id": "ted02-043",
+          "g": "toeic",
+          "word": "attach",
+          "pos": "v",
+          "meaning": "붙이다, 부착하다",
+          "time": "07:09",
+          "mod": "d05 attached",
+          "example": {
+            "en": "a way to attach the stroller onto my wheelchair",
+            "ko": "유모차를 휠체어에 부착하는 방법"
+          },
+          "hit": "attach"
+        },
+        {
+          "id": "ted02-044",
+          "g": "talk",
+          "word": "liberate",
+          "pos": "v",
+          "meaning": "자유롭게 하다",
+          "time": "07:09",
+          "example": {
+            "en": "so as to liberate both my arms",
+            "ko": "두 팔을 자유롭게 쓰려고"
+          },
+          "hit": "liberate"
+        },
+        {
+          "id": "ted02-045",
+          "g": "toeic",
+          "word": "apply",
+          "pos": "v",
+          "meaning": "적용하다",
+          "time": "07:09",
+          "mod": "d01 application",
+          "example": {
+            "en": "found a solution that could no longer be applied",
+            "ko": "더는 적용할 수 없는 해법을 찾았다"
+          },
+          "hit": "applied"
+        },
+        {
+          "id": "ted02-046",
+          "g": "toeic",
+          "word": "outcome",
+          "pos": "n",
+          "meaning": "결과",
+          "time": "07:09",
+          "ngsl": 1626,
+          "example": {
+            "en": "we had focused on the problem and not the outcome",
+            "ko": "우리가 결과가 아니라 문제에 집중했기 때문에"
+          },
+          "hit": "outcome"
+        },
+        {
+          "id": "ted02-047",
+          "g": "toeic",
+          "word": "struggle",
+          "pos": "v",
+          "meaning": "애쓰다, 고전하다",
+          "time": "07:58",
+          "ngsl": 1171,
+          "example": {
+            "en": "We struggle too.",
+            "ko": "우리도 힘들어한다."
+          },
+          "hit": "struggle"
+        },
+        {
+          "id": "ted02-048",
+          "g": "phrase",
+          "word": "lead to",
+          "pos": "phr",
+          "meaning": "~로 이어지다, ~을 낳다",
+          "time": "07:58",
+          "example": {
+            "en": "one thing we do differently that leads to quicker, more efficient outcomes",
+            "ko": "더 빠르고 효율적인 결과로 이어지는, 우리가 다르게 하는 한 가지"
+          },
+          "hit": "leads to"
+        },
+        {
+          "id": "ted02-049",
+          "g": "toeic",
+          "word": "efficient",
+          "pos": "a",
+          "meaning": "효율적인",
+          "time": "07:58",
+          "ngsl": 1969,
+          "example": {
+            "en": "quicker, more efficient outcomes",
+            "ko": "더 빠르고 효율적인 결과"
+          },
+          "hit": "efficient"
+        },
+        {
+          "id": "ted02-050",
+          "g": "toeic",
+          "word": "approach",
+          "pos": "n",
+          "meaning": "접근법, 방식",
+          "time": "08:31",
+          "ngsl": 495,
+          "example": {
+            "en": "if we had taken a solution-focused approach",
+            "ko": "해결 중심 접근법을 택했다면"
+          },
+          "hit": "approach"
+        },
+        {
+          "id": "ted02-051",
+          "g": "phrase",
+          "word": "course of action",
+          "pos": "phr",
+          "meaning": "행동 방침, 대응 방안",
+          "time": "08:31",
+          "example": {
+            "en": "probably would have come up with a different course of action",
+            "ko": "아마 다른 대응 방안을 생각해 냈을 것이다"
+          },
+          "hit": "course of action"
+        },
+        {
+          "id": "ted02-052",
+          "g": "talk",
+          "word": "mindset",
+          "pos": "n",
+          "meaning": "사고방식",
+          "time": "09:02",
+          "example": {
+            "en": "When we have a solution-focused mindset",
+            "ko": "해결 중심 사고방식을 가지면"
+          },
+          "hit": "mindset"
+        },
+        {
+          "id": "ted02-053",
+          "g": "toeic",
+          "word": "shift",
+          "pos": "v",
+          "meaning": "(관점 · 방향을) 바꾸다; (n) 교대 근무",
+          "time": "09:02",
+          "ngsl": 1190,
+          "example": {
+            "en": "we focus and we shift our perspective",
+            "ko": "우리는 관점을 바꾼다"
+          },
+          "hit": "shift"
+        },
+        {
+          "id": "ted02-054",
+          "g": "toeic",
+          "word": "perspective",
+          "pos": "n",
+          "meaning": "관점, 시각",
+          "time": "09:02",
+          "ngsl": 1496,
+          "example": {
+            "en": "our perspective on the strength and resources that we have",
+            "ko": "우리가 가진 강점과 자원에 대한 관점"
+          },
+          "hit": "perspective"
+        },
+        {
+          "id": "ted02-055",
+          "g": "toeic",
+          "word": "demonstrate",
+          "pos": "v",
+          "meaning": "입증하다, 보여 주다",
+          "time": "09:15",
+          "ngsl": 1272,
+          "example": {
+            "en": "Several studies in psychotherapy have demonstrated",
+            "ko": "심리 치료 분야의 여러 연구가 입증했다"
+          },
+          "hit": "demonstrated"
+        },
+        {
+          "id": "ted02-056",
+          "g": "talk",
+          "word": "self-efficacy",
+          "pos": "n",
+          "meaning": "자기 효능감(스스로 해낼 수 있다는 믿음)",
+          "time": "09:15",
+          "example": {
+            "en": "an increased sense of self-efficacy",
+            "ko": "높아진 자기 효능감"
+          },
+          "hit": "self-efficacy"
+        },
+        {
+          "id": "ted02-057",
+          "g": "toeic",
+          "word": "pursue",
+          "pos": "v",
+          "meaning": "추구하다, 이루려고 하다",
+          "time": "09:34",
+          "ngsl": 1784,
+          "example": {
+            "en": "we identify the goals we want to pursue",
+            "ko": "이루고 싶은 목표를 파악한다"
+          },
+          "hit": "pursue"
+        },
+        {
+          "id": "ted02-058",
+          "g": "toeic",
+          "word": "tailor",
+          "pos": "v",
+          "meaning": "(요구 · 상황에) 맞추다",
+          "time": "09:34",
+          "tsl": 948,
+          "example": {
+            "en": "we craft and tailor the solutions to our values and lifestyles",
+            "ko": "해법을 만들어 우리의 가치관과 생활 방식에 맞춘다"
+          },
+          "hit": "tailor"
+        },
+        {
+          "id": "ted02-059",
+          "g": "toeic",
+          "word": "lifestyle",
+          "pos": "n",
+          "meaning": "생활 방식",
+          "time": "09:34",
+          "tsl": 829,
+          "example": {
+            "en": "our values and lifestyles",
+            "ko": "우리의 가치관과 생활 방식"
+          },
+          "hit": "lifestyles"
+        },
+        {
+          "id": "ted02-060",
+          "g": "toeic",
+          "word": "frustrated",
+          "pos": "a",
+          "meaning": "좌절한, 답답한",
+          "time": "09:34",
+          "tsl": 354,
+          "example": {
+            "en": "making us less frustrated",
+            "ko": "덜 답답하게 만든다"
+          },
+          "hit": "frustrated"
+        },
+        {
+          "id": "ted02-061",
+          "g": "toeic",
+          "word": "proactive",
+          "pos": "a",
+          "meaning": "주도적인, 미리 대처하는",
+          "time": "09:34",
+          "example": {
+            "en": "more proactive and in control of what works for us",
+            "ko": "더 주도적이고, 우리에게 맞는 방법을 스스로 통제한다"
+          },
+          "hit": "proactive"
+        },
+        {
+          "id": "ted02-062",
+          "g": "phrase",
+          "word": "flight of stairs",
+          "pos": "phr",
+          "meaning": "(층과 층 사이) 계단 한 줄",
+          "time": "09:55",
+          "example": {
+            "en": "I was welcomed by a flight of stairs or an icy ramp",
+            "ko": "나를 맞은 것은 계단 아니면 얼어붙은 경사로였다"
+          },
+          "hit": "flight of stairs"
+        },
+        {
+          "id": "ted02-063",
+          "g": "toeic",
+          "word": "icy",
+          "pos": "a",
+          "meaning": "얼음이 언, 빙판의",
+          "time": "09:55",
+          "tsl": 523,
+          "example": {
+            "en": "an icy ramp",
+            "ko": "얼어붙은 경사로"
+          },
+          "hit": "icy"
+        },
+        {
+          "id": "ted02-064",
+          "g": "toeic",
+          "word": "ramp",
+          "pos": "n",
+          "meaning": "경사로",
+          "time": "09:55",
+          "example": {
+            "en": "an icy ramp",
+            "ko": "얼어붙은 경사로"
+          },
+          "hit": "ramp"
+        },
+        {
+          "id": "ted02-065",
+          "g": "phrase",
+          "word": "come up with",
+          "pos": "phr",
+          "meaning": "(해법 · 생각을) 내놓다, 생각해 내다",
+          "time": "09:55",
+          "example": {
+            "en": "The best solution we could come up with",
+            "ko": "우리가 생각해 낼 수 있었던 가장 좋은 해법"
+          },
+          "hit": "come up with"
+        },
+        {
+          "id": "ted02-066",
+          "g": "toeic",
+          "word": "permanent",
+          "pos": "a",
+          "meaning": "영구적인; (직원이) 정규직인",
+          "time": "10:29",
+          "ngsl": 1782,
+          "example": {
+            "en": "even if the answer is not perfect nor permanent",
+            "ko": "답이 완벽하지도 영구적이지도 않더라도"
+          },
+          "hit": "permanent"
+        },
+        {
+          "id": "ted02-067",
+          "g": "toeic",
+          "word": "participate",
+          "pos": "v",
+          "meaning": "참여하다",
+          "time": "10:29",
+          "mod": "d02 participant",
+          "example": {
+            "en": "participating in our kids' lives",
+            "ko": "아이들의 삶에 함께하는 것"
+          },
+          "hit": "participating"
+        },
+        {
+          "id": "ted02-068",
+          "g": "toeic",
+          "word": "accessibility",
+          "pos": "n",
+          "meaning": "접근성, 이용 편의",
+          "time": "10:29",
+          "mod": "d03 accessible",
+          "example": {
+            "en": "solving the problem of universal accessibility",
+            "ko": "누구나 이용할 수 있게 하는 문제를 해결하는 것"
+          },
+          "hit": "accessibility"
+        },
+        {
+          "id": "ted02-069",
+          "g": "toeic",
+          "word": "tackle",
+          "pos": "v",
+          "meaning": "(문제를) 다루다, 해결에 나서다",
+          "time": "10:29",
+          "ngsl": 2506,
+          "example": {
+            "en": "when it is time to tackle the larger problem",
+            "ko": "더 큰 문제를 다룰 때가 되어도"
+          },
+          "hit": "tackle"
+        },
+        {
+          "id": "ted02-070",
+          "g": "toeic",
+          "word": "accessible",
+          "pos": "a",
+          "meaning": "접근할 수 있는, 이용하기 쉬운",
+          "time": "10:29",
+          "mod": "d03 accessible",
+          "tsl": 432,
+          "example": {
+            "en": "why society is not fully accessible",
+            "ko": "왜 사회가 모두에게 열려 있지 않은지"
+          },
+          "hit": "accessible"
+        },
+        {
+          "id": "ted02-071",
+          "g": "phrase",
+          "word": "put in place",
+          "pos": "phr",
+          "meaning": "(제도 · 방안을) 마련하다, 시행하다",
+          "time": "10:29",
+          "example": {
+            "en": "what kind of solutions are we going to put in place",
+            "ko": "어떤 해법을 마련할 것인가"
+          },
+          "hit": "put in place"
+        },
+        {
+          "id": "ted02-072",
+          "g": "talk",
+          "word": "impairment",
+          "pos": "n",
+          "meaning": "(신체 기능의) 장애, 손상",
+          "time": "11:34",
+          "example": {
+            "en": "A mom I know who has a vision impairment",
+            "ko": "시각 장애가 있는 아는 엄마"
+          },
+          "hit": "impairment"
+        },
+        {
+          "id": "ted02-073",
+          "g": "toeic",
+          "word": "track",
+          "pos": "v",
+          "meaning": "추적하다, 위치를 파악하다",
+          "time": "11:34",
+          "ngsl": 958,
+          "example": {
+            "en": "a way to be able to track them in the playground",
+            "ko": "놀이터에서 아이들의 위치를 파악할 방법"
+          },
+          "hit": "track"
+        },
+        {
+          "id": "ted02-074",
+          "g": "talk",
+          "word": "tutor",
+          "pos": "v",
+          "meaning": "개인 지도하다",
+          "time": "11:59",
+          "example": {
+            "en": "found someone else from her church community who could tutor him",
+            "ko": "교회 공동체에서 아이를 가르쳐 줄 사람을 찾았다"
+          },
+          "hit": "tutor"
+        },
+        {
+          "id": "ted02-075",
+          "g": "phrase",
+          "word": "move on",
+          "pos": "phr",
+          "meaning": "(받아들이고) 다음으로 넘어가다",
+          "time": "11:59",
+          "example": {
+            "en": "She accepted it, moved on",
+            "ko": "그녀는 받아들이고 넘어갔다"
+          },
+          "hit": "moved on"
+        },
+        {
+          "id": "ted02-076",
+          "g": "phrase",
+          "word": "team up with",
+          "pos": "phr",
+          "meaning": "~와 협력하다, 손잡다",
+          "time": "11:59",
+          "example": {
+            "en": "team up with someone else who could be more helpful",
+            "ko": "더 도움이 될 수 있는 사람과 손잡다"
+          },
+          "hit": "team up with"
+        },
+        {
+          "id": "ted02-077",
+          "g": "talk",
+          "word": "lure",
+          "pos": "v",
+          "meaning": "꾀어내다, 유인하다",
+          "time": "12:27",
+          "example": {
+            "en": "So I blew bubbles to lure him out",
+            "ko": "그래서 비눗방울을 불어 아이를 꾀어냈다"
+          },
+          "hit": "lure"
+        },
+        {
+          "id": "ted02-078",
+          "g": "toeic",
+          "word": "arrangement",
+          "pos": "n",
+          "meaning": "방식, 준비; 합의",
+          "time": "13:12",
+          "ngsl": 1460,
+          "example": {
+            "en": "they will be OK with a co-sleeping arrangement",
+            "ko": "함께 자는 방식이 괜찮을 것이다"
+          },
+          "hit": "arrangement"
+        },
+        {
+          "id": "ted02-079",
+          "g": "phrase",
+          "word": "financial means",
+          "pos": "phr",
+          "meaning": "재력, 경제적 여유",
+          "time": "13:12",
+          "example": {
+            "en": "Someone who has more financial means",
+            "ko": "경제적 여유가 더 있는 사람"
+          },
+          "hit": "financial means"
+        },
+        {
+          "id": "ted02-080",
+          "g": "toeic",
+          "word": "hire",
+          "pos": "v",
+          "meaning": "고용하다",
+          "time": "13:12",
+          "ngsl": 1514,
+          "example": {
+            "en": "might hire a sleep nanny",
+            "ko": "수면 전문 보모를 고용할 수도 있다"
+          },
+          "hit": "hire"
+        },
+        {
+          "id": "ted02-081",
+          "g": "toeic",
+          "word": "approve",
+          "pos": "v",
+          "meaning": "승인하다; (of) 좋게 여기다",
+          "time": "13:12",
+          "mod": "d02 approval",
+          "example": {
+            "en": "would never approve of it",
+            "ko": "그것을 결코 좋게 보지 않을 것이다"
+          },
+          "hit": "approve"
+        },
+        {
+          "id": "ted02-082",
+          "g": "talk",
+          "word": "harshly",
+          "pos": "ad",
+          "meaning": "가혹하게, 심하게",
+          "time": "14:04",
+          "example": {
+            "en": "don't judge them too harshly",
+            "ko": "그들을 너무 심하게 판단하지 말라"
+          },
+          "hit": "harshly"
+        },
+        {
+          "id": "ted02-083",
+          "g": "phrase",
+          "word": "come across",
+          "pos": "phr",
+          "meaning": "(우연히) 만나다, 마주치다",
+          "time": "14:24",
+          "example": {
+            "en": "if ever you come across a parent with a disability",
+            "ko": "혹시 장애가 있는 부모를 만나게 되면"
+          },
+          "hit": "come across"
+        },
+        {
+          "id": "ted02-084",
+          "g": "phrase",
+          "word": "pay attention to",
+          "pos": "phr",
+          "meaning": "~에 주의를 기울이다",
+          "time": "14:24",
+          "example": {
+            "en": "don't pay attention to what they don't have",
+            "ko": "그들에게 없는 것에 주목하지 말라"
+          },
+          "hit": "pay attention to"
+        }
+      ],
+      "transcript": [
+        {
+          "t": "00:00",
+          "text": "None of us think we could make it as a disabled parent. So when we see a parent with a disability, we doubt their capacity to raise their family. And we doubt them because we know that parenting is hard."
+        },
+        {
+          "t": "00:17",
+          "text": "To find answers, most parents will turn to expert advice, and help is found in thousands of books and web pages. But each book and expert seems to be saying something different. So despite wanting to do the best for our children, we sometimes don't know where to turn. But the most useful and creative parenting solutions rarely come from experts. They come from parents with disabilities. And believe it or not, this was my argument before I was in a wheelchair."
+        },
+        {
+          "t": "00:53",
+          "text": "Let me take you back. I am 25 years old, and I just successfully defended my PhD dissertation in an unpopular and obscure field: mothers with intellectual disabilities."
+        },
+        {
+          "t": "01:10",
+          "text": "I am convinced that parents with disabilities can be good parents, as I see them raise their children, despite society stacking the odds against them. In fact, it is while watching those amazing moms that I found the courage to become a single mom by choice. And so, by the age of 33, I became a mom to Thomas."
+        },
+        {
+          "t": "01:37",
+          "text": "My accident literally came out of nowhere. I had just spent a beautiful week with my whole family at my parents' cottage for New Year's. Thomas, now 16 months old, stayed with my parents as I drove back to work. Suddenly, my car slides on black ice and a truck is coming my way. My first thought ... \"Shit, this is it. My final moment.\" I am a bit pissed it is coming this soon, but I’ve had a good life, and I’m proud of what I have achieved. But I'm thinking of my son. My son, for whom I am the only parent. And so I asked to survive."
+        },
+        {
+          "t": "02:36",
+          "text": "Now when I asked to survive, I meant I want to go back to the life I currently have. But when I woke up in the hospital, they told me I had sustained a spinal cord injury, which meant, in my case, that I would no longer feel or move anything below my armpits. And I cried. I had survived to be mom to my toddler, and now I couldn't imagine how I was going to parent him."
+        },
+        {
+          "t": "03:12",
+          "text": "I knew rationally that parents with disabilities can be good parents. It's what I studied for a living. But faced with my own acquired disability, I started to doubt myself. How can I be a good mom if I can't show him how to kick a soccer ball or skate and play hockey? How can I be a good mom if I can't do it all anymore? If I can't drive him to school or put him to bed at night on my own? I realized I was at odds with my own research, with my own belief system, and I was fearful that I would face all the injustice that parents with disabilities face."
+        },
+        {
+          "t": "04:03",
+          "text": "On that hospital bed, I judged myself the same way I had seen so many judge the mothers I worked with. In a weird twist of fate, I had become the subject of my own life's work."
+        },
+        {
+          "t": "04:24",
+          "text": "It took several weeks before I would be left alone with Thomas. I was stuck in my bed at the hospital, and he was placed beside me in his high chair. I had laid blocks on the tray before him. We were about to build the tallest tower we could, when I see Thomas pick one block and throw it on the floor. He then turns back towards me, looks me straight in my eyes and waits to see how I will respond. Now of course, in the past, I would have just bent down, picked it up without even thinking about it. But now I couldn't."
+        },
+        {
+          "t": "05:14",
+          "text": "So I looked down at the floor, then back at him, and shrugged my shoulders. There were clearly new rules to this game, and even though I still didn't know how I was going to make it as a disabled parent, I knew that from this point forward, there would be rules we would need to reinvent or figure out on our own. And so even if it's hard to imagine, how do parents with disabilities raise their children and what can we all learn from them?"
+        },
+        {
+          "t": "05:52",
+          "text": "So becoming a parent, especially a first-time parent, we rapidly realize that parenting doesn't come as naturally as we'd hope. And so for every new challenge, we end up calling someone, checking with Google, or even looking at influencers on TikTok to solve our problems."
+        },
+        {
+          "t": "06:17",
+          "text": "But no matter how seductive those \"solutions\" might be, they usually fall short as they don't take into consideration the uniqueness of our child, what we already know as parents, the resources we have available, or the context of our own family."
+        },
+        {
+          "t": "06:38",
+          "text": "What we find are the right answers, but to the wrong question. What we usually type in our search engine is a problem-focused question, one that tries to identify the cause of the problem. But for everyday parenting, understanding the cause of the problem may not be necessary, and it costs us time and resources we don't always have. And it doesn't tell us how to fix it."
+        },
+        {
+          "t": "07:09",
+          "text": "For example, in rehabilitation, I told them I wanted to push my baby in a stroller. We spent months trying to figure out a way to attach the stroller onto my wheelchair so as to liberate both my arms so that I could roll. But by the time we had solved the problem, my baby had grown into this big and tall and strong toddler. And so with his weight and mine, I couldn't go anywhere. We had spent months trying to solve a problem -- me pushing the wheelchair and the stroller -- and found a solution that could no longer be applied because we had focused on the problem and not the outcome."
+        },
+        {
+          "t": "07:58",
+          "text": "Now it must be said, parents with disabilities are not better parents than non-disabled ones. We struggle too. But there is one thing we do differently that leads to quicker, more efficient outcomes. That answers the parenting question we should all be asking. Disabled parents spend less time focusing on problems and more time finding solutions."
+        },
+        {
+          "t": "08:31",
+          "text": "In my story of the stroller, if we had taken a solution-focused approach, we would have focused on my strength and my son's strength and probably would have come up with a different course of action. For example, Thomas could have been walking beside my wheelchair and just holding on to my jacket or my scarf, or wear a baby leash. Because the solution I was really looking for was for him and I to be able to go out and about in our community on our own."
+        },
+        {
+          "t": "09:02",
+          "text": "When we have a solution-focused mindset, we focus and we shift our perspective on the strength and resources that we have."
+        },
+        {
+          "t": "09:15",
+          "text": "Several studies in psychotherapy have demonstrated that a solution-focused approach leads to more positive emotions and an increased sense of self-efficacy, or our ability to be able to do things for oneself."
+        },
+        {
+          "t": "09:34",
+          "text": "When we use a solution-focused approach, we identify the goals we want to pursue, and then we craft and tailor the solutions to our values and lifestyles, making us less frustrated, more proactive and in control of what works for us."
+        },
+        {
+          "t": "09:55",
+          "text": "I recently wanted to see my son play hockey, but I was welcomed by a flight of stairs or an icy ramp. Obviously I can't do either. But if I want to watch the game now, I need a solution now. It doesn't matter why the ramp is icy. What matters is the solution. The best solution we could come up with was for a group of dads to come in and carry me in, like Cleopatra."
+        },
+        {
+          "t": "10:27",
+          "text": "(Laughter)"
+        },
+        {
+          "t": "10:29",
+          "text": "Being solution-focused means that we will find an answer, even if the answer is not perfect nor permanent. Because participating in our kids' lives is infinitely more important than solving the problem of universal accessibility. That we can fix another time -- after I’ve watched my son’s hockey game. And even when it is time to tackle the larger problem of universal accessibility, it is still not necessary to know why society is not fully accessible. What I want to focus on is what kind of solutions are we going to put in place from now on, so that parents with disabilities and their children can be included everywhere? What we focus on grows, and so the more solutions we find, the easier and more obvious future solutions will be."
+        },
+        {
+          "t": "11:34",
+          "text": "Here are some of my favorite examples of creative solutions from disabled parents. A mom I know who has a vision impairment wanted to take her kids to the park, but she wanted to find a way to be able to track them in the playground. So she put bells on their sneakers. That was her creative solution."
+        },
+        {
+          "t": "11:59",
+          "text": "Another mom I know who has an intellectual disability knew she couldn't help her son with his math homework. She accepted it, moved on, and found someone else from her church community who could tutor him. What worked for their family was to not get frustrated on something she knew full well she couldn't do, but rather team up with someone else who could be more helpful."
+        },
+        {
+          "t": "12:27",
+          "text": "When Thomas was still a toddler, he didn't want to get into the bath one night, and so he hid under the table in that one corner he knew I couldn't reach. So I blew bubbles to lure him out and into the tub."
+        },
+        {
+          "t": "12:44",
+          "text": "What I have learned from disabled parents and from becoming one myself is this: I don't need to understand why something is broken to fix it. When we stop focusing on problems and start finding solutions, it will save us time and resources. And maybe money too, as we won't need all of those parenting books."
+        },
+        {
+          "t": "13:12",
+          "text": "So what can a non-disabled parent learn from all of this? Well consider a child who’s not sleeping through the night. The cause of not sleeping through the night may be very different for different families. And the solutions too. And so for some families, they will be OK with a co-sleeping arrangement. For others, it's going to be a sleep training program. Someone who has more financial means might hire a sleep nanny, when another family who has similar financial means would never approve of it. The point is this: we may not need to spend months trying to figure out why our child is not sleeping through the night. Your family needs rest. Focus on solutions."
+        },
+        {
+          "t": "14:04",
+          "text": "As parents, we do the best we can with what we have. So next time you see a parent in your community or on TikTok, don't judge them too harshly. But do ask yourself this question: Which creative solutions are they using right now?"
+        },
+        {
+          "t": "14:24",
+          "text": "And if ever you come across a parent with a disability, don't judge or don't pay attention to what they don't have that you do, but rather focus on what they do have that you don't. And maybe they will teach you something new."
+        },
+        {
+          "t": "14:47",
+          "text": "Thank you."
+        }
+      ],
+      "transcriptSrc": "TED 공식 대본 (ted.com) · CC BY-NC-ND 4.0"
     }
   ]
 }
