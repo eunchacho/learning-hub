@@ -2,7 +2,3775 @@
   "version": 1,
   "updated": "2026-12-15",
   "intro": "TED 강연에서 고른 단어를 강연 순서대로 모았어요. 모듈 진도 · 단어 복습과는 따로 보는 자료예요. 대본 전문 탭에서 밑줄 친 단어를 누르면 단어 카드가 펼쳐져요.",
+  "topics": [
+    {
+      "k": "daily",
+      "title": "최신 회차"
+    },
+    {
+      "k": "productivity",
+      "title": "생산성"
+    }
+  ],
   "talks": [
+    {
+      "id": "ted09",
+      "title": "The unexpected key to boosting your productivity",
+      "titleKo": "생산성을 높이는 뜻밖의 열쇠",
+      "speaker": "Dan Shipper",
+      "role": "스타트업 CEO · 작가",
+      "event": "TED (The Way We Work 시리즈, 2023년)",
+      "published": "2023-03-29",
+      "length": "6:48",
+      "show": "TED Talks Daily",
+      "topic": "productivity",
+      "talkUrl": "https://www.ted.com/talks/dan_shipper_the_unexpected_key_to_boosting_your_productivity",
+      "range": "시점은 TED 강연 영상 기준이에요.",
+      "summary": "Shipper 는 기계처럼 일하려는 이상이 오히려 생산성을 막는다고 말해요. 생산적인 사람은 문제를 알아차리고(인식), 판단 없이 살펴보고(관찰), 새 방법을 시험한다(실험)고 해요. 그는 밀린 받은편지함 문제를 다른 사람의 도움을 받는 방식으로 풀었다고 소개해요.",
+      "notes": [],
+      "groups": [
+        {
+          "k": "toeic",
+          "title": "토익 빈출 단어",
+          "desc": "TSL(토익 단어 목록) · NGSL 상위 단어 중 비즈니스 지문에 자주 나오는 단어예요. 먼저 보세요."
+        },
+        {
+          "k": "talk",
+          "title": "강연 이해용 단어",
+          "desc": "토익에는 덜 나오지만 이 강연을 이해하는 데 필요한 단어예요."
+        },
+        {
+          "k": "phrase",
+          "title": "표현",
+          "desc": "두 단어 이상이 묶여 한 뜻이 되는 표현이에요."
+        }
+      ],
+      "words": [
+        {
+          "id": "ted09-001",
+          "g": "phrase",
+          "word": "fall through the cracks",
+          "pos": "phr",
+          "meaning": "(일 · 업무가) 누락되다, 빠뜨려지다",
+          "time": "00:00",
+          "example": {
+            "en": "let things fall through the cracks",
+            "ko": "일을 빠뜨리다"
+          },
+          "hit": "fall through the cracks"
+        },
+        {
+          "id": "ted09-002",
+          "g": "toeic",
+          "word": "newsletter",
+          "pos": "n",
+          "meaning": "소식지, 뉴스레터",
+          "time": "00:19",
+          "tsl": 178,
+          "example": {
+            "en": "I started a newsletter called Super Organizers",
+            "ko": "나는 Super Organizers 라는 뉴스레터를 시작했다"
+          },
+          "hit": "newsletter"
+        },
+        {
+          "id": "ted09-003",
+          "g": "phrase",
+          "word": "a variety of",
+          "pos": "phr",
+          "meaning": "다양한",
+          "time": "00:19",
+          "example": {
+            "en": "the top performers in a variety of fields",
+            "ko": "다양한 분야의 최고 성과자"
+          },
+          "hit": "a variety of"
+        },
+        {
+          "id": "ted09-004",
+          "g": "toeic",
+          "word": "track",
+          "pos": "v",
+          "meaning": "기록하다, 추적하다",
+          "time": "00:19",
+          "ngsl": 958,
+          "example": {
+            "en": "managers who track everything they do in a day",
+            "ko": "하루에 하는 모든 일을 기록하는 관리자"
+          },
+          "hit": "track"
+        },
+        {
+          "id": "ted09-005",
+          "g": "toeic",
+          "word": "increment",
+          "pos": "n",
+          "meaning": "증가분, (일정한) 단위",
+          "time": "00:19",
+          "example": {
+            "en": "in 15-minute increments",
+            "ko": "15분 단위로"
+          },
+          "hit": "increments"
+        },
+        {
+          "id": "ted09-006",
+          "g": "toeic",
+          "word": "investor",
+          "pos": "n",
+          "meaning": "투자자",
+          "time": "00:19",
+          "mod": "d01 investment",
+          "example": {
+            "en": "investors who keep spreadsheets of every single person",
+            "ko": "만난 모든 사람을 스프레드시트로 관리하는 투자자"
+          },
+          "hit": "investors"
+        },
+        {
+          "id": "ted09-007",
+          "g": "talk",
+          "word": "trap",
+          "pos": "n",
+          "meaning": "함정, 덫",
+          "time": "00:59",
+          "ngsl": 2184,
+          "example": {
+            "en": "The ideal of being a machine is actually a trap",
+            "ko": "기계가 되겠다는 이상은 사실 함정이다"
+          },
+          "hit": "trap"
+        },
+        {
+          "id": "ted09-008",
+          "g": "phrase",
+          "word": "get in the way of",
+          "pos": "phr",
+          "meaning": "~을 방해하다",
+          "time": "00:59",
+          "example": {
+            "en": "It gets in the way of our productivity",
+            "ko": "그것은 우리의 생산성을 방해한다"
+          },
+          "hit": "gets in the way of"
+        },
+        {
+          "id": "ted09-009",
+          "g": "toeic",
+          "word": "productivity",
+          "pos": "n",
+          "meaning": "생산성",
+          "time": "00:59",
+          "mod": "d02 productivity",
+          "tsl": 234,
+          "example": {
+            "en": "It gets in the way of our productivity",
+            "ko": "그것은 우리의 생산성을 방해한다"
+          },
+          "hit": "productivity"
+        },
+        {
+          "id": "ted09-010",
+          "g": "talk",
+          "word": "guilt",
+          "pos": "n",
+          "meaning": "죄책감",
+          "time": "00:59",
+          "example": {
+            "en": "Guilt, shame, fear",
+            "ko": "죄책감 · 수치심 · 두려움"
+          },
+          "hit": "Guilt"
+        },
+        {
+          "id": "ted09-011",
+          "g": "toeic",
+          "word": "flexibility",
+          "pos": "n",
+          "meaning": "유연성, 융통성",
+          "time": "00:59",
+          "mod": "d03 flexible",
+          "tsl": 910,
+          "example": {
+            "en": "open up a lot of flexibility and freedom",
+            "ko": "많은 유연성과 자유를 열어 주다"
+          },
+          "hit": "flexibility"
+        },
+        {
+          "id": "ted09-012",
+          "g": "phrase",
+          "word": "walk ~ through",
+          "pos": "phr",
+          "meaning": "~에게 차근차근 설명하다, 단계별로 안내하다",
+          "time": "00:59",
+          "example": {
+            "en": "let me walk you through it",
+            "ko": "차근차근 설명해 보겠다"
+          },
+          "hit": "walk you through"
+        },
+        {
+          "id": "ted09-013",
+          "g": "toeic",
+          "word": "admit",
+          "pos": "v",
+          "meaning": "인정하다, 시인하다",
+          "time": "02:08",
+          "ngsl": 1034,
+          "example": {
+            "en": "than to admit that something",
+            "ko": "무언가를 인정하는 것보다"
+          },
+          "hit": "admit"
+        },
+        {
+          "id": "ted09-014",
+          "g": "toeic",
+          "word": "encounter",
+          "pos": "v",
+          "meaning": "(문제에) 부딪히다, 맞닥뜨리다",
+          "time": "02:08",
+          "ngsl": 1912,
+          "example": {
+            "en": "encountering in your productivity",
+            "ko": "생산성에서 부딪히는"
+          },
+          "hit": "encountering"
+        },
+        {
+          "id": "ted09-015",
+          "g": "toeic",
+          "word": "maintain",
+          "pos": "v",
+          "meaning": "유지하다",
+          "time": "02:33",
+          "mod": "d01 maintenance",
+          "example": {
+            "en": "regular practices that they use to maintain that awareness",
+            "ko": "그 인식을 유지하려고 하는 정기적인 습관"
+          },
+          "hit": "maintain"
+        },
+        {
+          "id": "ted09-016",
+          "g": "phrase",
+          "word": "stay on top of",
+          "pos": "phr",
+          "meaning": "~을 놓치지 않고 처리하다, 꿰고 있다",
+          "time": "02:49",
+          "example": {
+            "en": "I have a ton of trouble staying on top of my inbox",
+            "ko": "나는 받은 편지함을 제때 처리하는 데 큰 어려움을 겪는다"
+          },
+          "hit": "staying on top of"
+        },
+        {
+          "id": "ted09-017",
+          "g": "toeic",
+          "word": "backlog",
+          "pos": "n",
+          "meaning": "밀린 일, (처리 대기) 적체",
+          "time": "02:49",
+          "example": {
+            "en": "the backlog was causing problems throughout my company",
+            "ko": "밀린 일이 회사 전체에 문제를 일으키고 있었다"
+          },
+          "hit": "backlog"
+        },
+        {
+          "id": "ted09-018",
+          "g": "toeic",
+          "word": "trigger",
+          "pos": "n",
+          "meaning": "계기, 원인",
+          "time": "03:08",
+          "ngsl": 2586,
+          "example": {
+            "en": "it had a very specific trigger",
+            "ko": "아주 구체적인 계기가 있었다"
+          },
+          "hit": "trigger"
+        },
+        {
+          "id": "ted09-019",
+          "g": "phrase",
+          "word": "deal with",
+          "pos": "phr",
+          "meaning": "(문제 · 업무를) 처리하다, 다루다",
+          "time": "03:08",
+          "example": {
+            "en": "a single email I really didn't want to deal with",
+            "ko": "정말 처리하고 싶지 않은 이메일 한 통"
+          },
+          "hit": "deal with"
+        },
+        {
+          "id": "ted09-020",
+          "g": "phrase",
+          "word": "pile up",
+          "pos": "phr",
+          "meaning": "(일 · 서류가) 쌓이다",
+          "time": "03:08",
+          "example": {
+            "en": "emails would start to pile up",
+            "ko": "이메일이 쌓이기 시작했다"
+          },
+          "hit": "pile up"
+        },
+        {
+          "id": "ted09-021",
+          "g": "phrase",
+          "word": "vicious cycle",
+          "pos": "phr",
+          "meaning": "악순환",
+          "time": "03:08",
+          "example": {
+            "en": "It was a vicious cycle",
+            "ko": "악순환이었다"
+          },
+          "hit": "vicious cycle"
+        },
+        {
+          "id": "ted09-022",
+          "g": "toeic",
+          "word": "intervene",
+          "pos": "v",
+          "meaning": "개입하다, 끼어들다",
+          "time": "03:08",
+          "example": {
+            "en": "there was a logical place to intervene",
+            "ko": "개입할 논리적인 지점이 있었다"
+          },
+          "hit": "intervene"
+        },
+        {
+          "id": "ted09-023",
+          "g": "talk",
+          "word": "preconception",
+          "pos": "n",
+          "meaning": "선입견, 편견",
+          "time": "04:10",
+          "example": {
+            "en": "all filled with preconceptions",
+            "ko": "모두 선입견으로 가득하다"
+          },
+          "hit": "preconceptions"
+        },
+        {
+          "id": "ted09-024",
+          "g": "toeic",
+          "word": "strategy",
+          "pos": "n",
+          "meaning": "전략",
+          "time": "04:35",
+          "ngsl": 839,
+          "example": {
+            "en": "I tried a one-touch email strategy",
+            "ko": "나는 이메일을 한 번만 손대는 전략을 시도했다"
+          },
+          "hit": "strategy"
+        },
+        {
+          "id": "ted09-025",
+          "g": "toeic",
+          "word": "insight",
+          "pos": "n",
+          "meaning": "통찰, 깨달음",
+          "time": "04:35",
+          "ngsl": 2505,
+          "example": {
+            "en": "I had a big insight",
+            "ko": "나는 큰 깨달음을 얻었다"
+          },
+          "hit": "insight"
+        },
+        {
+          "id": "ted09-026",
+          "g": "phrase",
+          "word": "let ~ down",
+          "pos": "phr",
+          "meaning": "~을 실망시키다",
+          "time": "04:35",
+          "example": {
+            "en": "my own desire not to let people down",
+            "ko": "사람들을 실망시키고 싶지 않은 내 마음"
+          },
+          "hit": "let people down"
+        },
+        {
+          "id": "ted09-027",
+          "g": "toeic",
+          "word": "propose",
+          "pos": "v",
+          "meaning": "제안하다",
+          "time": "05:24",
+          "mod": "d02 proposal",
+          "example": {
+            "en": "and propose a trade",
+            "ko": "그리고 맞교환을 제안하다"
+          },
+          "hit": "propose"
+        },
+        {
+          "id": "ted09-028",
+          "g": "toeic",
+          "word": "immediate",
+          "pos": "a",
+          "meaning": "즉각적인",
+          "time": "05:28",
+          "mod": "d04 immediately",
+          "example": {
+            "en": "my immediate reaction was shame",
+            "ko": "내 첫 반응은 수치심이었다"
+          },
+          "hit": "immediate"
+        },
+        {
+          "id": "ted09-029",
+          "g": "talk",
+          "word": "dread",
+          "pos": "v",
+          "meaning": "몹시 두려워하다, 꺼리다",
+          "time": "05:28",
+          "example": {
+            "en": "I dreaded the conversation",
+            "ko": "나는 그 대화를 몹시 꺼렸다"
+          },
+          "hit": "dreaded"
+        },
+        {
+          "id": "ted09-030",
+          "g": "phrase",
+          "word": "on a consistent basis",
+          "pos": "phr",
+          "meaning": "꾸준히, 지속적으로",
+          "time": "05:28",
+          "example": {
+            "en": "with a clean inbox on a consistent basis",
+            "ko": "꾸준히 깨끗한 받은 편지함을 유지하며"
+          },
+          "hit": "on a consistent basis"
+        },
+        {
+          "id": "ted09-031",
+          "g": "toeic",
+          "word": "transfer",
+          "pos": "v",
+          "meaning": "옮기다, 이전하다",
+          "time": "05:28",
+          "ngsl": 1110,
+          "example": {
+            "en": "transferring your emails to your to-do list",
+            "ko": "이메일을 할 일 목록으로 옮기는 것"
+          },
+          "hit": "transferring"
+        },
+        {
+          "id": "ted09-032",
+          "g": "toeic",
+          "word": "examine",
+          "pos": "v",
+          "meaning": "검토하다, 살펴보다",
+          "time": "05:28",
+          "ngsl": 1104,
+          "example": {
+            "en": "examining why you need to get through your inbox",
+            "ko": "받은 편지함을 왜 다 처리해야 하는지 살펴보는 것"
+          },
+          "hit": "examining"
+        },
+        {
+          "id": "ted09-033",
+          "g": "toeic",
+          "word": "identify",
+          "pos": "v",
+          "meaning": "파악하다, 확인하다",
+          "time": "06:26",
+          "ngsl": 805,
+          "example": {
+            "en": "Identifying what's there is the best productivity hack",
+            "ko": "그 아래 무엇이 있는지 파악하는 것이 가장 좋은 생산성 비법이다"
+          },
+          "hit": "Identifying"
+        }
+      ],
+      "transcript": [
+        {
+          "t": "00:00",
+          "text": "I've always secretly wanted to be a machine. I felt like if I was a machine, I'd never let things fall through the cracks, I wouldn't forget things, and I'd do everything I needed to do on time every time. I knew there were people out there that were like this, and I wanted to know what makes them tick."
+        },
+        {
+          "t": "00:15",
+          "text": "[The Way We Work]"
+        },
+        {
+          "t": "00:19",
+          "text": "So a few years ago, I started a newsletter called Super Organizers, where I profiled 50 of the top performers in a variety of fields. I've talked to managers who track everything they do in a day in 15-minute increments. I've talked to investors who keep spreadsheets of every single person they’ve ever met, and CEOs who keep their calendars basically empty and rarely ever do meetings, ever."
+        },
+        {
+          "t": "00:38",
+          "text": "I've also experimented with a lot of hacks myself to try to get me closer to my ideal. I've taped my mouth shut while I'm sleeping and stared at a sunlamp to increase my energy levels. I visualized my compassionate self and tried all sorts of supplements to hack my body chemistry. Sometimes the things I try work, and sometimes they don’t. Sometimes they're just kind of ridiculous. But I want to share with you the best trick I've learned in all of my exploring."
+        },
+        {
+          "t": "00:59",
+          "text": "The ideal of being a machine is actually a trap. It gets in the way of our productivity because it makes us blind to the roots of our actual problems. We are not machines, we’re emotional beings. And learning to skillfully recognize and work with our emotions is the only way to actually be productive day-to-day. Guilt, shame, fear, so often they're at the base of what's going on for us in ways that we barely understand. What's underneath our productivity problems isn't just a need for a new tool or system, but something going on in our emotional lives. And being aware of and observing how our emotions can affect us can open up a lot of flexibility and freedom to make progress when we'd otherwise be stuck. I found that the most productive people in the world, the ones who are most machine-like, actually recognize this and they often do three things to work with it. They're aware when they have a problem, they observe what's going on without judgment so they can understand it, and they keep experimenting with systems or teams, mindsets and tools until it changes. This might sound simple, and it is, but it's actually very hard to do because at each stage we get blocked and twisted up by the shame, guilt, fear and doubt -- the things that get in the way of seeing things clearly. To do this well requires a level of emotional mastery that is very difficult to practice. So let me walk you through it and show you how it can work."
+        },
+        {
+          "t": "02:08",
+          "text": "Awareness is the first step. That means being aware of problems in your productivity. But that's harder than it seems. No matter what the issue is, it's much easier to ignore it and hope that it goes away than to admit that something's wrong. We feel like we should be able to just do better. We feel like, well, that's the job, I should just suck it up. Whatever the problems that you're encountering in your productivity, you might not think about them that often because it's pretty painful."
+        },
+        {
+          "t": "02:33",
+          "text": "But there's magic in becoming aware of the problems that we're ordinarily not aware of. The most productive people have regular practices that they use to maintain that awareness. Sometimes it's journaling, sometimes it's mindfulness, sometimes it's just a walk, sometimes it's therapy. But everyone has something."
+        },
+        {
+          "t": "02:49",
+          "text": "Here's an example from my own life. I have a ton of trouble staying on top of my inbox. I'm the CEO of a start-up, and so this was really hard for me to admit at first. It seemed like an indictment of me and my ability to be successful if my inbox was a mess. But last year, after a lot of reflection, I realized that I had to face the fact that the backlog was causing problems throughout my company."
+        },
+        {
+          "t": "03:08",
+          "text": "Once I was aware of the problem, I could start the next step: observation. When I moved into the observation stage, I wanted to see with as little judgment as possible what usually leads to my inbox being crowded. Observing without judgment was really difficult for me. My sense of doubt and fear came up. I thought: Should I really need to do this? I really felt like I should just be able to get through my inbox without any problems. But once I got beneath that, I began to notice something really surprising. There were actually many periods where I was on top of my inbox. It's just that every couple of weeks there would be a shift where it would just turn into a giant mess. And it had a very specific trigger, either a single email I really didn't want to deal with or a really busy period in my life where I couldn't look at my inbox for a day or two. And when this happened, emails would start to pile up, and I’d start to feel shame. I'd avoid my inbox and the pile would just get way worse. It was a vicious cycle. Once I saw this, I realized that there was a logical place to intervene. What I really needed to do was to catch myself right at the point every couple of weeks where my clean inbox was turning into a mess. And if I could do that, I knew I could keep it clean the rest of the time."
+        },
+        {
+          "t": "04:10",
+          "text": "This brings us to the next step: experimentation. Once productive people have recognized a problem and observed its contours without judgment, they try new solutions to find out what works. Again, this can be really easy to get twisted up about. We're all filled with preconceptions about what's in and out of bounds to experiment with, and we're really boxed in by those preconceptions. We don't want to look silly or weak. But if we allow ourselves to find what works for us, we often find things that no one else would."
+        },
+        {
+          "t": "04:35",
+          "text": "I tried a lot of different experiments to deal with my inbox problems. I tried going to a new coffee shop every time I needed to power through some emails. I tried talking about it with my business partner and other people at my company to try to lower my sense of shame about it. I tried a one-touch email strategy, I tried only checking my email twice a day. But none of these really solved the problem completely. So I kept going and I had a big insight. I figured out I might be able to use my own desire not to let people down to help me get through my inbox. I'm lucky enough to split a virtual assistant with my business partner, so I wondered, what if I put an hour on my calendar a few times a week where they would babysit me. At the beginning of the hour, they'd message me and ask me how many emails I had in my inbox. And at the end of the hour, they'd message me again to ask how many I'd gotten done. I used my virtual assistant, but you could use anyone in your life. A family member or friend who struggles with something similar"
+        },
+        {
+          "t": "05:24",
+          "text": "and propose a trade. It literally takes a couple of seconds to message back and forth."
+        },
+        {
+          "t": "05:28",
+          "text": "When I started to consider this, my immediate reaction was shame. I felt like I should not need a babysitter to do my work. And I dreaded the conversation where I had to ask for this kind of thing. I also dreaded admitting it to anyone else. It all seemed very silly, but I decided to try it anyway. And it turns out just that little interaction a few times a week makes a gigantic difference for me. Getting a message from my assistant keeps me on task on my email and prevents the piles from being created, which makes it really easy for me to keep my inbox clean at every other time. And now I'm sitting here almost a year later with a clean inbox on a consistent basis. This may not work for you, but it does work for me. You might find that other approaches are better, like transferring your emails to your to-do list or making sure you’re following a one-touch inbox strategy or maybe even examining why you need to get through your inbox in the first place. But the only way to find that out is to try it."
+        },
+        {
+          "t": "06:16",
+          "text": "What I've realized in all of my exploring is that I actually didn't really ever want to be a machine. I just felt guilty and ashamed for not being one. And once I started to work with that, everything changed for me."
+        },
+        {
+          "t": "06:26",
+          "text": "We think productivity is about software, notebooks and to-do lists frameworks, calendars, schedules and inboxes. And it is all of those things, but it's also about our brains and our bodies. It's about our emotions and how they guide us and sometimes get in our way. If you turn over the rock of productivity, you can find a lot hiding underneath. Identifying what's there is the best productivity hack I know."
+        }
+      ],
+      "transcriptSrc": "TED 공식 대본 (ted.com) · CC BY-NC-ND 4.0",
+      "stats": {
+        "wpm": 232,
+        "rare": 10.3
+      },
+      "level": 3
+    },
+    {
+      "id": "ted07",
+      "title": "The habit that could improve your career (and your life)",
+      "titleKo": "커리어(와 삶)를 바꿀 수 있는 습관",
+      "speaker": "Paul Catchlove",
+      "role": "컨설턴트 (BCG) · 전 오페라 가수 · 신부 · 변호사",
+      "event": "TED@BCG (2022년 9월)",
+      "published": "2025-07-05",
+      "length": "10:58",
+      "show": "TED Talks Daily",
+      "topic": "productivity",
+      "talkUrl": "https://www.ted.com/talks/paul_catchlove_the_habit_that_could_improve_your_career_and_your_life",
+      "range": "시점은 TED 강연 영상 기준이에요.",
+      "summary": "오페라 가수 · 신부 · 기업 변호사를 거쳐 컨설턴트가 된 Catchlove 는 모든 경력에 공통된 습관으로 돌아보기(reflection)를 꼽아요. 회의 · 업무 관계 · 진로 결정 뒤에 잠시 멈춰 무엇이 잘됐고 무엇을 다르게 할지 생각하면 더 나은 결정을 내린다고 해요. 하루를 마칠 때 앉아서 돌아보라고 권해요.",
+      "notes": [],
+      "groups": [
+        {
+          "k": "toeic",
+          "title": "토익 빈출 단어",
+          "desc": "TSL(토익 단어 목록) · NGSL 상위 단어 중 비즈니스 지문에 자주 나오는 단어예요. 먼저 보세요."
+        },
+        {
+          "k": "talk",
+          "title": "강연 이해용 단어",
+          "desc": "토익에는 덜 나오지만 이 강연을 이해하는 데 필요한 단어예요."
+        },
+        {
+          "k": "phrase",
+          "title": "표현",
+          "desc": "두 단어 이상이 묶여 한 뜻이 되는 표현이에요."
+        }
+      ],
+      "words": [
+        {
+          "id": "ted07-001",
+          "g": "talk",
+          "word": "ministry",
+          "pos": "n",
+          "meaning": "성직, 목회",
+          "time": "00:00",
+          "example": {
+            "en": "I love ministry as a Catholic priest",
+            "ko": "가톨릭 사제로서 하는 목회를 사랑한다"
+          },
+          "hit": "ministry"
+        },
+        {
+          "id": "ted07-002",
+          "g": "phrase",
+          "word": "on the cusp of",
+          "pos": "phr",
+          "meaning": "~하기 직전에, ~의 문턱에서",
+          "time": "00:00",
+          "example": {
+            "en": "on the cusp of making one of the biggest",
+            "ko": "가장 큰 결정 중 하나를 내리기 직전에"
+          },
+          "hit": "on the cusp of"
+        },
+        {
+          "id": "ted07-003",
+          "g": "toeic",
+          "word": "significant",
+          "pos": "a",
+          "meaning": "중요한, 상당한",
+          "time": "00:00",
+          "mod": "d03 significant",
+          "example": {
+            "en": "one of the biggest and most significant decisions of my life",
+            "ko": "내 인생에서 가장 크고 중요한 결정 중 하나"
+          },
+          "hit": "significant"
+        },
+        {
+          "id": "ted07-004",
+          "g": "toeic",
+          "word": "corporate",
+          "pos": "a",
+          "meaning": "기업의, 회사의",
+          "time": "00:58",
+          "ngsl": 1465,
+          "example": {
+            "en": "a Catholic priest, a corporate lawyer",
+            "ko": "가톨릭 사제, 기업 변호사"
+          },
+          "hit": "corporate"
+        },
+        {
+          "id": "ted07-005",
+          "g": "toeic",
+          "word": "consultant",
+          "pos": "n",
+          "meaning": "컨설턴트, 자문 위원",
+          "time": "00:58",
+          "mod": "d02 consultant",
+          "example": {
+            "en": "and now, a management consultant",
+            "ko": "그리고 지금은 경영 컨설턴트"
+          },
+          "hit": "consultant"
+        },
+        {
+          "id": "ted07-006",
+          "g": "toeic",
+          "word": "reflection",
+          "pos": "n",
+          "meaning": "성찰, 되돌아봄; 반영",
+          "time": "01:26",
+          "ngsl": 2675,
+          "example": {
+            "en": "one constant has been present: the practice of reflection",
+            "ko": "변함없이 이어진 한 가지는 성찰의 실천이다"
+          },
+          "hit": "reflection"
+        },
+        {
+          "id": "ted07-007",
+          "g": "toeic",
+          "word": "performance",
+          "pos": "n",
+          "meaning": "성과, 실적",
+          "time": "01:26",
+          "mod": "d01 performance",
+          "example": {
+            "en": "how this practice helps to improve performance",
+            "ko": "이 실천이 성과를 높이는 데 어떻게 도움이 되는지"
+          },
+          "hit": "performance"
+        },
+        {
+          "id": "ted07-008",
+          "g": "toeic",
+          "word": "survey",
+          "pos": "n",
+          "meaning": "설문 조사",
+          "time": "02:10",
+          "ngsl": 1008,
+          "example": {
+            "en": "in a 2020 survey of some 4,000 respondents",
+            "ko": "약 4,000명의 응답자를 대상으로 한 2020년 설문 조사에서"
+          },
+          "hit": "survey"
+        },
+        {
+          "id": "ted07-009",
+          "g": "toeic",
+          "word": "respondent",
+          "pos": "n",
+          "meaning": "응답자",
+          "time": "02:10",
+          "tsl": 162,
+          "example": {
+            "en": "survey of some 4,000 respondents",
+            "ko": "약 4,000명의 응답자를 대상으로 한 설문 조사"
+          },
+          "hit": "respondents"
+        },
+        {
+          "id": "ted07-010",
+          "g": "toeic",
+          "word": "conduct",
+          "pos": "v",
+          "meaning": "실시하다, 수행하다",
+          "time": "02:10",
+          "ngsl": 1054,
+          "example": {
+            "en": "conducted by BCG and BVA",
+            "ko": "BCG와 BVA가 실시한"
+          },
+          "hit": "conducted"
+        },
+        {
+          "id": "ted07-011",
+          "g": "toeic",
+          "word": "capacity",
+          "pos": "n",
+          "meaning": "능력, 역량; 수용력",
+          "time": "02:10",
+          "mod": "d02 capacity",
+          "example": {
+            "en": "possessing a good capacity for reflection",
+            "ko": "뛰어난 성찰 능력을 갖추는 것"
+          },
+          "hit": "capacity"
+        },
+        {
+          "id": "ted07-012",
+          "g": "talk",
+          "word": "transpire",
+          "pos": "v",
+          "meaning": "(일이) 일어나다, 벌어지다",
+          "time": "02:10",
+          "example": {
+            "en": "to look at what transpired, what worked",
+            "ko": "무슨 일이 일어났는지, 무엇이 효과가 있었는지 살펴보는 것"
+          },
+          "hit": "transpired"
+        },
+        {
+          "id": "ted07-013",
+          "g": "toeic",
+          "word": "consistent",
+          "pos": "a",
+          "meaning": "꾸준한, 일관된",
+          "time": "03:12",
+          "ngsl": 1942,
+          "example": {
+            "en": "Consistent high performance from batters, bowlers and fielders is essential",
+            "ko": "타자 · 투수 · 수비수의 꾸준히 높은 성과가 필수적이다"
+          },
+          "hit": "Consistent"
+        },
+        {
+          "id": "ted07-014",
+          "g": "talk",
+          "word": "glean",
+          "pos": "v",
+          "meaning": "(정보 · 교훈을) 얻어 내다, 수집하다",
+          "time": "03:12",
+          "example": {
+            "en": "to glean even more meaningful conclusions and insights",
+            "ko": "훨씬 더 의미 있는 결론과 통찰을 얻어 내는 것"
+          },
+          "hit": "glean"
+        },
+        {
+          "id": "ted07-015",
+          "g": "toeic",
+          "word": "meaningful",
+          "pos": "a",
+          "meaning": "의미 있는",
+          "time": "03:12",
+          "tsl": 923,
+          "example": {
+            "en": "even more meaningful conclusions",
+            "ko": "훨씬 더 의미 있는 결론"
+          },
+          "hit": "meaningful"
+        },
+        {
+          "id": "ted07-016",
+          "g": "toeic",
+          "word": "workplace",
+          "pos": "n",
+          "meaning": "직장, 일터",
+          "time": "03:12",
+          "tsl": 147,
+          "example": {
+            "en": "The same process can and should be used in the workplace",
+            "ko": "같은 과정을 직장에서도 쓸 수 있고 써야 한다"
+          },
+          "hit": "workplace"
+        },
+        {
+          "id": "ted07-017",
+          "g": "phrase",
+          "word": "take place",
+          "pos": "phr",
+          "meaning": "(일이) 일어나다, (행사가) 열리다",
+          "time": "03:12",
+          "example": {
+            "en": "to dissect what took place",
+            "ko": "일어난 일을 자세히 분석하는 것"
+          },
+          "hit": "took place"
+        },
+        {
+          "id": "ted07-018",
+          "g": "phrase",
+          "word": "a variety of",
+          "pos": "phr",
+          "meaning": "다양한, 여러 가지의",
+          "time": "04:23",
+          "example": {
+            "en": "Reflection can be done through a variety of different formats",
+            "ko": "성찰은 다양한 형식으로 할 수 있다"
+          },
+          "hit": "a variety of"
+        },
+        {
+          "id": "ted07-019",
+          "g": "toeic",
+          "word": "mentor",
+          "pos": "n",
+          "meaning": "멘토, 조언자",
+          "time": "04:23",
+          "tsl": 607,
+          "example": {
+            "en": "a discussion with a mentor or honest friend",
+            "ko": "멘토나 솔직한 친구와 나누는 대화"
+          },
+          "hit": "mentor"
+        },
+        {
+          "id": "ted07-020",
+          "g": "toeic",
+          "word": "commitment",
+          "pos": "n",
+          "meaning": "약속, 다짐; 전념",
+          "time": "04:23",
+          "ngsl": 1507,
+          "example": {
+            "en": "to make a regular commitment",
+            "ko": "꾸준히 하겠다고 다짐하는 것"
+          },
+          "hit": "commitment"
+        },
+        {
+          "id": "ted07-021",
+          "g": "phrase",
+          "word": "be due for",
+          "pos": "phr",
+          "meaning": "~할 예정이다, ~할 때가 되다",
+          "time": "05:17",
+          "example": {
+            "en": "I was due for a daily catch-up with a colleague",
+            "ko": "나는 동료와 매일 하는 점검 회의를 할 예정이었다"
+          },
+          "hit": "was due for"
+        },
+        {
+          "id": "ted07-022",
+          "g": "toeic",
+          "word": "colleague",
+          "pos": "n",
+          "meaning": "동료",
+          "time": "05:17",
+          "ngsl": 1251,
+          "example": {
+            "en": "a daily catch-up with a colleague",
+            "ko": "동료와 매일 하는 점검 회의"
+          },
+          "hit": "colleague"
+        },
+        {
+          "id": "ted07-023",
+          "g": "toeic",
+          "word": "client",
+          "pos": "n",
+          "meaning": "고객, 의뢰인",
+          "time": "05:17",
+          "tsl": 3,
+          "example": {
+            "en": "He had just led a client meeting for the first time",
+            "ko": "그는 처음으로 고객 회의를 막 이끈 참이었다"
+          },
+          "hit": "client"
+        },
+        {
+          "id": "ted07-024",
+          "g": "phrase",
+          "word": "progress update",
+          "pos": "phr",
+          "meaning": "진행 상황 보고",
+          "time": "05:17",
+          "example": {
+            "en": "to give a progress update on the work stream",
+            "ko": "업무 영역의 진행 상황을 보고하는 것"
+          },
+          "hit": "progress update"
+        },
+        {
+          "id": "ted07-025",
+          "g": "phrase",
+          "word": "be responsible for",
+          "pos": "phr",
+          "meaning": "~을 담당하다, ~에 책임이 있다",
+          "time": "05:17",
+          "example": {
+            "en": "the work stream he was responsible for in this project",
+            "ko": "이 프로젝트에서 그가 담당한 업무 영역"
+          },
+          "hit": "was responsible for"
+        },
+        {
+          "id": "ted07-026",
+          "g": "toeic",
+          "word": "obstacle",
+          "pos": "n",
+          "meaning": "장애물, 걸림돌",
+          "time": "05:17",
+          "example": {
+            "en": "He wasn’t able to discuss the obstacles faced",
+            "ko": "그는 맞닥뜨린 장애물을 논의하지 못했다"
+          },
+          "hit": "obstacles"
+        },
+        {
+          "id": "ted07-027",
+          "g": "phrase",
+          "word": "put in place",
+          "pos": "phr",
+          "meaning": "(제도 · 계획을) 마련하다, 시행하다",
+          "time": "06:20",
+          "example": {
+            "en": "to put in place some commitments",
+            "ko": "몇 가지 실천 약속을 마련하는 것"
+          },
+          "hit": "put in place"
+        },
+        {
+          "id": "ted07-028",
+          "g": "toeic",
+          "word": "agenda",
+          "pos": "n",
+          "meaning": "안건, 의제",
+          "time": "06:20",
+          "ngsl": 2030,
+          "example": {
+            "en": "he would start each meeting with an agenda alignment",
+            "ko": "그는 모든 회의를 안건 확인으로 시작하기로 했다"
+          },
+          "hit": "agenda"
+        },
+        {
+          "id": "ted07-029",
+          "g": "phrase",
+          "word": "come up",
+          "pos": "phr",
+          "meaning": "(주제 · 문제가) 나오다, 생기다",
+          "time": "06:20",
+          "example": {
+            "en": "if topics came up beyond the scope of the agenda",
+            "ko": "안건 범위를 벗어난 주제가 나오면"
+          },
+          "hit": "came up"
+        },
+        {
+          "id": "ted07-030",
+          "g": "toeic",
+          "word": "scope",
+          "pos": "n",
+          "meaning": "범위",
+          "time": "06:20",
+          "ngsl": 2559,
+          "example": {
+            "en": "beyond the scope of the agenda",
+            "ko": "안건 범위를 벗어난"
+          },
+          "hit": "scope"
+        },
+        {
+          "id": "ted07-031",
+          "g": "toeic",
+          "word": "promotion",
+          "pos": "n",
+          "meaning": "승진; 판촉",
+          "time": "07:00",
+          "mod": "d01 promotion",
+          "example": {
+            "en": "It’s actually a promotion",
+            "ko": "사실상 승진이다"
+          },
+          "hit": "promotion"
+        },
+        {
+          "id": "ted07-032",
+          "g": "toeic",
+          "word": "managerial",
+          "pos": "a",
+          "meaning": "관리의, 경영의",
+          "time": "07:00",
+          "tsl": 526,
+          "example": {
+            "en": "It’s a more senior role, managerial",
+            "ko": "더 높은 직급의 관리직이다"
+          },
+          "hit": "managerial"
+        },
+        {
+          "id": "ted07-033",
+          "g": "phrase",
+          "word": "direct report",
+          "pos": "phr",
+          "meaning": "직속 부하 직원",
+          "time": "07:00",
+          "example": {
+            "en": "responsibility for looking after 12 direct reports",
+            "ko": "직속 부하 직원 12명을 관리할 책임"
+          },
+          "hit": "direct reports"
+        },
+        {
+          "id": "ted07-034",
+          "g": "toeic",
+          "word": "competitor",
+          "pos": "n",
+          "meaning": "경쟁사, 경쟁자",
+          "time": "07:00",
+          "ngsl": 2213,
+          "example": {
+            "en": "A competitor has also recently reached out to you",
+            "ko": "경쟁사도 최근 당신에게 연락해 왔다"
+          },
+          "hit": "competitor"
+        },
+        {
+          "id": "ted07-035",
+          "g": "phrase",
+          "word": "reach out to",
+          "pos": "phr",
+          "meaning": "~에게 연락하다",
+          "time": "07:00",
+          "example": {
+            "en": "recently reached out to you",
+            "ko": "최근 당신에게 연락해 왔다"
+          },
+          "hit": "reached out to"
+        },
+        {
+          "id": "ted07-036",
+          "g": "toeic",
+          "word": "salary",
+          "pos": "n",
+          "meaning": "급여, 연봉",
+          "time": "07:00",
+          "ngsl": 1816,
+          "example": {
+            "en": "it pays a higher salary",
+            "ko": "급여를 더 많이 준다"
+          },
+          "hit": "salary"
+        },
+        {
+          "id": "ted07-037",
+          "g": "toeic",
+          "word": "insight",
+          "pos": "n",
+          "meaning": "통찰, 식견",
+          "time": "07:50",
+          "ngsl": 2505,
+          "example": {
+            "en": "Reflection provides great insight",
+            "ko": "성찰은 큰 통찰을 준다"
+          },
+          "hit": "insight"
+        },
+        {
+          "id": "ted07-038",
+          "g": "toeic",
+          "word": "enable",
+          "pos": "v",
+          "meaning": "가능하게 하다, ~할 수 있게 하다",
+          "time": "07:50",
+          "ngsl": 1352,
+          "example": {
+            "en": "reflection enables you to focus on what really matters",
+            "ko": "성찰은 정말 중요한 것에 집중할 수 있게 해 준다"
+          },
+          "hit": "enables"
+        },
+        {
+          "id": "ted07-039",
+          "g": "toeic",
+          "word": "feedback",
+          "pos": "n",
+          "meaning": "피드백, 의견",
+          "time": "08:31",
+          "tsl": 128,
+          "example": {
+            "en": "I was giving a feedback session with a colleague",
+            "ko": "나는 동료에게 피드백 면담을 하고 있었다"
+          },
+          "hit": "feedback"
+        },
+        {
+          "id": "ted07-040",
+          "g": "phrase",
+          "word": "jot down",
+          "pos": "phr",
+          "meaning": "적어 두다, 메모하다",
+          "time": "08:31",
+          "example": {
+            "en": "to jot down some thoughts as to how it went",
+            "ko": "어떻게 진행됐는지 몇 가지 생각을 적어 두는 것"
+          },
+          "hit": "jot down"
+        },
+        {
+          "id": "ted07-041",
+          "g": "talk",
+          "word": "clinical",
+          "pos": "a",
+          "meaning": "냉정한, 감정 없는; 임상의",
+          "time": "08:31",
+          "ngsl": 2367,
+          "example": {
+            "en": "I had been too clinical",
+            "ko": "내가 너무 냉정하게 굴었다"
+          },
+          "hit": "clinical"
+        },
+        {
+          "id": "ted07-042",
+          "g": "toeic",
+          "word": "strength",
+          "pos": "n",
+          "meaning": "강점, 장점",
+          "time": "09:20",
+          "mod": "d04 strengthen",
+          "example": {
+            "en": "I'd raced through their various strengths",
+            "ko": "그들의 여러 강점을 서둘러 훑고 넘어갔다"
+          },
+          "hit": "strengths"
+        },
+        {
+          "id": "ted07-043",
+          "g": "toeic",
+          "word": "emphasize",
+          "pos": "v",
+          "meaning": "강조하다",
+          "time": "09:20",
+          "ngsl": 1840,
+          "example": {
+            "en": "emphasizing why they were such a valuable member",
+            "ko": "그들이 왜 그렇게 소중한 구성원인지 강조하는 것"
+          },
+          "hit": "emphasizing"
+        },
+        {
+          "id": "ted07-044",
+          "g": "toeic",
+          "word": "valuable",
+          "pos": "a",
+          "meaning": "소중한, 귀중한",
+          "time": "09:20",
+          "mod": "d03 valuable",
+          "example": {
+            "en": "a valuable member of our organization",
+            "ko": "우리 조직의 소중한 구성원"
+          },
+          "hit": "valuable"
+        },
+        {
+          "id": "ted07-045",
+          "g": "talk",
+          "word": "psychologically",
+          "pos": "ad",
+          "meaning": "심리적으로",
+          "time": "09:20",
+          "example": {
+            "en": "where they felt psychologically safe",
+            "ko": "그들이 심리적으로 안전하다고 느끼는"
+          },
+          "hit": "psychologically"
+        },
+        {
+          "id": "ted07-046",
+          "g": "phrase",
+          "word": "take time out",
+          "pos": "phr",
+          "meaning": "(따로) 시간을 내다",
+          "time": "09:55",
+          "example": {
+            "en": "so many of us don't take time out for regular reflection",
+            "ko": "우리 중 많은 사람이 꾸준한 성찰에 시간을 내지 않는다"
+          },
+          "hit": "take time out"
+        },
+        {
+          "id": "ted07-047",
+          "g": "phrase",
+          "word": "grapple with",
+          "pos": "phr",
+          "meaning": "(문제와) 씨름하다, 고심하다",
+          "time": "09:55",
+          "example": {
+            "en": "Reflection helped me to grapple with this",
+            "ko": "성찰은 내가 이 문제와 씨름하도록 도와주었다"
+          },
+          "hit": "grapple with"
+        }
+      ],
+      "transcript": [
+        {
+          "t": "00:00",
+          "text": "I wrote this journal entry in 2013. \"I've been sleeping restlessly for months. There's a constant feeling of tension in my body. I love ministry as a Catholic priest, the opportunity to share my faith with people and support them as we journey through life together. But I have a desire to share my life with another person. I knew, in discerning ministry, that celibacy, not getting married, was part of the package. But I don't know if I can do this any longer. I'm rarely alone, but I feel bitterly lonely.\" I wrote this when I was on the cusp of making one of the biggest and most significant decisions of my life: whether to leave ministry as a Catholic priest."
+        },
+        {
+          "t": "00:58",
+          "text": "I think my life has been a reasonably unique and unusual one. Now in my early forties, I've had careers as an opera singer, a Catholic priest, a corporate lawyer, and now, a management consultant."
+        },
+        {
+          "t": "01:12",
+          "text": "(Laughter)"
+        },
+        {
+          "t": "01:15",
+          "text": "And when people hear the careers that I've had, the most common question I get asked -- maybe the one that's on your mind -- is, “What on earth is the connection amongst it all?”"
+        },
+        {
+          "t": "01:24",
+          "text": "(Laughter)"
+        },
+        {
+          "t": "01:26",
+          "text": "Through all of these changes, through all of these careers, one constant has been present: the practice of reflection. Now people may think that reflection is something that happens in a dark, private room by candlelight or flashlight, to purge one's deepest, darkest secrets. But I want to bring this practice out of the dark and into the light. I want to share how this practice can help our everyday lives, and especially our work lives. I want to share how this practice helps to improve performance, to make better decisions, both big and small, and to build better relationships."
+        },
+        {
+          "t": "02:10",
+          "text": "Interestingly, in a 2020 survey of some 4,000 respondents, conducted by BCG and BVA, the question was asked, \"What makes a good leader? What are their main qualities and skills?\" Notably, possessing a good capacity for reflection was listed as one of the top five skills, the others being empathy, listening, consideration and team development. Reflection is about learning. It's about looking at the events of our lives without judgment, but with a critical lens. I really like the way leadership professors James Bailey and Scheherazade Rehman describe it: \"It requires taking an honest moment to look at what transpired, what worked, what didn't, what can be done and what can't. Reflection requires courage. It's thoughtful, and it's deliberate.\""
+        },
+        {
+          "t": "03:12",
+          "text": "So how do we do this, then? Let's take a look at sports. I grew up in Australia, and one of the most popular games played was cricket. Consistent high performance from batters, bowlers and fielders is essential. But given it’s a team sport, it’s not just about how ... the individual performs, but about how the team performs collectively together. Cricketers reflect during a game, after a game and over time. During a game, they might think about a missed catch or how they could bat or bowl better the next delivery. After a game, they might come together to watch video replays, to look at what worked and what didn't, which might differ from what they actually experienced during the game itself. And then, over time, they might look to the patterns of their wins and losses, to glean even more meaningful conclusions and insights. The same process can and should be used in the workplace, and I don't think we need to watch video replays of our meetings to dissect what took place."
+        },
+        {
+          "t": "04:17",
+          "text": "(Laughter)"
+        },
+        {
+          "t": "04:18",
+          "text": "I don't know about you, but that might feel kind of creepy."
+        },
+        {
+          "t": "04:21",
+          "text": "(Laughter)"
+        },
+        {
+          "t": "04:23",
+          "text": "Reflection can be done through a variety of different formats: purposeful thinking, written journal entries, audio notes, pitches, a discussion with a mentor or honest friend. The point is to find what works for you and to make a regular commitment. To examine the events and experiences of your lives -- what worked, what didn't, and why -- and then, to think about what and how you would like to do things differently next time. When we practice reflection as a habit, we gain even more meaningful insight, because we see patterns that reflection on stand-alone events doesn't provide. I truly think reflection can help everyone -- people in every industry, at every stage in one's career, and in every point in one's life."
+        },
+        {
+          "t": "05:17",
+          "text": "Let me share with you an example that I think most people can connect with. Most of us have meetings. I was due for a daily catch-up with a colleague. He had just led a client meeting for the first time. It was to give a progress update on the work stream he was responsible for in this project. He said to me that the meeting had gone terribly. He didn’t get through the actions taken. He wasn’t able to discuss the obstacles faced or the decisions required. He didn’t get to the next steps or the responsible persons. He felt angst, uneasy, upset. He was concerned about what the client had thought of him and the meeting, but more importantly, what the client felt about the work that was going on in the work stream. It would have been so easy for him to have pushed past this, to try and suppress the emotions, but that would have missed a massive opportunity."
+        },
+        {
+          "t": "06:20",
+          "text": "We took a few moments to think and objectively reflect over what took place, and then to put in place some commitments as to what and how he could do things differently next time. He decided that in [the] future, he would start each meeting with an agenda alignment, to make sure there was clarity on what needed to be achieved. And then, he'd resolve to make sure that he would take greater control over the meeting so that if topics came up beyond the scope of the agenda, that he’d note that a separate discussion should be had. Reflection helps to improve performance."
+        },
+        {
+          "t": "07:00",
+          "text": "Reflection helps to make better decisions. Imagine, for a moment, you've been in your current role for five years. It's a creative role, but you don't quite feel you've got that zing, that energy for it, anymore. You've been offered another opportunity in the organization. It’s actually a promotion. It’s a more senior role, managerial. But you'll have responsibility for looking after 12 direct reports. A competitor has also recently reached out to you. They've offered you an opportunity for the same kind of role that you've got currently, but it pays a higher salary. There's a big difference between being a creative and being a manager. So what is it that really makes you happy? What is it that really makes you fulfilled?"
+        },
+        {
+          "t": "07:50",
+          "text": "Reflection provides a treasure trove of data to help you work through this. Have your reflections mentioned being bored with projects, or do you just want to try something new? Would you like to be a manager? Would you like to see people grow and form and develop them? Do you think you could do a better job than your own manager? Reflection provides great insight. It's easy to get lost when you've got an opportunity of a fancier job title and more money. But reflection enables you to focus on what really matters, and to make better choices."
+        },
+        {
+          "t": "08:31",
+          "text": "Let me share with you a final example. Most of us have relationships in our work -- bosses, customers, clients, suppliers, whomever. And I think most of us try to have good relationships with these people. If I'm honest, while I strive for this ambition, I haven't always succeeded, but reflection has helped me to build better relationships. A number of years ago, I was giving a feedback session with a colleague, and after having done so, I took a few moments to jot down some thoughts as to how it went. I realized I had been too clinical. In fact, if only you could have seen the expressions on my colleague's face."
+        },
+        {
+          "t": "09:18",
+          "text": "(Laughter)"
+        },
+        {
+          "t": "09:20",
+          "text": "I'd raced through their various strengths and moved onto spending more time in their areas for development. If I'd really thought about this person, I would have spent far greater time actually on their strengths, actually emphasizing why they were such a valuable member of our organization, and then, creating a space where they felt psychologically safe, to be able to go on and explore these areas for development. Reflection has helped me to improve this and to build better relationships."
+        },
+        {
+          "t": "09:55",
+          "text": "So this might all sound a little fine and dandy, and may be obvious or trivial, but the truth is, so many of us don't take time out for regular reflection. This practice has helped me and I am so grateful. After I left being a priest, I took some time out for reflection to think about who I was and what I wanted my life to be about. Reflection helped me to grapple with this, and it continues to help me today as I grapple with this and other topics."
+        },
+        {
+          "t": "10:35",
+          "text": "So as we end this day, or tomorrow, before you begin the next, sit down, take a breath, and reflect. And you'll see the power that this habit brings to your life."
+        },
+        {
+          "t": "10:50",
+          "text": "Thank you."
+        },
+        {
+          "t": "10:51",
+          "text": "(Cheers and applause)"
+        }
+      ],
+      "transcriptSrc": "TED 공식 대본 (ted.com) · CC BY-NC-ND 4.0",
+      "stats": {
+        "wpm": 139,
+        "rare": 11.5
+      },
+      "level": 2
+    },
+    {
+      "id": "ted06",
+      "title": "Is perfectionism just procrastination in disguise?",
+      "titleKo": "완벽주의는 미루기의 다른 얼굴일까?",
+      "speaker": "Jon Youshaei",
+      "role": "유튜버 · 크리에이터",
+      "event": "TEDNext 2024 (2024년 10월)",
+      "published": "2026-04-10",
+      "length": "5:59",
+      "show": "TED Talks Daily",
+      "topic": "productivity",
+      "talkUrl": "https://www.ted.com/talks/jon_youshaei_is_perfectionism_just_procrastination_in_disguise",
+      "range": "시점은 TED 강연 영상 기준이에요.",
+      "summary": "유튜버 Youshaei 는 영상을 수십 번 고치느라 올리지 못하던 경험을 털어놔요. 작품을 많이 내놓은 Mozart · Edison 과, 마음에 들지 않는 그림을 찢어 버린 Monet 를 비교하며 완벽주의는 미루기의 다른 모습이라고 말해요. 완벽하게 다듬기보다 먼저 내놓으라고 권해요.",
+      "notes": [],
+      "groups": [
+        {
+          "k": "toeic",
+          "title": "토익 빈출 단어",
+          "desc": "TSL(토익 단어 목록) · NGSL 상위 단어 중 비즈니스 지문에 자주 나오는 단어예요. 먼저 보세요."
+        },
+        {
+          "k": "talk",
+          "title": "강연 이해용 단어",
+          "desc": "토익에는 덜 나오지만 이 강연을 이해하는 데 필요한 단어예요."
+        },
+        {
+          "k": "phrase",
+          "title": "표현",
+          "desc": "두 단어 이상이 묶여 한 뜻이 되는 표현이에요."
+        }
+      ],
+      "words": [
+        {
+          "id": "ted06-001",
+          "g": "toeic",
+          "word": "severe",
+          "pos": "a",
+          "meaning": "심한, 극심한",
+          "time": "00:00",
+          "ngsl": 1947,
+          "example": {
+            "en": "I still get severe anxiety",
+            "ko": "나는 여전히 심한 불안을 느낀다"
+          },
+          "hit": "severe"
+        },
+        {
+          "id": "ted06-002",
+          "g": "phrase",
+          "word": "trim off",
+          "pos": "phr",
+          "meaning": "(불필요한 부분을) 잘라 내다, 덜어 내다",
+          "time": "00:00",
+          "example": {
+            "en": "I could trim off a few parts of it",
+            "ko": "몇 부분을 잘라 낼 수 있다"
+          },
+          "hit": "trim off"
+        },
+        {
+          "id": "ted06-003",
+          "g": "toeic",
+          "word": "version",
+          "pos": "n",
+          "meaning": "버전, 판",
+          "time": "00:33",
+          "ngsl": 981,
+          "example": {
+            "en": "until I save 29 more versions",
+            "ko": "29개 버전을 더 저장할 때까지"
+          },
+          "hit": "versions"
+        },
+        {
+          "id": "ted06-004",
+          "g": "talk",
+          "word": "obsession",
+          "pos": "n",
+          "meaning": "집착",
+          "time": "00:33",
+          "example": {
+            "en": "My obsession with perfection got so bad",
+            "ko": "완벽에 대한 내 집착은 아주 심해졌다"
+          },
+          "hit": "obsession"
+        },
+        {
+          "id": "ted06-005",
+          "g": "toeic",
+          "word": "upload",
+          "pos": "v",
+          "meaning": "업로드하다, (파일을) 올리다",
+          "time": "00:33",
+          "example": {
+            "en": "I only uploaded six videos",
+            "ko": "나는 영상을 6개만 올렸다"
+          },
+          "hit": "uploaded"
+        },
+        {
+          "id": "ted06-006",
+          "g": "phrase",
+          "word": "quality over quantity",
+          "pos": "phr",
+          "meaning": "양보다 질",
+          "time": "00:33",
+          "example": {
+            "en": "quality over quantity, right?",
+            "ko": "양보다 질, 맞지?"
+          },
+          "hit": "quality over quantity"
+        },
+        {
+          "id": "ted06-007",
+          "g": "toeic",
+          "word": "perspective",
+          "pos": "n",
+          "meaning": "관점, 시각",
+          "time": "00:56",
+          "ngsl": 1496,
+          "example": {
+            "en": "completely changed my perspective on how creativity actually works",
+            "ko": "창의성이 실제로 어떻게 작동하는지에 대한 내 관점을 완전히 바꿨다"
+          },
+          "hit": "perspective"
+        },
+        {
+          "id": "ted06-008",
+          "g": "phrase",
+          "word": "get credit for",
+          "pos": "phr",
+          "meaning": "~에 대해 공로를 인정받다",
+          "time": "01:20",
+          "example": {
+            "en": "he often doesn't get enough credit for it",
+            "ko": "그는 그 일로 충분히 인정받지 못할 때가 많다"
+          },
+          "hit": "get enough credit for"
+        },
+        {
+          "id": "ted06-009",
+          "g": "toeic",
+          "word": "primarily",
+          "pos": "ad",
+          "meaning": "주로",
+          "time": "01:20",
+          "ngsl": 1954,
+          "example": {
+            "en": "late night hosts had primarily structured their shows",
+            "ko": "심야 쇼 진행자들은 주로 쇼를 구성해 왔다"
+          },
+          "hit": "primarily"
+        },
+        {
+          "id": "ted06-010",
+          "g": "toeic",
+          "word": "experiment",
+          "pos": "v",
+          "meaning": "실험하다, 시도해 보다",
+          "time": "01:20",
+          "ngsl": 1343,
+          "example": {
+            "en": "experiment with 109 different formats",
+            "ko": "109가지 다른 형식을 시도해 보다"
+          },
+          "hit": "experiment"
+        },
+        {
+          "id": "ted06-011",
+          "g": "toeic",
+          "word": "surpass",
+          "pos": "v",
+          "meaning": "능가하다, 넘어서다",
+          "time": "01:20",
+          "example": {
+            "en": "he soon surpassed nearly all the other late night shows",
+            "ko": "그는 곧 다른 심야 쇼 거의 전부를 넘어섰다"
+          },
+          "hit": "surpassed"
+        },
+        {
+          "id": "ted06-012",
+          "g": "toeic",
+          "word": "subscriber",
+          "pos": "n",
+          "meaning": "구독자, 가입자",
+          "time": "01:20",
+          "tsl": 350,
+          "example": {
+            "en": "in subscribers despite starting from way behind",
+            "ko": "한참 뒤에서 출발했는데도 구독자 수에서"
+          },
+          "hit": "subscribers"
+        },
+        {
+          "id": "ted06-013",
+          "g": "talk",
+          "word": "flop",
+          "pos": "n",
+          "meaning": "실패작",
+          "time": "01:20",
+          "example": {
+            "en": "the many, many flops",
+            "ko": "수많은 실패작"
+          },
+          "hit": "flops"
+        },
+        {
+          "id": "ted06-014",
+          "g": "toeic",
+          "word": "prioritize",
+          "pos": "v",
+          "meaning": "우선시하다, 우선순위를 두다",
+          "time": "02:16",
+          "example": {
+            "en": "I should be prioritizing publishing my work",
+            "ko": "나는 내 작업을 공개하는 일을 우선해야 한다"
+          },
+          "hit": "prioritizing"
+        },
+        {
+          "id": "ted06-015",
+          "g": "toeic",
+          "word": "publish",
+          "pos": "v",
+          "meaning": "공개하다, 출판하다, 게시하다",
+          "time": "02:16",
+          "tsl": 25,
+          "example": {
+            "en": "publishing my work instead of just perfecting it",
+            "ko": "작업을 다듬기만 하지 않고 공개하는 것"
+          },
+          "hit": "publishing"
+        },
+        {
+          "id": "ted06-016",
+          "g": "phrase",
+          "word": "take off",
+          "pos": "phr",
+          "meaning": "(갑자기) 인기를 얻다, 급성장하다",
+          "time": "02:16",
+          "example": {
+            "en": "you never know what will take off",
+            "ko": "무엇이 인기를 얻을지는 아무도 모른다"
+          },
+          "hit": "take off"
+        },
+        {
+          "id": "ted06-017",
+          "g": "phrase",
+          "word": "hit home",
+          "pos": "phr",
+          "meaning": "절실히 와닿다, 실감 나다",
+          "time": "02:28",
+          "example": {
+            "en": "it really hit home",
+            "ko": "그것이 절실히 와닿았다"
+          },
+          "hit": "hit home"
+        },
+        {
+          "id": "ted06-018",
+          "g": "toeic",
+          "word": "entrepreneur",
+          "pos": "n",
+          "meaning": "기업가, 사업가",
+          "time": "02:28",
+          "tsl": 676,
+          "example": {
+            "en": "artists, innovators and entrepreneurs",
+            "ko": "예술가 · 혁신가 · 기업가"
+          },
+          "hit": "entrepreneurs"
+        },
+        {
+          "id": "ted06-019",
+          "g": "phrase",
+          "word": "come across",
+          "pos": "phr",
+          "meaning": "우연히 발견하다, 우연히 만나다",
+          "time": "02:28",
+          "example": {
+            "en": "I came across perhaps the biggest",
+            "ko": "나는 아마도 가장 대단한 인물을 우연히 알게 됐다"
+          },
+          "hit": "came across"
+        },
+        {
+          "id": "ted06-020",
+          "g": "toeic",
+          "word": "critic",
+          "pos": "n",
+          "meaning": "비평가, 비판하는 사람",
+          "time": "02:28",
+          "ngsl": 1778,
+          "example": {
+            "en": "Some of his early critics called his music far too noisy",
+            "ko": "초기 비평가 일부는 그의 음악이 너무 시끄럽다고 했다"
+          },
+          "hit": "critics"
+        },
+        {
+          "id": "ted06-021",
+          "g": "toeic",
+          "word": "proceed",
+          "pos": "v",
+          "meaning": "(이어서) ~하다, 계속 진행하다",
+          "time": "02:28",
+          "example": {
+            "en": "he proceeded to make over 600 compositions",
+            "ko": "그는 이어서 600곡이 넘는 작품을 만들었다"
+          },
+          "hit": "proceeded"
+        },
+        {
+          "id": "ted06-022",
+          "g": "toeic",
+          "word": "peer",
+          "pos": "n",
+          "meaning": "동료, 같은 분야 사람",
+          "time": "02:28",
+          "ngsl": 2007,
+          "example": {
+            "en": "far, far more than his peers",
+            "ko": "동료들보다 훨씬 많은"
+          },
+          "hit": "peers"
+        },
+        {
+          "id": "ted06-023",
+          "g": "phrase",
+          "word": "be committed to -ing",
+          "pos": "phr",
+          "meaning": "~에 전념하다",
+          "time": "02:28",
+          "example": {
+            "en": "He was committed to creating countless compositions",
+            "ko": "그는 수많은 곡을 만드는 데 전념했다"
+          },
+          "hit": "committed to"
+        },
+        {
+          "id": "ted06-024",
+          "g": "toeic",
+          "word": "persist",
+          "pos": "v",
+          "meaning": "끈질기게 계속하다",
+          "time": "03:16",
+          "example": {
+            "en": "he persisted past his imperfections and bad ideas",
+            "ko": "그는 자신의 결점과 나쁜 아이디어를 딛고 끈질기게 계속했다"
+          },
+          "hit": "persisted"
+        },
+        {
+          "id": "ted06-025",
+          "g": "talk",
+          "word": "perfectionist",
+          "pos": "n",
+          "meaning": "완벽주의자",
+          "time": "03:40",
+          "example": {
+            "en": "Monet was such a perfectionist",
+            "ko": "모네는 대단한 완벽주의자였다"
+          },
+          "hit": "perfectionist"
+        },
+        {
+          "id": "ted06-026",
+          "g": "phrase",
+          "word": "be supposed to",
+          "pos": "phr",
+          "meaning": "~하기로 되어 있다",
+          "time": "03:40",
+          "example": {
+            "en": "when they were supposed to debut the paintings in Paris",
+            "ko": "파리에서 그림들을 처음 선보이기로 되어 있던 때"
+          },
+          "hit": "supposed to"
+        },
+        {
+          "id": "ted06-027",
+          "g": "toeic",
+          "word": "ship",
+          "pos": "v",
+          "meaning": "(제품을) 출시하다, 내놓다; 배송하다",
+          "time": "04:20",
+          "mod": "d01 shipment",
+          "example": {
+            "en": "instead of just shipping it",
+            "ko": "그냥 내놓지 않고"
+          },
+          "hit": "shipping"
+        },
+        {
+          "id": "ted06-028",
+          "g": "toeic",
+          "word": "shift",
+          "pos": "v",
+          "meaning": "바꾸다, 전환하다",
+          "time": "04:35",
+          "ngsl": 1190,
+          "example": {
+            "en": "I started shifting my mindset from Monet to Mozart",
+            "ko": "나는 사고방식을 모네에서 모차르트로 바꾸기 시작했다"
+          },
+          "hit": "shifting"
+        },
+        {
+          "id": "ted06-029",
+          "g": "toeic",
+          "word": "progress",
+          "pos": "n",
+          "meaning": "진전, 진척",
+          "time": "04:35",
+          "ngsl": 1101,
+          "example": {
+            "en": "cringing at your past work is proof of progress",
+            "ko": "과거 작업이 민망하게 느껴지는 것은 발전했다는 증거다"
+          },
+          "hit": "progress"
+        },
+        {
+          "id": "ted06-030",
+          "g": "talk",
+          "word": "procrastination",
+          "pos": "n",
+          "meaning": "미루는 버릇, 지연",
+          "time": "04:35",
+          "example": {
+            "en": "perfectionism is just procrastination in disguise",
+            "ko": "완벽주의는 미루기가 모습을 바꾼 것일 뿐이다"
+          },
+          "hit": "procrastination"
+        },
+        {
+          "id": "ted06-031",
+          "g": "phrase",
+          "word": "in disguise",
+          "pos": "phr",
+          "meaning": "변장한, 겉모습을 바꾼",
+          "time": "04:35",
+          "example": {
+            "en": "just procrastination in disguise",
+            "ko": "모습을 바꾼 미루기일 뿐"
+          },
+          "hit": "in disguise"
+        },
+        {
+          "id": "ted06-032",
+          "g": "phrase",
+          "word": "push the envelope",
+          "pos": "phr",
+          "meaning": "한계를 넓히다, 새로운 시도를 하다",
+          "time": "05:17",
+          "example": {
+            "en": "pushed the envelope even a millimeter",
+            "ko": "한계를 1밀리미터라도 넓혔다"
+          },
+          "hit": "pushed the envelope"
+        },
+        {
+          "id": "ted06-033",
+          "g": "toeic",
+          "word": "anxiety",
+          "pos": "n",
+          "meaning": "불안, 걱정",
+          "time": "05:17",
+          "ngsl": 2340,
+          "example": {
+            "en": "has experienced anxiety",
+            "ko": "불안을 겪어 왔다"
+          },
+          "hit": "anxiety"
+        }
+      ],
+      "transcript": [
+        {
+          "t": "00:00",
+          "text": "I have a confession. As a YouTuber, I make videos for a living, yet I still get severe anxiety every time I go to hit the upload button to post my next video. My desktop looks like this. I finish my video and I go to save it as \"FINAL.\" But then I notice that I could trim off a few parts of it and make it even better. So I resave that file as \"FINAL_FINAL.\" But then I'm like, wait, I can make the audio a bit better. I can make the color more saturated. Let me resave it as \"FINAL_BUT_ACTUALLY.\""
+        },
+        {
+          "t": "00:32",
+          "text": "(Laughter)"
+        },
+        {
+          "t": "00:33",
+          "text": "And then I repeat this process 29 more times until I save 29 more versions of that same damn video. until sometimes I honestly still don't upload it because it's still not good enough. My obsession with perfection got so bad that in my first year on YouTube, I only uploaded six videos. But hey, as they say, quality over quantity, right?"
+        },
+        {
+          "t": "00:56",
+          "text": "What started to bring me out of my spiral was something I remembered during my eight years working at YouTube and Instagram, where I met many creators and artists before trying to become one myself. And specifically one person who completely changed my perspective on how creativity actually works. And that one person is none other than the one and only James Corden. Yeah, the guy from \"Cats.\""
+        },
+        {
+          "t": "01:18",
+          "text": "(Laughter)"
+        },
+        {
+          "t": "01:20",
+          "text": "You see, James did something so profound and different with his late night show and YouTube channel that he often doesn't get enough credit for it. For years, late night hosts had primarily structured their shows around two formats, two segments: monologues and interviews. But Corden came along and he's like, you know what? I'm going to experiment with 109 different formats, from Carpool Karaoke to Crosswalk the Musical to Riff-Off, to the point where he uploaded a staggering 5,700 videos, and he soon surpassed nearly all the other late night shows in subscribers despite starting from way behind. And while many of us may remember Corden for his popular formats, like Carpool Karaoke, which has now totaled over one billion views, we don’t even talk about and forget about the many, many flops he’s had. Like formats like Musical Chers, an actual format where he played musical chairs with Cher impersonators."
+        },
+        {
+          "t": "02:15",
+          "text": "(Laughter)"
+        },
+        {
+          "t": "02:16",
+          "text": "That happened. And all of this got me thinking that maybe I should be creating more like Corden. Maybe I should be prioritizing publishing my work instead of just perfecting it, because you never know what will take off."
+        },
+        {
+          "t": "02:28",
+          "text": "And then it really hit home when I started seeing this trend across different artists, innovators and entrepreneurs throughout time. And I came across perhaps the biggest badass in history, Wolfgang Amadeus I'm-going-to-kick-everybody's-ass Mozart. Because Mozart wasn’t the masterpiece-making machine that history makes him seem to be. No. Some of his early critics called his music far too noisy. But Wolfie just brushed that dirt off his shoulder, and he proceeded to make over 600 compositions in his career before dying at age 35, which was far, far more than his peers, who only averaged 150 compositions despite living way longer. That was Mozart's method. He was obsessed about quantity as much as quality. He was committed to creating countless compositions that we have now forgotten to get the just small handful of masterpieces we now remember."
+        },
+        {
+          "t": "03:16",
+          "text": "But let's talk about another example. How about the guy who created this creepy cyborg doll? He got a ton of public ridicule, but by the way, he’s also the guy who invented 1,092 other inventions, including a little thing called the light bulb. So yeah, Thomas Edison didn't even have the best light bulb moments, yet he persisted past his imperfections and bad ideas, too."
+        },
+        {
+          "t": "03:40",
+          "text": "Or how about Monet, the legendary artist? Most people don’t know that he created over 2,000 works of art in his career. But here's what crushes my soul about Monet. Because that number should be way higher. You see, Monet was such a perfectionist that one time he worked on a set of paintings for over three years. Until at the last moment, when they were supposed to debut the paintings in Paris, he saw slight imperfections in the corners, so he took out a butcher knife and he slashed through every single painting he made. Because it wasn’t perfect enough for him. But curators and scholars today say that he destroyed over 3.4 million dollars worth of art that night, just because it wasn't perfect enough."
+        },
+        {
+          "t": "04:20",
+          "text": "Which got me thinking, how many of us are too much like Monet instead of Mozart, Edison or even Corden? How many of us slash our work at the last second instead of just shipping it? And how many of us have unknowingly left masterpieces on the floor because we got too in our heads?"
+        },
+        {
+          "t": "04:35",
+          "text": "For me, it was only once I started shifting my mindset from Monet to Mozart that I saw a real change in my career as a creator. That after posting an embarrassing six videos in my first year, we went on to post 173 videos that got over 300 million views, and somehow our channel became one of the fastest-growing on YouTube. And yes, we had tons of flops, even more than ever. But I now realize that cringing at your past work is proof of progress. And sometimes perfectionism is just procrastination in disguise. And a lot of our most popular videos were actually our most imperfect. We had videos with not the best coloring, not the best lighting, not the best audio. Some shots were blurry, yet they still got millions of views."
+        },
+        {
+          "t": "05:17",
+          "text": "So next time you're working on your next big idea, I beg of you, for the love of God, put down your knife. Be Mozart, not Monet. Every artist, every entrepreneur, anybody who's ever pushed the envelope even a millimeter, has experienced anxiety. You're going to have flops. You're going to have critics. But I hope no matter what, that you keep creating, you keep putting stuff out there. Because the only thing worse than something imperfect is something that doesn't exist."
+        },
+        {
+          "t": "05:51",
+          "text": "Thank you very much."
+        },
+        {
+          "t": "05:52",
+          "text": "(Applause)"
+        }
+      ],
+      "transcriptSrc": "TED 공식 대본 (ted.com) · CC BY-NC-ND 4.0",
+      "stats": {
+        "wpm": 170,
+        "rare": 16.3
+      },
+      "level": 3
+    },
+    {
+      "id": "ted08",
+      "title": "How to set the right goals and stay motivated",
+      "titleKo": "알맞은 목표를 세우고 의욕을 지키는 법",
+      "speaker": "Ayelet Fishbach",
+      "role": "행동과학자 (시카고 대학교)",
+      "event": "TEDxChicago (2023년 10월)",
+      "published": "2026-05-25",
+      "length": "17:04",
+      "show": "TED Talks Daily",
+      "topic": "productivity",
+      "talkUrl": "https://www.ted.com/talks/ayelet_fishbach_how_to_set_the_right_goals_and_stay_motivated",
+      "range": "시점은 TED 강연 영상 기준이에요.",
+      "summary": "동기 연구자 Fishbach 는 동기가 의지력이 아니라 상황을 바꾸거나 상황을 보는 방식을 바꾸는 문제라고 말해요. 하는 과정 자체가 즐거운 목표를 세우고, 의욕이 떨어지는 중간 구간은 짧게 나누고, 일시적인 불편함은 성장의 신호로 받아들이라고 해요. 여러 목표의 균형과 주변 사람의 도움도 중요하다고 말해요.",
+      "notes": [],
+      "groups": [
+        {
+          "k": "toeic",
+          "title": "토익 빈출 단어",
+          "desc": "TSL(토익 단어 목록) · NGSL 상위 단어 중 비즈니스 지문에 자주 나오는 단어예요. 먼저 보세요."
+        },
+        {
+          "k": "talk",
+          "title": "강연 이해용 단어",
+          "desc": "토익에는 덜 나오지만 이 강연을 이해하는 데 필요한 단어예요."
+        },
+        {
+          "k": "phrase",
+          "title": "표현",
+          "desc": "두 단어 이상이 묶여 한 뜻이 되는 표현이에요."
+        }
+      ],
+      "words": [
+        {
+          "id": "ted08-001",
+          "g": "toeic",
+          "word": "motivation",
+          "pos": "n",
+          "meaning": "동기, 의욕",
+          "time": "00:00",
+          "ngsl": 2633,
+          "example": {
+            "en": "As if I have lost my motivation",
+            "ko": "마치 의욕을 잃어버린 것 같다"
+          },
+          "hit": "motivation"
+        },
+        {
+          "id": "ted08-002",
+          "g": "toeic",
+          "word": "dedicated",
+          "pos": "a",
+          "meaning": "헌신적인, 전념하는",
+          "time": "00:00",
+          "mod": "d05 dedicated",
+          "example": {
+            "en": "she's so clearly dedicated to her job",
+            "ko": "그녀는 분명히 자기 일에 전념한다"
+          },
+          "hit": "dedicated"
+        },
+        {
+          "id": "ted08-003",
+          "g": "toeic",
+          "word": "professionalism",
+          "pos": "n",
+          "meaning": "전문성, 직업 의식",
+          "time": "00:00",
+          "mod": "d03 professional",
+          "example": {
+            "en": "conducts herself with professionalism and kindness",
+            "ko": "전문성과 친절함으로 처신한다"
+          },
+          "hit": "professionalism"
+        },
+        {
+          "id": "ted08-004",
+          "g": "toeic",
+          "word": "employee",
+          "pos": "n",
+          "meaning": "직원, 종업원",
+          "time": "00:34",
+          "mod": "d02 employee",
+          "example": {
+            "en": "Millennial and Gen Z employees tell me",
+            "ko": "밀레니얼 · Z세대 직원들이 내게 말한다"
+          },
+          "hit": "employees"
+        },
+        {
+          "id": "ted08-005",
+          "g": "talk",
+          "word": "uninspired",
+          "pos": "a",
+          "meaning": "의욕이 없는, 영감을 받지 못한",
+          "time": "00:34",
+          "example": {
+            "en": "they feel uninspired at work",
+            "ko": "그들은 직장에서 의욕을 느끼지 못한다"
+          },
+          "hit": "uninspired"
+        },
+        {
+          "id": "ted08-006",
+          "g": "toeic",
+          "word": "currently",
+          "pos": "ad",
+          "meaning": "현재, 지금",
+          "time": "00:34",
+          "mod": "d04 currently",
+          "example": {
+            "en": "are currently looking for a different job",
+            "ko": "현재 다른 일자리를 찾고 있다"
+          },
+          "hit": "currently"
+        },
+        {
+          "id": "ted08-007",
+          "g": "phrase",
+          "word": "can't wait to",
+          "pos": "phr",
+          "meaning": "몹시 ~하고 싶다, 어서 ~하기를 기다리다",
+          "time": "00:34",
+          "example": {
+            "en": "they can't wait to retire",
+            "ko": "그들은 어서 은퇴하고 싶어 한다"
+          },
+          "hit": "can't wait to"
+        },
+        {
+          "id": "ted08-008",
+          "g": "phrase",
+          "word": "struggle with",
+          "pos": "phr",
+          "meaning": "~으로 어려움을 겪다, ~와 씨름하다",
+          "time": "00:34",
+          "example": {
+            "en": "they struggle with their finance and health",
+            "ko": "그들은 재정과 건강 문제로 어려움을 겪는다"
+          },
+          "hit": "struggle with"
+        },
+        {
+          "id": "ted08-009",
+          "g": "toeic",
+          "word": "chronic",
+          "pos": "a",
+          "meaning": "만성적인, 고질적인",
+          "time": "01:09",
+          "tsl": 1244,
+          "example": {
+            "en": "chronic diseases such as diabetes and heart disease",
+            "ko": "당뇨병과 심장병 같은 만성 질환"
+          },
+          "hit": "chronic"
+        },
+        {
+          "id": "ted08-010",
+          "g": "phrase",
+          "word": "on the rise",
+          "pos": "phr",
+          "meaning": "증가하는, 상승 중인",
+          "time": "01:09",
+          "example": {
+            "en": "are on the rise",
+            "ko": "증가하고 있다"
+          },
+          "hit": "on the rise"
+        },
+        {
+          "id": "ted08-011",
+          "g": "toeic",
+          "word": "barely",
+          "pos": "ad",
+          "meaning": "간신히, 겨우",
+          "time": "01:09",
+          "ngsl": 2626,
+          "example": {
+            "en": "barely enough to pay next month's rent",
+            "ko": "다음 달 집세를 겨우 낼 만한 금액"
+          },
+          "hit": "barely"
+        },
+        {
+          "id": "ted08-012",
+          "g": "phrase",
+          "word": "in the first place",
+          "pos": "phr",
+          "meaning": "애초에, 처음부터",
+          "time": "01:39",
+          "example": {
+            "en": "you never owned it in the first place",
+            "ko": "애초에 그것을 가진 적이 없다"
+          },
+          "hit": "in the first place"
+        },
+        {
+          "id": "ted08-013",
+          "g": "talk",
+          "word": "wise",
+          "pos": "a",
+          "meaning": "현명한, 지혜로운",
+          "time": "01:47",
+          "ngsl": 2577,
+          "example": {
+            "en": "it's about being wise",
+            "ko": "현명해지는 것에 관한 문제다"
+          },
+          "hit": "wise"
+        },
+        {
+          "id": "ted08-014",
+          "g": "talk",
+          "word": "metaphor",
+          "pos": "n",
+          "meaning": "은유, 비유",
+          "time": "02:04",
+          "example": {
+            "en": "this is not a good metaphor",
+            "ko": "이것은 좋은 비유가 아니다"
+          },
+          "hit": "metaphor"
+        },
+        {
+          "id": "ted08-015",
+          "g": "toeic",
+          "word": "hence",
+          "pos": "ad",
+          "meaning": "그러므로, 따라서",
+          "time": "02:28",
+          "ngsl": 2094,
+          "example": {
+            "en": "and hence better able to achieve your goals",
+            "ko": "그러므로 목표를 더 잘 달성할 수 있다"
+          },
+          "hit": "hence"
+        },
+        {
+          "id": "ted08-016",
+          "g": "toeic",
+          "word": "refresh",
+          "pos": "v",
+          "meaning": "(지식 · 기억을) 새롭게 하다, 다시 익히다",
+          "time": "02:28",
+          "tsl": 939,
+          "example": {
+            "en": "that might be a good time to refresh your knowledge",
+            "ko": "지금이 지식을 새롭게 할 좋은 때일 것이다"
+          },
+          "hit": "refresh"
+        },
+        {
+          "id": "ted08-017",
+          "g": "phrase",
+          "word": "there is no point in -ing",
+          "pos": "phr",
+          "meaning": "~해 봐야 소용없다",
+          "time": "03:00",
+          "example": {
+            "en": "there is no point in yelling at yourself",
+            "ko": "자신에게 소리쳐 봐야 소용없다"
+          },
+          "hit": "there is no point in"
+        },
+        {
+          "id": "ted08-018",
+          "g": "phrase",
+          "word": "set a goal",
+          "pos": "phr",
+          "meaning": "목표를 세우다",
+          "time": "03:15",
+          "example": {
+            "en": "Your journey starts with setting a goal",
+            "ko": "당신의 여정은 목표를 세우는 것에서 시작한다"
+          },
+          "hit": "setting a goal"
+        },
+        {
+          "id": "ted08-019",
+          "g": "toeic",
+          "word": "identify",
+          "pos": "v",
+          "meaning": "찾아내다, 확인하다, 파악하다",
+          "time": "03:22",
+          "ngsl": 805,
+          "example": {
+            "en": "she identified a project she wanted to complete",
+            "ko": "그녀는 완수하고 싶은 프로젝트를 찾아냈다"
+          },
+          "hit": "identified"
+        },
+        {
+          "id": "ted08-020",
+          "g": "toeic",
+          "word": "strategy",
+          "pos": "n",
+          "meaning": "전략",
+          "time": "03:22",
+          "ngsl": 839,
+          "example": {
+            "en": "it's a good motivation strategy",
+            "ko": "그것은 좋은 동기 부여 전략이다"
+          },
+          "hit": "strategy"
+        },
+        {
+          "id": "ted08-021",
+          "g": "phrase",
+          "word": "look forward to -ing",
+          "pos": "phr",
+          "meaning": "~하기를 고대하다",
+          "time": "03:22",
+          "example": {
+            "en": "not something she was looking forward to doing",
+            "ko": "그녀가 하기를 고대하던 일이 아니었다"
+          },
+          "hit": "looking forward to"
+        },
+        {
+          "id": "ted08-022",
+          "g": "toeic",
+          "word": "abandon",
+          "pos": "v",
+          "meaning": "(계획 · 목표를) 포기하다, 버리다",
+          "time": "03:55",
+          "ngsl": 1965,
+          "example": {
+            "en": "Most goals are abandoned",
+            "ko": "대부분의 목표는 포기된다"
+          },
+          "hit": "abandoned"
+        },
+        {
+          "id": "ted08-023",
+          "g": "talk",
+          "word": "intrinsically",
+          "pos": "ad",
+          "meaning": "내재적으로, 본질적으로",
+          "time": "03:55",
+          "example": {
+            "en": "we are intrinsically motivated",
+            "ko": "우리는 내재적으로 동기 부여된다"
+          },
+          "hit": "intrinsically"
+        },
+        {
+          "id": "ted08-024",
+          "g": "toeic",
+          "word": "destination",
+          "pos": "n",
+          "meaning": "목적지, 도착지",
+          "time": "03:55",
+          "tsl": 63,
+          "example": {
+            "en": "as we are looking forward to the destination",
+            "ko": "목적지를 고대하는 만큼"
+          },
+          "hit": "destination"
+        },
+        {
+          "id": "ted08-025",
+          "g": "toeic",
+          "word": "adhere",
+          "pos": "v",
+          "meaning": "(~을) 지키다, 고수하다(to)",
+          "time": "04:20",
+          "tsl": 591,
+          "example": {
+            "en": "more likely to adhere to their important",
+            "ko": "중요한 목표를 더 잘 지킨다"
+          },
+          "hit": "adhere"
+        },
+        {
+          "id": "ted08-026",
+          "g": "phrase",
+          "word": "compared to",
+          "pos": "phr",
+          "meaning": "~와 비교하여",
+          "time": "04:20",
+          "example": {
+            "en": "compared to unimportant goals",
+            "ko": "중요하지 않은 목표와 비교하여"
+          },
+          "hit": "compared to"
+        },
+        {
+          "id": "ted08-027",
+          "g": "toeic",
+          "word": "pursue",
+          "pos": "v",
+          "meaning": "추구하다, 계속하다",
+          "time": "04:20",
+          "ngsl": 1784,
+          "example": {
+            "en": "people don't enjoy pursuing them",
+            "ko": "사람들이 그것을 추구하는 과정을 즐기지 않는다"
+          },
+          "hit": "pursuing"
+        },
+        {
+          "id": "ted08-028",
+          "g": "phrase",
+          "word": "stick with",
+          "pos": "phr",
+          "meaning": "~을 계속하다, 고수하다",
+          "time": "04:20",
+          "example": {
+            "en": "whether you will stick with the goal",
+            "ko": "목표를 계속 지켜 나갈지"
+          },
+          "hit": "stick with"
+        },
+        {
+          "id": "ted08-029",
+          "g": "phrase",
+          "word": "think twice",
+          "pos": "phr",
+          "meaning": "다시 한번 생각하다, 망설이다",
+          "time": "04:48",
+          "example": {
+            "en": "will not think twice before spending the money",
+            "ko": "돈을 쓰기 전에 망설이지 않는다"
+          },
+          "hit": "think twice"
+        },
+        {
+          "id": "ted08-030",
+          "g": "toeic",
+          "word": "shipping",
+          "pos": "n",
+          "meaning": "배송, 운송(료)",
+          "time": "05:14",
+          "mod": "d01 shipment",
+          "example": {
+            "en": "we don't like to pay for parking or shipping",
+            "ko": "우리는 주차비나 배송비 내는 것을 싫어한다"
+          },
+          "hit": "shipping"
+        },
+        {
+          "id": "ted08-031",
+          "g": "toeic",
+          "word": "invest",
+          "pos": "v",
+          "meaning": "투자하다",
+          "time": "05:14",
+          "mod": "d01 investment",
+          "example": {
+            "en": "We don't like to invest in means",
+            "ko": "우리는 수단에 투자하는 것을 싫어한다"
+          },
+          "hit": "invest"
+        },
+        {
+          "id": "ted08-032",
+          "g": "toeic",
+          "word": "auction",
+          "pos": "v",
+          "meaning": "경매에 부치다",
+          "time": "05:32",
+          "tsl": 625,
+          "example": {
+            "en": "we auctioned a book for some people",
+            "ko": "우리는 일부 사람들에게 책을 경매에 부쳤다"
+          },
+          "hit": "auctioned"
+        },
+        {
+          "id": "ted08-033",
+          "g": "phrase",
+          "word": "be willing to",
+          "pos": "phr",
+          "meaning": "기꺼이 ~하다, ~할 의향이 있다",
+          "time": "05:32",
+          "example": {
+            "en": "The average person was willing to pay 23 dollars",
+            "ko": "보통 사람은 23달러를 낼 의향이 있었다"
+          },
+          "hit": "willing to"
+        },
+        {
+          "id": "ted08-034",
+          "g": "toeic",
+          "word": "sustain",
+          "pos": "v",
+          "meaning": "유지하다, 지속하다",
+          "time": "06:17",
+          "ngsl": 2273,
+          "example": {
+            "en": "How do you sustain your motivation?",
+            "ko": "의욕을 어떻게 유지하는가?"
+          },
+          "hit": "sustain"
+        },
+        {
+          "id": "ted08-035",
+          "g": "toeic",
+          "word": "decline",
+          "pos": "v",
+          "meaning": "감소하다, 줄어들다; 거절하다",
+          "time": "06:48",
+          "ngsl": 1129,
+          "example": {
+            "en": "it will decline in the middle",
+            "ko": "중간에는 줄어든다"
+          },
+          "hit": "decline"
+        },
+        {
+          "id": "ted08-036",
+          "g": "toeic",
+          "word": "enthusiasm",
+          "pos": "n",
+          "meaning": "열정, 열의",
+          "time": "06:48",
+          "tsl": 907,
+          "example": {
+            "en": "start her project with much enthusiasm",
+            "ko": "큰 열정으로 프로젝트를 시작하다"
+          },
+          "hit": "enthusiasm"
+        },
+        {
+          "id": "ted08-037",
+          "g": "toeic",
+          "word": "deadline",
+          "pos": "n",
+          "meaning": "마감 기한",
+          "time": "06:48",
+          "tsl": 18,
+          "example": {
+            "en": "Toward the deadline, it will pick up again",
+            "ko": "마감이 다가오면 다시 올라간다"
+          },
+          "hit": "deadline"
+        },
+        {
+          "id": "ted08-038",
+          "g": "phrase",
+          "word": "pick up",
+          "pos": "phr",
+          "meaning": "(다시) 오르다, 회복되다",
+          "time": "06:48",
+          "example": {
+            "en": "it will pick up again",
+            "ko": "다시 올라간다"
+          },
+          "hit": "pick up"
+        },
+        {
+          "id": "ted08-039",
+          "g": "talk",
+          "word": "procrastinate",
+          "pos": "v",
+          "meaning": "(할 일을) 미루다",
+          "time": "07:11",
+          "example": {
+            "en": "They were procrastinating in the middle",
+            "ko": "그들은 중간에 미루고 있었다"
+          },
+          "hit": "procrastinating"
+        },
+        {
+          "id": "ted08-040",
+          "g": "toeic",
+          "word": "setback",
+          "pos": "n",
+          "meaning": "차질, 좌절",
+          "time": "08:01",
+          "example": {
+            "en": "you're going to experience setbacks",
+            "ko": "차질을 겪게 될 것이다"
+          },
+          "hit": "setbacks"
+        },
+        {
+          "id": "ted08-041",
+          "g": "talk",
+          "word": "discouraged",
+          "pos": "a",
+          "meaning": "낙담한, 의욕을 잃은",
+          "time": "08:01",
+          "example": {
+            "en": "it is natural to feel discouraged",
+            "ko": "낙담하는 것은 자연스럽다"
+          },
+          "hit": "discouraged"
+        },
+        {
+          "id": "ted08-042",
+          "g": "phrase",
+          "word": "not mind -ing",
+          "pos": "phr",
+          "meaning": "~하는 것을 개의치 않다",
+          "time": "08:23",
+          "example": {
+            "en": "I don't mind getting killed by virtual monsters",
+            "ko": "나는 가상 괴물에게 당하는 것을 개의치 않는다"
+          },
+          "hit": "don't mind"
+        },
+        {
+          "id": "ted08-043",
+          "g": "talk",
+          "word": "discomfort",
+          "pos": "n",
+          "meaning": "불편함, 불쾌감",
+          "time": "08:59",
+          "example": {
+            "en": "Another solution is to seek discomfort",
+            "ko": "또 다른 해결책은 불편함을 찾아 나서는 것이다"
+          },
+          "hit": "discomfort"
+        },
+        {
+          "id": "ted08-044",
+          "g": "toeic",
+          "word": "temporarily",
+          "pos": "ad",
+          "meaning": "일시적으로, 임시로",
+          "time": "08:59",
+          "mod": "d04 temporarily",
+          "tsl": 429,
+          "example": {
+            "en": "if only temporarily",
+            "ko": "일시적일지라도"
+          },
+          "hit": "temporarily"
+        },
+        {
+          "id": "ted08-045",
+          "g": "toeic",
+          "word": "conduct",
+          "pos": "v",
+          "meaning": "(조사 · 연구를) 실시하다, 수행하다",
+          "time": "09:26",
+          "ngsl": 1054,
+          "example": {
+            "en": "a study that we conducted",
+            "ko": "우리가 실시한 연구"
+          },
+          "hit": "conducted"
+        },
+        {
+          "id": "ted08-046",
+          "g": "toeic",
+          "word": "training",
+          "pos": "n",
+          "meaning": "교육, 연수",
+          "time": "09:26",
+          "mod": "d02 trainee",
+          "example": {
+            "en": "We worked with their training center",
+            "ko": "우리는 그곳의 교육 센터와 함께 작업했다"
+          },
+          "hit": "training"
+        },
+        {
+          "id": "ted08-047",
+          "g": "toeic",
+          "word": "balance",
+          "pos": "v",
+          "meaning": "균형을 맞추다, 조화시키다",
+          "time": "10:55",
+          "ngsl": 907,
+          "example": {
+            "en": "the challenge was balancing between work and family",
+            "ko": "어려운 점은 일과 가정 사이의 균형을 맞추는 것이었다"
+          },
+          "hit": "balancing"
+        },
+        {
+          "id": "ted08-048",
+          "g": "toeic",
+          "word": "conflict",
+          "pos": "n",
+          "meaning": "갈등, 충돌",
+          "time": "10:55",
+          "ngsl": 1184,
+          "example": {
+            "en": "the work-family conflict",
+            "ko": "일과 가정 사이의 갈등"
+          },
+          "hit": "conflict"
+        },
+        {
+          "id": "ted08-049",
+          "g": "toeic",
+          "word": "distracting",
+          "pos": "a",
+          "meaning": "집중을 방해하는, 산만하게 하는",
+          "time": "12:14",
+          "tsl": 415,
+          "example": {
+            "en": "this is distracting",
+            "ko": "이것은 집중을 방해한다"
+          },
+          "hit": "distracting"
+        },
+        {
+          "id": "ted08-050",
+          "g": "phrase",
+          "word": "at a time",
+          "pos": "phr",
+          "meaning": "한 번에, 동시에",
+          "time": "12:29",
+          "example": {
+            "en": "pursue one goal at a time",
+            "ko": "한 번에 한 가지 목표만 추구하다"
+          },
+          "hit": "at a time"
+        },
+        {
+          "id": "ted08-051",
+          "g": "phrase",
+          "word": "in advance",
+          "pos": "phr",
+          "meaning": "미리, 사전에",
+          "time": "12:44",
+          "example": {
+            "en": "anticipate them in advance",
+            "ko": "그것들을 미리 예상하다"
+          },
+          "hit": "in advance"
+        },
+        {
+          "id": "ted08-052",
+          "g": "toeic",
+          "word": "anticipate",
+          "pos": "v",
+          "meaning": "예상하다, 예측하다",
+          "time": "12:44",
+          "ngsl": 2335,
+          "example": {
+            "en": "When I anticipate that my colleague is going to be upset",
+            "ko": "동료가 화를 낼 것을 예상하면"
+          },
+          "hit": "anticipate"
+        },
+        {
+          "id": "ted08-053",
+          "g": "toeic",
+          "word": "consumption",
+          "pos": "n",
+          "meaning": "소비, 섭취",
+          "time": "12:44",
+          "tsl": 758,
+          "example": {
+            "en": "you can better control your consumption",
+            "ko": "섭취량을 더 잘 조절할 수 있다"
+          },
+          "hit": "consumption"
+        },
+        {
+          "id": "ted08-054",
+          "g": "toeic",
+          "word": "tempt",
+          "pos": "v",
+          "meaning": "유혹하다, 마음을 끌다",
+          "time": "12:44",
+          "tsl": 879,
+          "example": {
+            "en": "we are less tempted when we get there",
+            "ko": "그 순간이 와도 덜 유혹받는다"
+          },
+          "hit": "tempted"
+        },
+        {
+          "id": "ted08-055",
+          "g": "phrase",
+          "word": "remind A of B",
+          "pos": "phr",
+          "meaning": "A에게 B를 상기시키다",
+          "time": "13:23",
+          "example": {
+            "en": "we reminded employees of all the times",
+            "ko": "우리는 직원들에게 그 모든 순간을 상기시켰다"
+          },
+          "hit": "reminded employees of"
+        },
+        {
+          "id": "ted08-056",
+          "g": "phrase",
+          "word": "office supplies",
+          "pos": "phr",
+          "meaning": "사무용품",
+          "time": "13:23",
+          "example": {
+            "en": "to take office supplies for personal use",
+            "ko": "사무용품을 개인 용도로 가져가다"
+          },
+          "hit": "office supplies"
+        },
+        {
+          "id": "ted08-057",
+          "g": "phrase",
+          "word": "be likely to",
+          "pos": "phr",
+          "meaning": "~할 가능성이 있다, ~하기 쉽다",
+          "time": "13:23",
+          "example": {
+            "en": "they were less likely to do that",
+            "ko": "그들은 그렇게 할 가능성이 더 낮았다"
+          },
+          "hit": "likely to"
+        },
+        {
+          "id": "ted08-058",
+          "g": "toeic",
+          "word": "critical",
+          "pos": "a",
+          "meaning": "매우 중요한, 결정적인; 비판적인",
+          "time": "13:54",
+          "ngsl": 1285,
+          "example": {
+            "en": "are critical for your motivation",
+            "ko": "당신의 의욕에 매우 중요하다"
+          },
+          "hit": "critical"
+        },
+        {
+          "id": "ted08-059",
+          "g": "phrase",
+          "word": "result in",
+          "pos": "phr",
+          "meaning": "(결과로) ~을 낳다, ~으로 이어지다",
+          "time": "14:11",
+          "example": {
+            "en": "a love story that resulted in four Nobel Prizes",
+            "ko": "노벨상 네 개로 이어진 사랑 이야기"
+          },
+          "hit": "resulted in"
+        },
+        {
+          "id": "ted08-060",
+          "g": "toeic",
+          "word": "excel",
+          "pos": "v",
+          "meaning": "뛰어나다, 탁월하다",
+          "time": "14:11",
+          "example": {
+            "en": "pushed her to excel in her work",
+            "ko": "그녀가 연구에서 뛰어나도록 이끌었다"
+          },
+          "hit": "excel"
+        },
+        {
+          "id": "ted08-061",
+          "g": "toeic",
+          "word": "insist",
+          "pos": "v",
+          "meaning": "주장하다, 고집하다",
+          "time": "14:11",
+          "ngsl": 1551,
+          "example": {
+            "en": "who later insisted that she will be named",
+            "ko": "나중에 그녀의 이름도 올려야 한다고 주장한"
+          },
+          "hit": "insisted"
+        },
+        {
+          "id": "ted08-062",
+          "g": "toeic",
+          "word": "successful",
+          "pos": "a",
+          "meaning": "성공한, 성공적인",
+          "time": "15:57",
+          "mod": "d03 successful",
+          "example": {
+            "en": "I wanted her to be successful",
+            "ko": "나는 그녀가 잘되기를 바랐다"
+          },
+          "hit": "successful"
+        },
+        {
+          "id": "ted08-063",
+          "g": "toeic",
+          "word": "aspect",
+          "pos": "n",
+          "meaning": "측면, 양상",
+          "time": "16:25",
+          "tsl": 186,
+          "example": {
+            "en": "balancing the different aspects of your life",
+            "ko": "삶의 여러 측면의 균형을 맞추다"
+          },
+          "hit": "aspects"
+        }
+      ],
+      "transcript": [
+        {
+          "t": "00:00",
+          "text": "A good friend has recently shared that she's feeling tired. Like, really tired. Not \"I did not get enough sleep\" tired, but something deeper than that. She said she feels, and I'm quoting, \"As if I have lost my motivation.\" I call her brave because she's so clearly dedicated to her job and conducts herself with professionalism and kindness. She's a wonderful parent who cares for her children, and she's very responsible when it gets to her finance and health."
+        },
+        {
+          "t": "00:34",
+          "text": "She is not alone in feeling unmotivated. Millennial and Gen Z employees tell me that they feel uninspired at work. Some admit that they just don't care. Half of American employees are currently looking for a different job. Think about that. Older employees tell me that they can't wait to retire. And when I ask about life at home, people say that they struggle with their finance and health. Do you?"
+        },
+        {
+          "t": "01:09",
+          "text": "The national data suggests that chronic diseases such as diabetes and heart disease are on the rise. The median American family has only a bit over 5,000 dollars in savings, barely enough to pay next month's rent. Did America lose its motivation?"
+        },
+        {
+          "t": "01:32",
+          "text": "(Audience murmuring)"
+        },
+        {
+          "t": "01:34",
+          "text": "Well, the answer is no."
+        },
+        {
+          "t": "01:38",
+          "text": "(Laughter)"
+        },
+        {
+          "t": "01:39",
+          "text": "Turns out, you cannot lose your motivation because you never owned it in the first place."
+        },
+        {
+          "t": "01:45",
+          "text": "(Laughter)"
+        },
+        {
+          "t": "01:47",
+          "text": "Motivation, and that shouldn't surprise you, isn't your car key or wallet. So what is it? Well, motivation is not about being strong, it's about being wise. Let me explain."
+        },
+        {
+          "t": "02:04",
+          "text": "You may think of motivation as a muscle, thinking some people have strong motivation muscles, others are weak. But this is not a good metaphor. Motivation is knowledge. You learn how to be motivated."
+        },
+        {
+          "t": "02:20",
+          "text": "And so today, I would like to help each of you, and America,"
+        },
+        {
+          "t": "02:26",
+          "text": "(Laughter)"
+        },
+        {
+          "t": "02:28",
+          "text": "become wiser so that you are more motivated and hence better able to achieve your goals, your dreams, your aspirations. And given what the world has been throwing at you, that might be a good time to refresh your knowledge."
+        },
+        {
+          "t": "02:45",
+          "text": "To be motivated, you either change the situation or the way you think about the situation. This is the science in one sentence: you change the circumstances or the way you think about the circumstances."
+        },
+        {
+          "t": "03:00",
+          "text": "So if you want to be more physically active, there is no point in yelling at yourself. I yell it, \"You should walk more!\" Instead, I got a puppy."
+        },
+        {
+          "t": "03:13",
+          "text": "(Laughter)"
+        },
+        {
+          "t": "03:15",
+          "text": "She loves long walks. Your journey starts with setting a goal."
+        },
+        {
+          "t": "03:22",
+          "text": "My friend wanted to be motivated at work, so she identified a project she wanted to complete. That was a goal and it's a good motivation strategy. Goals pull you. The problem? My friend identified a project she wished she had already completed, not something she was looking forward to doing. Have you ever set a goal you wish you had already completed but had less interest in actually completing?"
+        },
+        {
+          "t": "03:55",
+          "text": "Most goals are abandoned because we want to be the person who has done it, not the person who is currently doing it. When we are excited about doing the work, we are intrinsically motivated. We care about the way almost as much as we are looking forward to the destination."
+        },
+        {
+          "t": "04:20",
+          "text": "In our research, we found that most goals are abandoned, not because they are not important. OK, people actually are not more likely to adhere to their important compared to unimportant goals. Most goals are abandoned because people don't enjoy pursuing them. Your enjoyment is what predicts whether you will stick with the goal."
+        },
+        {
+          "t": "04:48",
+          "text": "So what makes goals exciting? Exciting goals are never a chore or a mean. Ever wondered why Chicago diners would circle the block for 30 minutes looking for free parking, but will not think twice before spending the money they have just saved on parking on ordering another cocktail?"
+        },
+        {
+          "t": "05:11",
+          "text": "(Laughter)"
+        },
+        {
+          "t": "05:14",
+          "text": "Why pay for drinks and not for parking? Well, we don't like to pay for parking or shipping, students don't like to study for prerequisite classes because all these are means. We don't like to invest in means."
+        },
+        {
+          "t": "05:32",
+          "text": "We did a study that showed us just how much you dislike to invest in means. In our study, we auctioned a book for some people and then we auctioned the University of Chicago tote bag to other people. The average person was willing to pay 23 dollars for the book, but only 12 dollars for the tote bag. The catch? The tote bag contained the book."
+        },
+        {
+          "t": "06:00",
+          "text": "(Laughter)"
+        },
+        {
+          "t": "06:01",
+          "text": "And people knew it. Why would the people that were bidding on a tote bag that contains a book, be willing to pay less? Well, we don't like to invest in means."
+        },
+        {
+          "t": "06:17",
+          "text": "OK, so you set a goal that is intrinsically motivated, you are excited about the way just as much as you want to reach the destination. A couple of weeks past, and you have not been doing much lately. It has now been four or six months and your motivation is on the decline. How do you sustain your motivation? How do you get from here to there?"
+        },
+        {
+          "t": "06:48",
+          "text": "Well, motivation is going to be high when we just start on something and toward the end. But it will decline in the middle. We call it the middle problem. My friend might start her project with much enthusiasm, then her motivation will decline. Toward the deadline, it will pick up again. She will regain her motivation."
+        },
+        {
+          "t": "07:11",
+          "text": "A few years ago, we asked people who observe the Hanukkah holiday to let us know whether they were lighting the first candle on the first night, the second on the second night, the third night, so on, until the eighth night. As you can see, most people admitted to only lighting the candles on the first and last night. They were procrastinating in the middle."
+        },
+        {
+          "t": "07:37",
+          "text": "The solution? Make middles short. A monthly exercise goal, a weekly exercise goal, even a daily exercise goal are easier because as the end is near, it is easier to stay motivated. If only Hanukkah was just two nights."
+        },
+        {
+          "t": "07:58",
+          "text": "(Laughter)"
+        },
+        {
+          "t": "08:01",
+          "text": "Another problem with middles is that you're going to experience setbacks, and when experiencing setbacks, it is natural to feel discouraged. One wise solution is to remove your ego out of the picture, it's not about it. When you remove your ego, it is easier to learn."
+        },
+        {
+          "t": "08:23",
+          "text": "When I was helping my ten-year-old son win a video game, he awarded me the title a Failure Expert. I love this title. Why am I a failure expert? Because I don't mind getting killed by virtual monsters. He doesn’t mind seeing me getting beaten by virtual monsters, so we can both learn. At work, when you're not quite killing it, remove your ego and you will be better able to learn."
+        },
+        {
+          "t": "08:59",
+          "text": "Another solution is to seek discomfort, if only temporarily, instead of trying to avoid it. When you seek discomfort temporarily, you realize that you can grow yourself, that discomfort is a sign of growth. “No pain, no gain” is not just about the gym. It's a general wise motivation strategy."
+        },
+        {
+          "t": "09:26",
+          "text": "Let me tell you about a study that we conducted with Chicago's beloved improvisation club, The Second City. We worked with their training center, which is where regular people like you and me go to learn improvisation. We were specifically interested in one exercise: Give focus. In this exercise, one person gets the center of stage. Everybody else is frozen in place. OK, this person is moving around, everybody else is watching. We invited some people to feel awkward and uncomfortable as they run through the exercise. Others in the control group were invited to develop their skills."
+        },
+        {
+          "t": "10:17",
+          "text": "Who was more daring, taking the stage for longer? Well, as you can see, it was the people that we invited to feel uncomfortable. In one wave of classes, asking people to feel uncomfortable doubled the time they took focus. Those people were also more daring. For example, they were dancing a little instead of just walking around. And they also reported they were growing themselves more compared to those in the control group."
+        },
+        {
+          "t": "10:55",
+          "text": "OK, but here's the problem. You don't only have one goal. For my friend, the challenge was balancing between work and family. Now, if you have not experienced the work-family conflict, you either don't have a job or that you forgot that you also have a family."
+        },
+        {
+          "t": "11:16",
+          "text": "(Laughter)"
+        },
+        {
+          "t": "11:18",
+          "text": "But it is wiser to think about these goals as balancing each other. When my friend realized that doing well at work makes her a better family member, she was more motivated and happier to do both. Think about your goals like dishes around the buffet table. You can create the perfect combination. It is colorful, delicious, well-balanced. Maybe you exercise on the way to work and maybe you listen to an audiobook while you do that. Other combinations don't work very well. They might feel like a waffle covered with pasta sauce."
+        },
+        {
+          "t": "12:12",
+          "text": "(Laughter)"
+        },
+        {
+          "t": "12:14",
+          "text": "If you try to study for the bar exam while talking to a friend and watching TV, this is distracting. You need to find the right combination."
+        },
+        {
+          "t": "12:29",
+          "text": "Some people might decide to pursue one goal at a time. This is unrealistic. At least sometimes, you can't wait for retirement to start a family, so look for the right balance and harmony."
+        },
+        {
+          "t": "12:44",
+          "text": "Some goals, let's call them temptations, should take less room on your plate. However, instead of trying to push them out of mind, it might be wise to anticipate them in advance. When you anticipate all the alcohol that will be served here later today, you can better control your consumption. When I anticipate that my colleague is going to be upset, I can better control my emotion in a heated debate at work. When we anticipate temptations, we are less tempted when we get there."
+        },
+        {
+          "t": "13:23",
+          "text": "In one study, when we reminded employees of all the times they will be tempted to take office supplies for personal use, they were less likely to do that compared to those in the control group. Anticipating temptations makes you prepared and hence less tempted."
+        },
+        {
+          "t": "13:46",
+          "text": "Alright, what about the person sitting next to you? Look at them for a second. I will be waiting here."
+        },
+        {
+          "t": "13:51",
+          "text": "(Laughter)"
+        },
+        {
+          "t": "13:54",
+          "text": "How can that person help? Your friends, your family and other people that you love are critical for your motivation. They are your lighthouse. And you are also important for them."
+        },
+        {
+          "t": "14:11",
+          "text": "Let me tell you a love story that resulted in four Nobel Prizes. When Marie met Pierre Curie, she did not only meet the love of her life. She met the person who pushed her to excel in her work on the theory of radioactivity, and who later insisted that she will be named on the joint Nobel Prize. That was her first. The second Nobel Prize she won by herself with no man by her side."
+        },
+        {
+          "t": "14:42",
+          "text": "(Applause)"
+        },
+        {
+          "t": "14:48",
+          "text": "The couple had two daughters and they wanted them to excel. Their oldest, Irene, won a Nobel Prize with her husband, as was the tradition in the Curie family. Their youngest, Eve, and by far the most artistic person in the Curie family, married someone who won the Nobel Prize and excelled in many other ways. The Curie family did not only teach us about radioactivity, they taught us the importance of feeling supported and supporting others in pursuing goals."
+        },
+        {
+          "t": "15:24",
+          "text": "In your life, you work with other people, maybe together you take care of your pet. You work in the presence of other people. Maybe those are the people in your gym class or in your book club. You hold goals for others, they hold goals for you. This might be a good time to say thank you to the person sitting next to you. I will be waiting here."
+        },
+        {
+          "t": "15:50",
+          "text": "(Audience murmuring)"
+        },
+        {
+          "t": "15:53",
+          "text": "Give them a pat on the shoulder."
+        },
+        {
+          "t": "15:55",
+          "text": "(Laughter)"
+        },
+        {
+          "t": "15:57",
+          "text": "My friend came to me not only because I am a motivation scientist, but also because I'm her friend, and as such, I wanted her to be successful. You may wonder what happened to her. Well, she stayed at her job. Last time I saw her, her smile seemed bigger. She did not find her motivation. She learned how to motivate yourself."
+        },
+        {
+          "t": "16:25",
+          "text": "And so, no, America, you did not lose your motivation. Each of you is working hard, pursuing your dreams, balancing the different aspects of your life. And it is so important, especially in the world we live in today. So when you feel discouraged, when you feel unmotivated, remember, motivation is not about being strong, it is about being wise. And now we are all wiser."
+        },
+        {
+          "t": "16:55",
+          "text": "Thank you."
+        },
+        {
+          "t": "16:56",
+          "text": "(Applause and cheers)"
+        },
+        {
+          "t": "16:58",
+          "text": "Thanks."
+        }
+      ],
+      "transcriptSrc": "TED 공식 대본 (ted.com) · CC BY-NC-ND 4.0",
+      "stats": {
+        "wpm": 122,
+        "rare": 10.4
+      },
+      "level": 1
+    },
+    {
+      "id": "ted05",
+      "title": "The 1-minute secret to forming a new habit",
+      "titleKo": "새 습관을 만드는 1분의 비결",
+      "speaker": "Christine Carter",
+      "role": "사회학자 · 작가",
+      "event": "TEDxMarin (2020년 9월)",
+      "published": "2026-12-08",
+      "length": "10:56",
+      "show": "TED Talks Daily",
+      "topic": "productivity",
+      "talkUrl": "https://www.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
+      "range": "시점은 TED 강연 영상 기준이에요.",
+      "summary": "Carter 는 크고 야심 찬 목표 대신 아무것도 안 하는 것보다는 나은 아주 작은 행동(하루 1분 달리기)으로 습관을 시작하라고 말해요. 습관에는 의지보다 반복이 중요하고, 몸에 익으면 더 하고 싶은 마음이 자연스럽게 생긴다고 해요. 처음에는 잘하지 못해도 괜찮다고 스스로 허락하라고 권해요.",
+      "notes": [],
+      "groups": [
+        {
+          "k": "toeic",
+          "title": "토익 빈출 단어",
+          "desc": "TSL(토익 단어 목록) · NGSL 상위 단어 중 비즈니스 지문에 자주 나오는 단어예요. 먼저 보세요."
+        },
+        {
+          "k": "talk",
+          "title": "강연 이해용 단어",
+          "desc": "토익에는 덜 나오지만 이 강연을 이해하는 데 필요한 단어예요."
+        },
+        {
+          "k": "phrase",
+          "title": "표현",
+          "desc": "두 단어 이상이 묶여 한 뜻이 되는 표현이에요."
+        }
+      ],
+      "words": [
+        {
+          "id": "ted05-001",
+          "g": "toeic",
+          "word": "routine",
+          "pos": "n",
+          "meaning": "일과, 루틴",
+          "time": "00:01",
+          "ngsl": 2104,
+          "example": {
+            "en": "My pre-coronavirus routines fell apart hard and fast",
+            "ko": "코로나 이전의 내 일과는 빠르게 완전히 무너졌다"
+          },
+          "hit": "routines"
+        },
+        {
+          "id": "ted05-002",
+          "g": "phrase",
+          "word": "fall apart",
+          "pos": "phr",
+          "meaning": "무너지다, 엉망이 되다",
+          "time": "00:01",
+          "example": {
+            "en": "My pre-coronavirus routines fell apart hard and fast",
+            "ko": "코로나 이전의 내 일과는 빠르게 완전히 무너졌다"
+          },
+          "hit": "fell apart"
+        },
+        {
+          "id": "ted05-003",
+          "g": "phrase",
+          "word": "truth be told",
+          "pos": "phr",
+          "meaning": "사실대로 말하면",
+          "time": "00:01",
+          "example": {
+            "en": "Truth be told, for the first few months of the pandemic",
+            "ko": "사실대로 말하면 팬데믹 첫 몇 달 동안"
+          },
+          "hit": "Truth be told"
+        },
+        {
+          "id": "ted05-004",
+          "g": "toeic",
+          "word": "refuse",
+          "pos": "v",
+          "meaning": "거부하다, 거절하다",
+          "time": "00:01",
+          "ngsl": 1209,
+          "example": {
+            "en": "I more or less refused to follow my own best advice",
+            "ko": "나는 내 최선의 조언을 따르기를 거의 거부했다"
+          },
+          "hit": "refused"
+        },
+        {
+          "id": "ted05-005",
+          "g": "toeic",
+          "word": "ambitious",
+          "pos": "a",
+          "meaning": "야심 찬, 의욕적인",
+          "time": "00:55",
+          "tsl": 700,
+          "example": {
+            "en": "I love to set ambitious goals",
+            "ko": "나는 야심 찬 목표를 세우는 것을 좋아한다"
+          },
+          "hit": "ambitious"
+        },
+        {
+          "id": "ted05-006",
+          "g": "talk",
+          "word": "audacious",
+          "pos": "a",
+          "meaning": "대담한, 과감한",
+          "time": "00:55",
+          "example": {
+            "en": "embracing a big, juicy, audacious goal",
+            "ko": "크고 매력적이고 대담한 목표를 받아들이는 것"
+          },
+          "hit": "audacious"
+        },
+        {
+          "id": "ted05-007",
+          "g": "talk",
+          "word": "meticulously",
+          "pos": "ad",
+          "meaning": "꼼꼼하게, 세심하게",
+          "time": "01:10",
+          "example": {
+            "en": "meticulously devising a very detailed training plan",
+            "ko": "아주 상세한 훈련 계획을 꼼꼼하게 짜는 것"
+          },
+          "hit": "meticulously"
+        },
+        {
+          "id": "ted05-008",
+          "g": "toeic",
+          "word": "detailed",
+          "pos": "a",
+          "meaning": "상세한, 자세한",
+          "time": "01:10",
+          "mod": "d05 detailed",
+          "example": {
+            "en": "a very detailed training plan",
+            "ko": "아주 상세한 훈련 계획"
+          },
+          "hit": "detailed"
+        },
+        {
+          "id": "ted05-009",
+          "g": "phrase",
+          "word": "stick to",
+          "pos": "phr",
+          "meaning": "(계획 · 규칙을) 지키다, 고수하다",
+          "time": "01:10",
+          "example": {
+            "en": "I actually only stuck to my ambitious training schedule for a few weeks",
+            "ko": "사실 나는 몇 주 동안만 야심 찬 훈련 일정을 지켰다"
+          },
+          "hit": "stuck to"
+        },
+        {
+          "id": "ted05-010",
+          "g": "toeic",
+          "word": "schedule",
+          "pos": "n",
+          "meaning": "일정, 스케줄",
+          "time": "01:10",
+          "ngsl": 1240,
+          "example": {
+            "en": "my ambitious training schedule",
+            "ko": "나의 야심 찬 훈련 일정"
+          },
+          "hit": "schedule"
+        },
+        {
+          "id": "ted05-011",
+          "g": "toeic",
+          "word": "preparation",
+          "pos": "n",
+          "meaning": "준비",
+          "time": "01:10",
+          "ngsl": 2028,
+          "example": {
+            "en": "All that planning and preparation led only to a spectacular failure",
+            "ko": "그 모든 계획과 준비는 엄청난 실패로만 이어졌다"
+          },
+          "hit": "preparation"
+        },
+        {
+          "id": "ted05-012",
+          "g": "phrase",
+          "word": "follow through on",
+          "pos": "phr",
+          "meaning": "(계획 · 약속을) 끝까지 해내다, 이행하다",
+          "time": "01:54",
+          "example": {
+            "en": "our ability to follow through on our best intentions",
+            "ko": "최선의 의도를 끝까지 실행하는 능력"
+          },
+          "hit": "follow through on"
+        },
+        {
+          "id": "ted05-013",
+          "g": "toeic",
+          "word": "intention",
+          "pos": "n",
+          "meaning": "의도, 의향",
+          "time": "01:54",
+          "ngsl": 1764,
+          "example": {
+            "en": "our ability to follow through on our best intentions",
+            "ko": "최선의 의도를 끝까지 실행하는 능력"
+          },
+          "hit": "intentions"
+        },
+        {
+          "id": "ted05-014",
+          "g": "phrase",
+          "word": "depend on",
+          "pos": "phr",
+          "meaning": "~에 달려 있다, ~에 의존하다",
+          "time": "01:54",
+          "example": {
+            "en": "doesn't actually depend on the reasons we might do it",
+            "ko": "그것을 할 이유에 실제로 달려 있지 않다"
+          },
+          "hit": "depend on"
+        },
+        {
+          "id": "ted05-015",
+          "g": "talk",
+          "word": "willpower",
+          "pos": "n",
+          "meaning": "의지력",
+          "time": "01:54",
+          "example": {
+            "en": "or even on the strength of our willpower",
+            "ko": "또는 의지력의 강도에도"
+          },
+          "hit": "willpower"
+        },
+        {
+          "id": "ted05-016",
+          "g": "toeic",
+          "word": "willingness",
+          "pos": "n",
+          "meaning": "기꺼이 하려는 마음, 의향",
+          "time": "01:54",
+          "tsl": 1193,
+          "example": {
+            "en": "It depends on our willingness to be bad at our desired behavior",
+            "ko": "원하는 행동을 서툴게라도 하려는 마음에 달려 있다"
+          },
+          "hit": "willingness"
+        },
+        {
+          "id": "ted05-017",
+          "g": "toeic",
+          "word": "quit",
+          "pos": "v",
+          "meaning": "그만두다",
+          "time": "01:54",
+          "tsl": 223,
+          "example": {
+            "en": "I quit exercising because I wasn't willing to be bad at it",
+            "ko": "서툴게 하기 싫어서 운동을 그만두었다"
+          },
+          "hit": "quit"
+        },
+        {
+          "id": "ted05-018",
+          "g": "toeic",
+          "word": "motivation",
+          "pos": "n",
+          "meaning": "동기, 의욕",
+          "time": "02:44",
+          "ngsl": 2633,
+          "example": {
+            "en": "our effort and our motivation be in proportion to each other",
+            "ko": "노력과 동기가 서로 비례해야 하는 것"
+          },
+          "hit": "motivation"
+        },
+        {
+          "id": "ted05-019",
+          "g": "phrase",
+          "word": "in proportion to",
+          "pos": "phr",
+          "meaning": "~에 비례하여",
+          "time": "02:44",
+          "example": {
+            "en": "our effort and our motivation be in proportion to each other",
+            "ko": "노력과 동기가 서로 비례해야 하는 것"
+          },
+          "hit": "in proportion to"
+        },
+        {
+          "id": "ted05-020",
+          "g": "talk",
+          "word": "muster",
+          "pos": "v",
+          "meaning": "(용기 · 의욕을) 끌어모으다",
+          "time": "02:44",
+          "example": {
+            "en": "motivation isn't something that we can always muster on command",
+            "ko": "동기는 원할 때마다 끌어모을 수 있는 것이 아니다"
+          },
+          "hit": "muster"
+        },
+        {
+          "id": "ted05-021",
+          "g": "talk",
+          "word": "wane",
+          "pos": "v",
+          "meaning": "약해지다, 줄어들다",
+          "time": "02:44",
+          "example": {
+            "en": "When motivation wanes",
+            "ko": "동기가 약해지면"
+          },
+          "hit": "wanes"
+        },
+        {
+          "id": "ted05-022",
+          "g": "toeic",
+          "word": "establish",
+          "pos": "v",
+          "meaning": "확립하다, 만들다; 설립하다",
+          "time": "02:44",
+          "example": {
+            "en": "To establish an exercise routine",
+            "ko": "운동 습관을 만들기 위해"
+          },
+          "hit": "establish"
+        },
+        {
+          "id": "ted05-023",
+          "g": "phrase",
+          "word": "turn out to be",
+          "pos": "phr",
+          "meaning": "~인 것으로 드러나다, 결국 ~이 되다",
+          "time": "03:45",
+          "example": {
+            "en": "this minimal effort always turns out to be way better than if I did nothing",
+            "ko": "이 최소한의 노력이 아무것도 안 하는 것보다 늘 훨씬 낫다는 것이 드러난다"
+          },
+          "hit": "turns out to be"
+        },
+        {
+          "id": "ted05-024",
+          "g": "toeic",
+          "word": "requirement",
+          "pos": "n",
+          "meaning": "요건, 필요조건",
+          "time": "04:17",
+          "mod": "d01 requirement",
+          "example": {
+            "en": "The only requirement is that you stop trying to be so good",
+            "ko": "유일한 요건은 너무 잘하려고 애쓰기를 멈추는 것이다"
+          },
+          "hit": "requirement"
+        },
+        {
+          "id": "ted05-025",
+          "g": "toeic",
+          "word": "abandon",
+          "pos": "v",
+          "meaning": "버리다, 포기하다",
+          "time": "04:17",
+          "ngsl": 1965,
+          "example": {
+            "en": "You'll need to abandon your grand plans",
+            "ko": "거창한 계획을 포기해야 할 것이다"
+          },
+          "hit": "abandon"
+        },
+        {
+          "id": "ted05-026",
+          "g": "toeic",
+          "word": "temporarily",
+          "pos": "ad",
+          "meaning": "일시적으로, 임시로",
+          "time": "04:17",
+          "mod": "d04 temporarily",
+          "tsl": 429,
+          "example": {
+            "en": "at least temporarily",
+            "ko": "적어도 일시적으로는"
+          },
+          "hit": "temporarily"
+        },
+        {
+          "id": "ted05-027",
+          "g": "phrase",
+          "word": "mean to",
+          "pos": "phr",
+          "meaning": "~하려고 하다, ~할 작정이다",
+          "time": "05:05",
+          "example": {
+            "en": "that thing that you have been meaning to do",
+            "ko": "하려고 마음먹어 온 그 일"
+          },
+          "hit": "meaning to"
+        },
+        {
+          "id": "ted05-028",
+          "g": "toeic",
+          "word": "ultimate",
+          "pos": "a",
+          "meaning": "궁극적인, 최종의",
+          "time": "05:05",
+          "example": {
+            "en": "This better-than-nothing behavior is not your ultimate goal",
+            "ko": "이 안 하는 것보다는 나은 행동이 최종 목표는 아니다"
+          },
+          "hit": "ultimate"
+        },
+        {
+          "id": "ted05-029",
+          "g": "phrase",
+          "word": "go as planned",
+          "pos": "phr",
+          "meaning": "계획대로 진행되다",
+          "time": "05:05",
+          "example": {
+            "en": "even when nothing is going as planned",
+            "ko": "아무것도 계획대로 되지 않을 때조차"
+          },
+          "hit": "going as planned"
+        },
+        {
+          "id": "ted05-030",
+          "g": "toeic",
+          "word": "distracted",
+          "pos": "a",
+          "meaning": "주의가 산만한, 정신이 팔린",
+          "time": "05:05",
+          "tsl": 415,
+          "example": {
+            "en": "too tired and too stressed and too distracted",
+            "ko": "너무 지치고 스트레스를 받고 산만한"
+          },
+          "hit": "distracted"
+        },
+        {
+          "id": "ted05-031",
+          "g": "toeic",
+          "word": "repetition",
+          "pos": "n",
+          "meaning": "반복",
+          "time": "06:20",
+          "tsl": 1170,
+          "example": {
+            "en": "The goal, remember, is repetition, not high achievement",
+            "ko": "기억하라, 목표는 높은 성취가 아니라 반복이다"
+          },
+          "hit": "repetition"
+        },
+        {
+          "id": "ted05-032",
+          "g": "talk",
+          "word": "mediocre",
+          "pos": "a",
+          "meaning": "평범한, 그저 그런",
+          "time": "06:20",
+          "example": {
+            "en": "let yourself be mediocre at whatever you're trying to do",
+            "ko": "하려는 일이 무엇이든 그저 그런 수준이어도 괜찮다고 여기는 것"
+          },
+          "hit": "mediocre"
+        },
+        {
+          "id": "ted05-033",
+          "g": "toeic",
+          "word": "initiate",
+          "pos": "v",
+          "meaning": "시작하다, 착수하다",
+          "time": "06:44",
+          "example": {
+            "en": "initiating a behavior is often the hardest part",
+            "ko": "행동을 시작하는 것이 흔히 가장 어려운 부분이다"
+          },
+          "hit": "initiating"
+        },
+        {
+          "id": "ted05-034",
+          "g": "phrase",
+          "word": "down the line",
+          "pos": "phr",
+          "meaning": "나중에, 앞으로",
+          "time": "06:44",
+          "example": {
+            "en": "we'll succeed with something more ambitious down the line",
+            "ko": "나중에 더 야심 찬 일에 성공할 것이다"
+          },
+          "hit": "down the line"
+        },
+        {
+          "id": "ted05-035",
+          "g": "talk",
+          "word": "hard-wire",
+          "pos": "v",
+          "meaning": "(뇌 · 몸에) 단단히 새기다",
+          "time": "07:10",
+          "example": {
+            "en": "once we hard wire a habit into our brains",
+            "ko": "습관을 뇌에 일단 단단히 새기면"
+          },
+          "hit": "hard wire"
+        },
+        {
+          "id": "ted05-036",
+          "g": "phrase",
+          "word": "on autopilot",
+          "pos": "phr",
+          "meaning": "자동으로, 무의식적으로",
+          "time": "07:10",
+          "example": {
+            "en": "until it's on autopilot",
+            "ko": "그것이 자동으로 될 때까지"
+          },
+          "hit": "on autopilot"
+        },
+        {
+          "id": "ted05-037",
+          "g": "toeic",
+          "word": "expand",
+          "pos": "v",
+          "meaning": "확장되다, 늘어나다",
+          "time": "07:10",
+          "mod": "d01 expansion",
+          "example": {
+            "en": "our habit can begin to expand organically",
+            "ko": "습관이 자연스럽게 늘어나기 시작할 수 있다"
+          },
+          "hit": "expand"
+        },
+        {
+          "id": "ted05-038",
+          "g": "toeic",
+          "word": "tempting",
+          "pos": "a",
+          "meaning": "(~하고 싶은) 유혹을 느끼게 하는",
+          "time": "08:14",
+          "tsl": 879,
+          "example": {
+            "en": "it can be incredibly tempting",
+            "ko": "몹시 유혹을 느낄 수 있다"
+          },
+          "hit": "tempting"
+        },
+        {
+          "id": "ted05-039",
+          "g": "toeic",
+          "word": "designated",
+          "pos": "a",
+          "meaning": "지정된",
+          "time": "08:14",
+          "tsl": 255,
+          "example": {
+            "en": "our designated better-than-nothing habit",
+            "ko": "우리가 정해 둔 안 하는 것보다는 나은 습관"
+          },
+          "hit": "designated"
+        },
+        {
+          "id": "ted05-040",
+          "g": "phrase",
+          "word": "end up -ing",
+          "pos": "phr",
+          "meaning": "결국 ~하게 되다",
+          "time": "08:14",
+          "example": {
+            "en": "the moment you end up checking your phone",
+            "ko": "결국 휴대폰을 확인하게 되는 순간"
+          },
+          "hit": "end up"
+        },
+        {
+          "id": "ted05-041",
+          "g": "toeic",
+          "word": "negotiation",
+          "pos": "n",
+          "meaning": "협상",
+          "time": "08:14",
+          "mod": "d04 negotiate",
+          "example": {
+            "en": "introduce difficulty and force and negotiation with yourself",
+            "ko": "어려움과 강요와 자기 자신과의 협상을 끌어들이다"
+          },
+          "hit": "negotiation"
+        },
+        {
+          "id": "ted05-042",
+          "g": "toeic",
+          "word": "eliminate",
+          "pos": "v",
+          "meaning": "없애다, 제거하다",
+          "time": "08:14",
+          "ngsl": 2082,
+          "example": {
+            "en": "you eliminate the possibility that it will be easy",
+            "ko": "그것이 쉬울 가능성을 없애다"
+          },
+          "hit": "eliminate"
+        },
+        {
+          "id": "ted05-043",
+          "g": "toeic",
+          "word": "enjoyable",
+          "pos": "a",
+          "meaning": "즐거운",
+          "time": "08:14",
+          "tsl": 766,
+          "example": {
+            "en": "it will be easy and even enjoyable",
+            "ko": "쉽고 심지어 즐거울 것이다"
+          },
+          "hit": "enjoyable"
+        },
+        {
+          "id": "ted05-044",
+          "g": "toeic",
+          "word": "resistance",
+          "pos": "n",
+          "meaning": "저항, 거부감",
+          "time": "09:24",
+          "ngsl": 2293,
+          "example": {
+            "en": "if you feel any form of resistance",
+            "ko": "어떤 형태로든 거부감이 든다면"
+          },
+          "hit": "resistance"
+        },
+        {
+          "id": "ted05-045",
+          "g": "toeic",
+          "word": "consistent",
+          "pos": "a",
+          "meaning": "꾸준한, 일관된",
+          "time": "10:00",
+          "ngsl": 1942,
+          "example": {
+            "en": "But I am consistent",
+            "ko": "하지만 나는 꾸준하다"
+          },
+          "hit": "consistent"
+        },
+        {
+          "id": "ted05-046",
+          "g": "toeic",
+          "word": "previous",
+          "pos": "a",
+          "meaning": "이전의",
+          "time": "10:00",
+          "mod": "d04 previously",
+          "example": {
+            "en": "better than our previous selves",
+            "ko": "이전의 자신보다 더 나은"
+          },
+          "hit": "previous"
+        },
+        {
+          "id": "ted05-047",
+          "g": "phrase",
+          "word": "in favor of",
+          "pos": "phr",
+          "meaning": "~을 위해, ~을 택하여",
+          "time": "10:30",
+          "example": {
+            "en": "in favor of taking that first step",
+            "ko": "첫걸음을 내딛는 쪽을 택하여"
+          },
+          "hit": "in favor of"
+        }
+      ],
+      "transcript": [
+        {
+          "t": "00:01",
+          "text": "I don't know about you, but when our family got the stay-at-home order in March of 2020, I came out of the gates pretty darn hot. \"Embrace not being so busy,\" I wrote. \"Take this time at home to get into a new happiness habit.\" That seems hilarious to me now. My pre-coronavirus routines fell apart hard and fast. Some days I would realize at dinnertime that not only had I not showered or gotten dressed that day, but I hadn't even brushed my teeth. Even though I have coached people for a very long time in an effective, science-based method of habit formation, I struggled. Truth be told, for the first few months of the pandemic, I more or less refused to follow my own best advice."
+        },
+        {
+          "t": "00:55",
+          "text": "This is because I love to set ambitious goals. Getting into a good little habit is just so much less exciting to me than embracing a big, juicy, audacious goal."
+        },
+        {
+          "t": "01:10",
+          "text": "Take exercise, for example. When the coronavirus hit, I optimistically embraced the idea that I could get back into running outside. I picked a half-marathon to train for and spent a week or so meticulously devising a very detailed training plan. But then I actually only stuck to my ambitious training schedule for a few weeks. All that planning and preparation led only to a spectacular failure to exercise. I skipped my training runs, despite feeling like the importance of exercise and the good health that it brings has never been more bracingly clear."
+        },
+        {
+          "t": "01:54",
+          "text": "The truth is that our ability to follow through on our best intentions, to get into a new habit like exercise or to change our behavior in any way, really, doesn't actually depend on the reasons we might do it or on the depth of our convictions that we should do so. It doesn't depend on our understanding of the benefits of our particular behavior or even on the strength of our willpower. It depends on our willingness to be bad at our desired behavior. And I hate being bad at stuff. I am a go-big-or-go-home kind of a gal. I like being good at things, and I quit exercising because I wasn't willing to be bad at it."
+        },
+        {
+          "t": "02:44",
+          "text": "Here's why we need to be willing to be bad: being good requires that our effort and our motivation be in proportion to each other. The harder something is for us to do, the more motivation we need to do that thing. And you might have noticed, but motivation isn't something that we can always muster on command. Whether we like it or not, motivation comes and motivation goes. When motivation wanes, plenty of research shows that we human beings tend to follow the law of the least effort, meaning we just do the easiest thing. New behaviors tend to require a lot of effort, because change is really hard. To establish an exercise routine, I needed to let myself be kind of half-assed about it. I needed to stop trying to be an actual athlete."
+        },
+        {
+          "t": "03:45",
+          "text": "I started exercising again by running for only one minute at a time. Every morning, after I brushed my teeth, I'd change out of my pajamas and walk out the door, my only goal, to run for one full minute. These days, usually I actually do run for 15 or 20 minutes, but on the days that I'm totally lacking in motivation or I just feel like I have no time, I still do that one minute. And this minimal effort always turns out to be way better than if I did nothing."
+        },
+        {
+          "t": "04:17",
+          "text": "Maybe you relate. Maybe you've also failed in one of your attempts to change yourself for the better. Perhaps you want to use less plastic or meditate more or be a better anti-racist. Maybe you want to write a book or eat more leafy greens. I have great news for you. You can do and be those things, starting right now. The only requirement is that you stop trying to be so good. You'll need to abandon your grand plans, at least temporarily. You'll need to consider doing something so minuscule that it would be better than not doing anything at all."
+        },
+        {
+          "t": "05:05",
+          "text": "So right now, ask yourself: How you can strip that thing that you have been meaning to do into something so easy you could do it every day with barely a thought? It might be eating one piece of lettuce on your sandwich at lunch or going for a one-minute walk outside. Don't worry -- you'll get to do more. This better-than-nothing behavior is not your ultimate goal. But for now, what could you do that is ridiculous easy that you can do even when nothing is going as planned? Even though you ultimately might want to do more and be more, remember that we humans are often too tired and too stressed and too distracted to do the things that we really do intend to do and to be the people that we most intend to be. On those days, our wildly ambitious behaviors really are better than nothing. A one-minute meditation is relaxing and restful. A single leaf of romaine lettuce happens to have a half a gram of fiber and loads of nutrients. A one-minute walk gets us outside and moving around, which our bodies really need."
+        },
+        {
+          "t": "06:20",
+          "text": "So try doing one better-than-nothing behavior. See how it goes. The goal, remember, is repetition, not high achievement. So let yourself be mediocre at whatever you're trying to do, but be mediocre every day. Take only one step, but take that step every day."
+        },
+        {
+          "t": "06:44",
+          "text": "If your better-than-nothing habit doesn't actually seem better than doing nothing, consider that you're getting started at something and that initiating a behavior is often the hardest part. By getting started, we're establishing the neural pathway in our brain for a new habit, which makes it much more likely that we'll succeed with something more ambitious down the line."
+        },
+        {
+          "t": "07:10",
+          "text": "Why is this? Well, it's because once we hard wire a habit into our brains, we can do it without thinking, and therefore without needing much willpower or effort. A better-than-nothing habit turns out to be incredibly easy to repeat again and again until it's on autopilot. This is because we can do it even if we aren't motivated, even if we're tired, even if we have no time whatsoever. And once we start acting on autopilot, that's the golden moment that our habit can begin to expand organically."
+        },
+        {
+          "t": "07:52",
+          "text": "After only a few days of running for just one minute, I started feeling a real desire to keep on running, not because I felt like I should be exercising more, or because I felt like I needed to impress my neighbors or something, but because it felt more natural to keep running than it felt to stop."
+        },
+        {
+          "t": "08:14",
+          "text": "Now, I of all people know that it can be incredibly tempting, especially for the overachievers among us -- you know who you are -- to encourage ourselves to do more than our designated better-than-nothing habit. So I must warn you: the moment in which you are no longer willing to do something unambitious is the moment in which you are risking everything. It's the moment you end up checking your phone instead of whatever it is that you intended to do. It's the moment in which you stay on the couch binge-watching TikTok videos or Netflix. The moment you think you \"should\" do more is the moment you introduce difficulty and force and negotiation with yourself. It's the moment you eliminate the possibility that it will be easy and even enjoyable. So that's also the moment that will require a lot more motivation, and if the motivation isn't there, failure will be."
+        },
+        {
+          "t": "09:24",
+          "text": "Fortunately, the whole idea behind the better-than-nothing habit is that it doesn't depend on motivation, which we may or may not muster. It's not reliant on having a lot of energy. You do not have to be good at this. You need only to be willing to do something that is wildly unambitious, to do something that is just a smidge better than nothing. But again, don't do more if you feel any form of resistance."
+        },
+        {
+          "t": "10:00",
+          "text": "I'm happy to report that after months of struggle, I am now a runner. I became one simply by allowing myself to be bad at it. You definitely could not call me an athlete; there are no half-marathons in my future. But I am consistent. To paraphrase the Dalai Lama, the goal is not to be better than other people but rather to be better than our previous selves. And that, I definitely am."
+        },
+        {
+          "t": "10:30",
+          "text": "When we abandon our grand plans and great ambitions in favor of taking that first step, we shift. And paradoxically, it's only in that tiny shift that our grand plans and great ambitions are truly born."
+        },
+        {
+          "t": "10:50",
+          "text": "Thank you."
+        }
+      ],
+      "transcriptSrc": "TED 공식 대본 (ted.com) · CC BY-NC-ND 4.0",
+      "stats": {
+        "wpm": 135,
+        "rare": 10.9
+      },
+      "level": 2
+    },
     {
       "id": "ted01",
       "title": "How AI agents could change online shopping",
@@ -1292,7 +5060,13 @@
           "text": "So in the big picture here, this is a new system for commerce on the internet that we get to design today: a meritocracy of AI agents with no conflicts of interest, architecturally aligned to the needs and benefits of their users. Agents that work and only for you. Thank you."
         }
       ],
-      "transcriptSrc": "TED Talks Daily (TED) · 자동 전사 HappyScribe · CC BY-NC-ND 4.0"
+      "transcriptSrc": "TED Talks Daily (TED) · 자동 전사 HappyScribe · CC BY-NC-ND 4.0",
+      "topic": "daily",
+      "stats": {
+        "wpm": 158,
+        "rare": 12.6
+      },
+      "level": 3
     },
     {
       "id": "ted03",
@@ -2843,7 +6617,13 @@
           "text": "Thank you, Tom."
         }
       ],
-      "transcriptSrc": "TED Talks Daily (TED) · 자동 전사 HappyScribe · CC BY-NC-ND 4.0"
+      "transcriptSrc": "TED Talks Daily (TED) · 자동 전사 HappyScribe · CC BY-NC-ND 4.0",
+      "topic": "daily",
+      "stats": {
+        "wpm": 167,
+        "rare": 10.7
+      },
+      "level": 3
     },
     {
       "id": "ted04",
@@ -3720,7 +7500,13 @@
           "text": "Thank you."
         }
       ],
-      "transcriptSrc": "TED 공식 대본 (ted.com) · CC BY-NC-ND 4.0"
+      "transcriptSrc": "TED 공식 대본 (ted.com) · CC BY-NC-ND 4.0",
+      "topic": "daily",
+      "stats": {
+        "wpm": 151,
+        "rare": 10.5
+      },
+      "level": 2
     },
     {
       "id": "ted02",
@@ -5013,7 +8799,13 @@
           "text": "Thank you."
         }
       ],
-      "transcriptSrc": "TED 공식 대본 (ted.com) · CC BY-NC-ND 4.0"
+      "transcriptSrc": "TED 공식 대본 (ted.com) · CC BY-NC-ND 4.0",
+      "topic": "daily",
+      "stats": {
+        "wpm": 127,
+        "rare": 9.4
+      },
+      "level": 1
     }
   ]
 }

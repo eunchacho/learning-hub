@@ -222,6 +222,9 @@ main.full{padding-block:0 64px}
 .ted-seg button{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:999px;padding:5px 12px;font-size:.85rem;cursor:pointer;min-height:34px}
 .ted-seg button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 .ted-seg .n{opacity:.75;font-size:.85em;margin-left:2px}
+.ted-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;margin-bottom:12px}
+.ted-bar .ted-seg button{min-height:32px}
+.ccard .foot-row .ted-foot{display:flex;align-items:center;gap:6px}
 .ted-filter input[type=search]{flex:1;min-width:160px}
 .ted-tbl tr[data-id]{cursor:pointer}
 .ted-tbl tr.on td{background:var(--accent-soft)}
@@ -776,7 +779,7 @@ function buildSchedule() {
 const S = {
   skin: 'work', today: ds(new Date()), schedule: buildSchedule(), index: null, days: {},
   srs: {}, wrong: {}, modules: {}, logs: {}, storeMode: 'loading', stale: false, tts: null, busy: false, kbd: null,
-  cat: {type: 'all', q: '', curr: [], status: [], week: [], openGroups: ['curr', 'status'], panel: false},
+  cat: {type: 'all', q: '', curr: [], status: [], week: [], openGroups: ['curr', 'status'], panel: false, tedTopic: 'all', tedSort: 'date'},
   navOpen: window.innerWidth >= 960, layout: 'auto',
 };
 const T = (w, f) => S.skin === 'work' ? w : f;
@@ -1618,7 +1621,7 @@ function catItems() {
   const items = [];
   if (S.diagContent) items.push({type: 'course', html: checkCard(), status: S.diag && S.diag.result ? 'done' : diagProgress().draft ? 'progress' : 'todo', curr: null, weeks: [], text: T('Placement Check', '진단 테스트')});
   CURR.forEach(c => { const cs = coursesOf(c); items.push({type: 'curr', html: currCard(c), status: currStatus(c), curr: c.id, weeks: [...new Set(cs.map(e => e.week))], text: c.w + ' ' + c.f + ' ' + c.wd + ' ' + c.fd, days: cs.map(e => e.day)}); });
-  tedTalks().forEach(t => items.push({type: 'ted', html: tedCard(t), status: 'todo', curr: null, weeks: [], text: ['TED', t.title, t.titleKo, t.speaker, t.summary, ...t.words.map(w => w.word + ' ' + w.meaning)].join(' ')}));
+  tedList(f.type === 'ted').forEach(t => items.push({type: 'ted', html: tedCard(t), status: 'todo', curr: null, weeks: [], text: ['TED', t.title, t.titleKo, t.speaker, t.summary, ...t.words.map(w => w.word + ' ' + w.meaning)].join(' ')}));
   normals().forEach(e => items.push({type: 'course', html: courseCard(e, nm.day), status: courseStatus(e.day), curr: currOfDay(e.day).id, weeks: [e.week], text: courseTitle(e.day) + ' ' + courseDesc(e.day) + ' ' + (indexEntry(e.day) ? indexEntry(e.day).title + ' ' + indexEntry(e.day).workTitle : ''), days: [e.day]}));
   return items.filter(it => (f.type === 'all' || it.type === f.type)
     && (!f.curr.length || f.curr.includes(it.curr))
@@ -1640,7 +1643,8 @@ function viewCatalog() {
     </aside>
     <section class="results">
       ${notice(T('Progress is saved to your account as you finish each unit. Modules are designed to be taken in order.', '단원을 마칠 때마다 진도가 계정에 자동 저장됩니다. 모듈은 번호 순서대로 하는 것을 권장하지만, 콘텐츠가 준비된 모듈은 언제든 열 수 있습니다.'))}
-      <div class="results-head"><span id="cnt"></span><span>${T('In order', '번호 순')}</span></div>
+      <div id="tedBar"></div>
+      <div class="results-head"><span id="cnt"></span><span id="ordLab">${T('In order', '번호 순')}</span></div>
       <div class="cgrid" id="cg"></div>
       <div class="stripe">${T("Didn't find what you are looking for? Try using the filter options to narrow your results.", '찾는 과정이 없으면 왼쪽 필터를 바꾸거나 검색어를 줄여 보세요.')}</div>
       ${footHTML()}
@@ -1664,7 +1668,9 @@ function viewCatalog() {
 }
 function drawCatalog() {
   const cg = document.getElementById('cg'); if (!cg) return;
+  drawTedBar();
   const items = catItems(), q = S.cat.q.trim();
+  const ol = document.getElementById('ordLab'); if (ol) ol.textContent = S.cat.type !== 'ted' ? T('In order', '번호 순') : S.cat.tedSort === 'easy' ? T('Easiest first', '쉬운 순') : T('By date', '공개일 순');
   document.getElementById('cnt').textContent = T(`Results (${items.length})`, `결과 (${items.length})`) + (q && q.length < 3 ? T(' · type 3+ characters to search', ' · 검색은 세 글자 이상') : '');
   cg.innerHTML = items.map(it => it.html).join('') || `<div class="empty" style="grid-column:1/-1">${T('No items match these filters.', '조건에 맞는 과정이 없습니다.')}</div>`;
 }
@@ -1682,13 +1688,34 @@ const tedTalks = () => (S.ted && S.ted.talks) || [];
 const tedTalk = id => tedTalks().find(t => t.id === id);
 // Talks from earlier years show the year too (a TED.com classic is not a recent release).
 const tedDate = s => s.slice(0, 4) === S.today.slice(0, 4) ? md(s) : s.slice(0, 4) + '/' + md(s);
+// Difficulty (26-12-15 user decision): Easy / Medium / Hard chip from the transcript's speaking rate and
+// the share of words outside the NGSL top 2,000 (`stats`, computed when a talk is added).
+const tedLevel = t => t.level ? `<span class="chip ${['', 'ok', 'accent', 'warn'][t.level]}" title="${esc(T('Speaking rate and share of rare words', '말 속도와 어려운 단어 비율 기준'))}">${T(LV[t.level][0], LV[t.level][1])}</span>` : '';
+// TED tab in the catalog: topic tabs (`topics` in ted.json) and a date / easiest-first sort.
+function tedList(filtered) {
+  let ts = tedTalks();
+  if (!filtered) return ts;
+  if (S.cat.tedTopic !== 'all') ts = ts.filter(t => t.topic === S.cat.tedTopic);
+  if (S.cat.tedSort === 'easy') ts = [...ts].sort((a, b) => (a.level || 9) - (b.level || 9) || (a.stats ? a.stats.wpm : 999) - (b.stats ? b.stats.wpm : 999));
+  return ts;
+}
+function drawTedBar() {
+  const bar = document.getElementById('tedBar'); if (!bar) return;
+  if (S.cat.type !== 'ted') { bar.innerHTML = ''; bar.className = ''; return; }
+  const tops = (S.ted && S.ted.topics) || [], all = tedTalks();
+  bar.className = 'ted-bar';
+  bar.innerHTML = `<div class="ted-seg" role="group" aria-label="${T('Topic', '주제')}">${[['all', T('All', '전체'), all.length], ...tops.map(x => [x.k, x.title, all.filter(t => t.topic === x.k).length])].map(([v, l, n]) => `<button type="button" data-ttopic="${esc(v)}" aria-pressed="${S.cat.tedTopic === v}">${esc(l)}<span class="n">${n}</span></button>`).join('')}</div>
+    <div class="ted-seg" role="group" aria-label="${T('Sort', '정렬')}">${[['date', T('By date', '공개일 순')], ['easy', T('Easiest first', '쉬운 순')]].map(([v, l]) => `<button type="button" data-tsort="${v}" aria-pressed="${S.cat.tedSort === v}">${l}</button>`).join('')}</div>`;
+  bar.querySelectorAll('[data-ttopic]').forEach(b => b.addEventListener('click', () => { S.cat.tedTopic = b.dataset.ttopic; drawCatalog(); }));
+  bar.querySelectorAll('[data-tsort]').forEach(b => b.addEventListener('click', () => { S.cat.tedSort = b.dataset.tsort; drawCatalog(); }));
+}
 function tedCard(t) {
   return `<article class="ccard">
     <a href="#${t.id}" tabindex="-1" aria-hidden="true">${thumb('TED', T('TALK', '강연'), 'ted')}</a>
     <div class="ccard-title"><a class="t" href="#${t.id}">${esc(T(t.title, t.titleKo))}</a><a class="btn sm primary" href="#${t.id}">${T('Open', '보기')}</a></div>
     <div class="meta"><span>${esc(t.speaker)}</span><span class="sep"></span><span>${esc(t.length)}</span><span class="sep"></span><span>${t.words.length} ${T('terms', '단어')}</span></div>
     <p class="desc">${esc(t.summary)}</p>
-    <div class="foot-row"><span class="pill ted">TED</span><span class="small muted">${tedDate(t.published)} ${T('release', '공개')}</span></div>
+    <div class="foot-row"><span class="ted-foot"><span class="pill ted">TED</span>${tedLevel(t)}</span><span class="small muted">${tedDate(t.published)} ${T('release', '공개')}</span></div>
   </article>`;
 }
 function tedTags(w) {
@@ -1708,7 +1735,7 @@ async function viewTed(id) {
       <span class="eyebrow">${esc(t.show)} · ${tedDate(t.published)} ${T('release', '공개')}</span>
       <h1 class="ted-title">${esc(t.title)}</h1>
       <p class="muted">${esc(t.titleKo)} · <b>${esc(t.speaker)}</b> (${esc(t.role)})</p>
-      <div class="ted-meta small muted"><span>${esc(t.event)}</span><span>${T('Length', '강연 길이')} ${esc(t.length)}</span><span>${T('Terms', '단어')} ${t.words.length}${T('', '개')}</span></div>
+      <div class="ted-meta small muted"><span>${esc(t.event)}</span><span>${T('Length', '강연 길이')} ${esc(t.length)}</span><span>${T('Terms', '단어')} ${t.words.length}${T('', '개')}</span>${t.stats ? `<span>${tedLevel(t)} ${T(`${t.stats.wpm} words/min · ${t.stats.rare}% rare words`, `말 속도 분당 ${t.stats.wpm}단어 · 어려운 단어 ${t.stats.rare}%`)}</span>` : ''}</div>
       <p>${esc(t.summary)}</p>
       <div class="row"><a class="btn" href="${esc(t.talkUrl)}" target="_blank" rel="noopener">${T('Talk page', 'TED 강연 페이지')}</a></div>
       <p class="small muted">${esc(t.range)}</p>
