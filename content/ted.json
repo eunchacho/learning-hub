@@ -2846,6 +2846,883 @@
       "transcriptSrc": "TED Talks Daily (TED) · 자동 전사 HappyScribe · CC BY-NC-ND 4.0"
     },
     {
+      "id": "ted04",
+      "title": "Want someone to change? Ask this question",
+      "titleKo": "누군가 바뀌기를 바란다면 이 질문을 하세요",
+      "speaker": "Philip Jameson",
+      "role": "경영 컨설턴트",
+      "event": "TED at BCG (2026년)",
+      "published": "2026-12-11",
+      "length": "6:04",
+      "show": "TED Talks Daily",
+      "talkUrl": "https://www.ted.com/talks/philip_jameson_want_someone_to_change_ask_this_question",
+      "range": "시점은 TED 강연 영상 기준이에요(팟캐스트에서는 03:37 부터 강연이에요).",
+      "summary": "동료에게 새 방식을 권해도 바뀌지 않는 이유를 다뤄요. 꿈꾸는 사람은 \"좋은 방식인데 왜 안 하겠어?(Why wouldn't)\"라고 묻고, 탐정형은 \"실제로 무엇 때문에 안 할까?(Why won't)\"라고 물어요. Jameson 은 탐정형이 더 좋은 결과를 낸다며, 지식 · 기술 부족, 시간 · 자원 같은 걸림돌, 잃을 것에 대한 걱정을 직접 물어 찾아내고 없애라고 제안해요.",
+      "notes": [],
+      "groups": [
+        {
+          "k": "toeic",
+          "title": "토익 빈출 단어",
+          "desc": "TSL(토익 단어 목록) · NGSL 상위 단어 중 비즈니스 지문에 자주 나오는 단어예요. 먼저 보세요."
+        },
+        {
+          "k": "talk",
+          "title": "강연 이해용 단어",
+          "desc": "토익에는 덜 나오지만 이 강연을 이해하는 데 필요한 단어예요."
+        },
+        {
+          "k": "phrase",
+          "title": "표현",
+          "desc": "두 단어 이상이 묶여 한 뜻이 되는 표현이에요."
+        }
+      ],
+      "words": [
+        {
+          "id": "ted04-001",
+          "g": "toeic",
+          "word": "pitch",
+          "pos": "v",
+          "meaning": "(아이디어 · 상품을) 제안하다, 홍보하다",
+          "time": "00:00",
+          "ngsl": 2057,
+          "example": {
+            "en": "He was always pitching new ideas to his team",
+            "ko": "그는 늘 팀에 새 아이디어를 제안했다"
+          },
+          "hit": "pitching"
+        },
+        {
+          "id": "ted04-002",
+          "g": "phrase",
+          "word": "take up",
+          "pos": "phr",
+          "meaning": "(제안 · 아이디어를) 받아들이다",
+          "time": "00:00",
+          "example": {
+            "en": "his team didn't seem to take up those ideas very often",
+            "ko": "팀은 그 아이디어를 자주 받아들이지 않는 것 같았다"
+          },
+          "hit": "take up"
+        },
+        {
+          "id": "ted04-003",
+          "g": "phrase",
+          "word": "stay with",
+          "pos": "phr",
+          "meaning": "(말 · 기억이) ~에게 오래 남다",
+          "time": "00:00",
+          "example": {
+            "en": "he said something that stayed with me",
+            "ko": "그는 내 기억에 오래 남은 말을 했다"
+          },
+          "hit": "stayed with"
+        },
+        {
+          "id": "ted04-004",
+          "g": "toeic",
+          "word": "consultant",
+          "pos": "n",
+          "meaning": "컨설턴트, 자문 위원",
+          "time": "00:24",
+          "mod": "d02 consultant",
+          "example": {
+            "en": "In my work as a consultant",
+            "ko": "컨설턴트로 일하면서"
+          },
+          "hit": "consultant"
+        },
+        {
+          "id": "ted04-005",
+          "g": "toeic",
+          "word": "colleague",
+          "pos": "n",
+          "meaning": "동료",
+          "time": "00:24",
+          "ngsl": 1251,
+          "example": {
+            "en": "I've watched people ask their colleagues to change",
+            "ko": "사람들이 동료에게 바뀌어 달라고 요청하는 것을 봐 왔다"
+          },
+          "hit": "colleagues"
+        },
+        {
+          "id": "ted04-006",
+          "g": "toeic",
+          "word": "input",
+          "pos": "n",
+          "meaning": "입력 자료, 투입 정보; 의견",
+          "time": "00:24",
+          "ngsl": 2079,
+          "example": {
+            "en": "use these new inputs in your demand forecast",
+            "ko": "수요 예측에 이 새 입력 자료를 쓰다"
+          },
+          "hit": "inputs"
+        },
+        {
+          "id": "ted04-007",
+          "g": "phrase",
+          "word": "demand forecast",
+          "pos": "phr",
+          "meaning": "수요 예측",
+          "time": "00:24",
+          "example": {
+            "en": "use these new inputs in your demand forecast",
+            "ko": "수요 예측에 이 새 입력 자료를 쓰다"
+          },
+          "hit": "demand forecast"
+        },
+        {
+          "id": "ted04-008",
+          "g": "toeic",
+          "word": "succeed",
+          "pos": "v",
+          "meaning": "성공하다",
+          "time": "00:24",
+          "mod": "d03 successful",
+          "example": {
+            "en": "Why do some asks succeed when other asks fail?",
+            "ko": "왜 어떤 요청은 성공하고 어떤 요청은 실패할까?"
+          },
+          "hit": "succeed"
+        },
+        {
+          "id": "ted04-009",
+          "g": "phrase",
+          "word": "interact with",
+          "pos": "phr",
+          "meaning": "~와 교류하다, 상호 작용하다",
+          "time": "00:24",
+          "example": {
+            "en": "After years of interacting with business leaders",
+            "ko": "여러 해 동안 기업 리더들과 교류한 끝에"
+          },
+          "hit": "interacting with"
+        },
+        {
+          "id": "ted04-010",
+          "g": "toeic",
+          "word": "coworker",
+          "pos": "n",
+          "meaning": "동료",
+          "time": "01:11",
+          "example": {
+            "en": "There are two types of people who want their coworkers to change",
+            "ko": "동료가 바뀌기를 바라는 사람은 두 유형이 있다"
+          },
+          "hit": "coworkers"
+        },
+        {
+          "id": "ted04-011",
+          "g": "toeic",
+          "word": "passionate",
+          "pos": "a",
+          "meaning": "열정적인",
+          "time": "01:11",
+          "example": {
+            "en": "Dreamers have a passionate belief",
+            "ko": "꿈꾸는 사람은 열정적인 믿음을 갖고 있다"
+          },
+          "hit": "passionate"
+        },
+        {
+          "id": "ted04-012",
+          "g": "talk",
+          "word": "self-evident",
+          "pos": "a",
+          "meaning": "자명한, 설명이 필요 없는",
+          "time": "01:11",
+          "example": {
+            "en": "They think the benefits are self-evident",
+            "ko": "그들은 장점이 자명하다고 생각한다"
+          },
+          "hit": "self-evident"
+        },
+        {
+          "id": "ted04-013",
+          "g": "toeic",
+          "word": "comprehend",
+          "pos": "v",
+          "meaning": "이해하다",
+          "time": "01:11",
+          "mod": "d03 comprehensive",
+          "example": {
+            "en": "they struggle to comprehend that anyone else would see it differently",
+            "ko": "다른 사람이 다르게 볼 수 있다는 것을 이해하기 어려워한다"
+          },
+          "hit": "comprehend"
+        },
+        {
+          "id": "ted04-014",
+          "g": "toeic",
+          "word": "barrier",
+          "pos": "n",
+          "meaning": "장벽, 걸림돌",
+          "time": "01:11",
+          "ngsl": 2402,
+          "example": {
+            "en": "there are too many barriers in their way",
+            "ko": "앞길에 걸림돌이 너무 많다"
+          },
+          "hit": "barriers"
+        },
+        {
+          "id": "ted04-015",
+          "g": "phrase",
+          "word": "get caught up in",
+          "pos": "phr",
+          "meaning": "~에 사로잡히다, 휩쓸리다",
+          "time": "01:11",
+          "example": {
+            "en": "Detectives don't get caught up in their own feelings",
+            "ko": "탐정형은 자기 감정에 사로잡히지 않는다"
+          },
+          "hit": "get caught up in"
+        },
+        {
+          "id": "ted04-016",
+          "g": "toeic",
+          "word": "investigate",
+          "pos": "v",
+          "meaning": "조사하다",
+          "time": "01:11",
+          "ngsl": 1533,
+          "example": {
+            "en": "they investigate the frictions",
+            "ko": "그들은 걸림돌을 조사한다"
+          },
+          "hit": "investigate"
+        },
+        {
+          "id": "ted04-017",
+          "g": "talk",
+          "word": "friction",
+          "pos": "n",
+          "meaning": "마찰, (일을 더디게 하는) 걸림돌",
+          "time": "01:11",
+          "example": {
+            "en": "they investigate the frictions",
+            "ko": "그들은 걸림돌을 조사한다"
+          },
+          "hit": "frictions"
+        },
+        {
+          "id": "ted04-018",
+          "g": "talk",
+          "word": "disincentive",
+          "pos": "n",
+          "meaning": "의욕을 꺾는 요인",
+          "time": "01:11",
+          "example": {
+            "en": "the disincentives that will prevent people from changing",
+            "ko": "사람들이 바뀌지 못하게 막는 요인"
+          },
+          "hit": "disincentives"
+        },
+        {
+          "id": "ted04-019",
+          "g": "phrase",
+          "word": "prevent ~ from -ing",
+          "pos": "phr",
+          "meaning": "~가 …하지 못하게 막다",
+          "time": "01:11",
+          "mod": "d05 preventive",
+          "example": {
+            "en": "the disincentives that will prevent people from changing",
+            "ko": "사람들이 바뀌지 못하게 막는 요인"
+          },
+          "hit": "prevent people from changing"
+        },
+        {
+          "id": "ted04-020",
+          "g": "toeic",
+          "word": "consistently",
+          "pos": "ad",
+          "meaning": "일관되게, 꾸준히",
+          "time": "01:11",
+          "example": {
+            "en": "And consistently, it's the detectives who get better results",
+            "ko": "그리고 꾸준히 더 좋은 결과를 내는 쪽은 탐정형이다"
+          },
+          "hit": "consistently"
+        },
+        {
+          "id": "ted04-021",
+          "g": "toeic",
+          "word": "chain",
+          "pos": "n",
+          "meaning": "체인(점), 연쇄",
+          "time": "02:14",
+          "ngsl": 1518,
+          "example": {
+            "en": "A hotel chain wanted its staff members to use a more modern, sophisticated tool",
+            "ko": "한 호텔 체인은 직원들이 더 현대적이고 정교한 도구를 쓰기를 원했다"
+          },
+          "hit": "chain"
+        },
+        {
+          "id": "ted04-022",
+          "g": "toeic",
+          "word": "sophisticated",
+          "pos": "a",
+          "meaning": "정교한, 세련된",
+          "time": "02:14",
+          "example": {
+            "en": "a more modern, sophisticated tool to set room prices",
+            "ko": "객실 가격을 정하는 더 현대적이고 정교한 도구"
+          },
+          "hit": "sophisticated"
+        },
+        {
+          "id": "ted04-023",
+          "g": "toeic",
+          "word": "rely",
+          "pos": "v",
+          "meaning": "(on) 의존하다",
+          "time": "02:14",
+          "mod": "d03 reliable",
+          "example": {
+            "en": "one that relied more on automation and machine learning",
+            "ko": "자동화와 기계 학습에 더 의존하는 도구"
+          },
+          "hit": "relied"
+        },
+        {
+          "id": "ted04-024",
+          "g": "toeic",
+          "word": "skeptical",
+          "pos": "a",
+          "meaning": "회의적인, 의심하는",
+          "time": "02:14",
+          "example": {
+            "en": "leaders learned that staff members were skeptical",
+            "ko": "리더들은 직원들이 회의적이라는 것을 알았다"
+          },
+          "hit": "skeptical"
+        },
+        {
+          "id": "ted04-025",
+          "g": "talk",
+          "word": "instinct",
+          "pos": "n",
+          "meaning": "직감, 본능",
+          "time": "02:14",
+          "example": {
+            "en": "improve on their own pricing instincts",
+            "ko": "자신들의 가격 책정 직감보다 낫다"
+          },
+          "hit": "instincts"
+        },
+        {
+          "id": "ted04-026",
+          "g": "phrase",
+          "word": "pull together",
+          "pos": "phr",
+          "meaning": "(사람 · 자원을) 모으다",
+          "time": "02:14",
+          "example": {
+            "en": "they pulled together the chain's most skilled, experienced staff members",
+            "ko": "체인에서 가장 숙련되고 경험 많은 직원들을 모았다"
+          },
+          "hit": "pulled together"
+        },
+        {
+          "id": "ted04-027",
+          "g": "toeic",
+          "word": "skilled",
+          "pos": "a",
+          "meaning": "숙련된",
+          "time": "02:14",
+          "example": {
+            "en": "the chain's most skilled, experienced staff members",
+            "ko": "체인에서 가장 숙련되고 경험 많은 직원들"
+          },
+          "hit": "skilled"
+        },
+        {
+          "id": "ted04-028",
+          "g": "toeic",
+          "word": "experienced",
+          "pos": "a",
+          "meaning": "경험 많은, 노련한",
+          "time": "02:14",
+          "mod": "d05 experienced",
+          "example": {
+            "en": "the chain's most skilled, experienced staff members",
+            "ko": "체인에서 가장 숙련되고 경험 많은 직원들"
+          },
+          "hit": "experienced"
+        },
+        {
+          "id": "ted04-029",
+          "g": "toeic",
+          "word": "signal",
+          "pos": "v",
+          "meaning": "알리다, 신호를 보내다",
+          "time": "02:14",
+          "ngsl": 1502,
+          "example": {
+            "en": "to signal to the organization it really was valuable",
+            "ko": "회사 전체에 그것이 정말 가치 있다고 알리려고"
+          },
+          "hit": "signal"
+        },
+        {
+          "id": "ted04-030",
+          "g": "phrase",
+          "word": "before long",
+          "pos": "phr",
+          "meaning": "머지않아, 곧",
+          "time": "02:14",
+          "example": {
+            "en": "Before long, the vast majority of staff members",
+            "ko": "머지않아 직원 대다수가"
+          },
+          "hit": "Before long"
+        },
+        {
+          "id": "ted04-031",
+          "g": "phrase",
+          "word": "the vast majority of",
+          "pos": "phr",
+          "meaning": "~의 대다수",
+          "time": "02:14",
+          "example": {
+            "en": "the vast majority of staff members who had access to the tool",
+            "ko": "도구를 쓸 수 있는 직원 대다수"
+          },
+          "hit": "vast majority"
+        },
+        {
+          "id": "ted04-032",
+          "g": "phrase",
+          "word": "have access to",
+          "pos": "phr",
+          "meaning": "~을 이용할 수 있다",
+          "time": "02:14",
+          "mod": "d03 accessible",
+          "example": {
+            "en": "staff members who had access to the tool",
+            "ko": "도구를 쓸 수 있는 직원"
+          },
+          "hit": "had access to"
+        },
+        {
+          "id": "ted04-033",
+          "g": "phrase",
+          "word": "root out",
+          "pos": "phr",
+          "meaning": "(숨은 문제를) 찾아내다, 뿌리 뽑다",
+          "time": "02:55",
+          "example": {
+            "en": "This question roots out gaps in the information",
+            "ko": "이 질문은 정보의 빈틈을 찾아낸다"
+          },
+          "hit": "roots out"
+        },
+        {
+          "id": "ted04-034",
+          "g": "toeic",
+          "word": "gap",
+          "pos": "n",
+          "meaning": "빈틈, 격차, 부족한 부분",
+          "time": "02:55",
+          "ngsl": 1767,
+          "example": {
+            "en": "gaps in the information people have about the change",
+            "ko": "사람들이 변화에 대해 가진 정보의 빈틈"
+          },
+          "hit": "gaps"
+        },
+        {
+          "id": "ted04-035",
+          "g": "phrase",
+          "word": "play one's part",
+          "pos": "phr",
+          "meaning": "제 역할을 하다",
+          "time": "02:55",
+          "example": {
+            "en": "gaps in their own ability to play their part",
+            "ko": "제 역할을 해낼 능력의 부족"
+          },
+          "hit": "play their part"
+        },
+        {
+          "id": "ted04-036",
+          "g": "talk",
+          "word": "variant",
+          "pos": "n",
+          "meaning": "변형, 다른 형태",
+          "time": "02:55",
+          "example": {
+            "en": "Here's another variant",
+            "ko": "다른 변형도 있다"
+          },
+          "hit": "variant"
+        },
+        {
+          "id": "ted04-037",
+          "g": "phrase",
+          "word": "get in one's way",
+          "pos": "phr",
+          "meaning": "~에게 방해가 되다",
+          "time": "02:55",
+          "example": {
+            "en": "What frictions will get in people's way?",
+            "ko": "어떤 걸림돌이 사람들을 방해할까?"
+          },
+          "hit": "get in people's way"
+        },
+        {
+          "id": "ted04-038",
+          "g": "toeic",
+          "word": "encourage",
+          "pos": "v",
+          "meaning": "부추기다, 장려하다",
+          "time": "02:55",
+          "ngsl": 912,
+          "example": {
+            "en": "other people are quietly encouraging them not to change at all",
+            "ko": "다른 사람들이 조용히 바뀌지 말라고 부추긴다"
+          },
+          "hit": "encouraging"
+        },
+        {
+          "id": "ted04-039",
+          "g": "toeic",
+          "word": "remove",
+          "pos": "v",
+          "meaning": "없애다, 제거하다",
+          "time": "02:55",
+          "ngsl": 1053,
+          "example": {
+            "en": "you have to remove the frictions",
+            "ko": "걸림돌을 없애야 한다"
+          },
+          "hit": "remove"
+        },
+        {
+          "id": "ted04-040",
+          "g": "toeic",
+          "word": "influential",
+          "pos": "a",
+          "meaning": "영향력 있는",
+          "time": "02:55",
+          "example": {
+            "en": "have hard conversations with those other influential people",
+            "ko": "영향력 있는 다른 사람들과 어려운 대화를 하다"
+          },
+          "hit": "influential"
+        },
+        {
+          "id": "ted04-041",
+          "g": "toeic",
+          "word": "alleviate",
+          "pos": "v",
+          "meaning": "(걱정 · 고통을) 덜어 주다, 완화하다",
+          "time": "03:48",
+          "example": {
+            "en": "alleviate their unfounded fears",
+            "ko": "근거 없는 두려움을 덜어 주다"
+          },
+          "hit": "alleviate"
+        },
+        {
+          "id": "ted04-042",
+          "g": "toeic",
+          "word": "unfounded",
+          "pos": "a",
+          "meaning": "근거 없는",
+          "time": "03:48",
+          "example": {
+            "en": "alleviate their unfounded fears",
+            "ko": "근거 없는 두려움을 덜어 주다"
+          },
+          "hit": "unfounded"
+        },
+        {
+          "id": "ted04-043",
+          "g": "phrase",
+          "word": "risk assessment",
+          "pos": "phr",
+          "meaning": "위험 평가",
+          "time": "03:48",
+          "example": {
+            "en": "the person you're asking to run the new risk assessment",
+            "ko": "새 위험 평가를 맡아 달라고 요청하는 사람"
+          },
+          "hit": "risk assessment"
+        },
+        {
+          "id": "ted04-044",
+          "g": "toeic",
+          "word": "represent",
+          "pos": "v",
+          "meaning": "의미하다, 나타내다",
+          "time": "03:48",
+          "mod": "d02 representative",
+          "example": {
+            "en": "the change represents a loss of status",
+            "ko": "그 변화는 지위를 잃는 것을 의미한다"
+          },
+          "hit": "represents"
+        },
+        {
+          "id": "ted04-045",
+          "g": "toeic",
+          "word": "status",
+          "pos": "n",
+          "meaning": "지위; (진행) 상황",
+          "time": "03:48",
+          "ngsl": 1127,
+          "example": {
+            "en": "the change represents a loss of status",
+            "ko": "그 변화는 지위를 잃는 것을 의미한다"
+          },
+          "hit": "status"
+        },
+        {
+          "id": "ted04-046",
+          "g": "phrase",
+          "word": "operations manager",
+          "pos": "phr",
+          "meaning": "운영 관리자",
+          "time": "03:48",
+          "example": {
+            "en": "your operations manager loves scheduling truck deliveries",
+            "ko": "운영 관리자가 트럭 배송 일정 짜는 일을 아주 좋아한다"
+          },
+          "hit": "operations manager"
+        },
+        {
+          "id": "ted04-047",
+          "g": "toeic",
+          "word": "schedule",
+          "pos": "v",
+          "meaning": "일정을 잡다",
+          "time": "03:48",
+          "ngsl": 1240,
+          "example": {
+            "en": "your operations manager loves scheduling truck deliveries",
+            "ko": "운영 관리자가 트럭 배송 일정 짜는 일을 아주 좋아한다"
+          },
+          "hit": "scheduling"
+        },
+        {
+          "id": "ted04-048",
+          "g": "toeic",
+          "word": "automated",
+          "pos": "a",
+          "meaning": "자동화된",
+          "time": "03:48",
+          "example": {
+            "en": "the change to an automated system",
+            "ko": "자동화 시스템으로 바꾸는 것"
+          },
+          "hit": "automated"
+        },
+        {
+          "id": "ted04-049",
+          "g": "talk",
+          "word": "treasured",
+          "pos": "a",
+          "meaning": "소중히 여기는",
+          "time": "03:48",
+          "example": {
+            "en": "the loss of a treasured creative activity",
+            "ko": "소중히 여기던 창의적인 일을 잃는 것"
+          },
+          "hit": "treasured"
+        },
+        {
+          "id": "ted04-050",
+          "g": "phrase",
+          "word": "keep in mind",
+          "pos": "phr",
+          "meaning": "명심하다, 기억해 두다",
+          "time": "04:48",
+          "example": {
+            "en": "here are a few tips to keep in mind",
+            "ko": "기억해 둘 몇 가지 요령이 있다"
+          },
+          "hit": "keep in mind"
+        },
+        {
+          "id": "ted04-051",
+          "g": "phrase",
+          "word": "out loud",
+          "pos": "phr",
+          "meaning": "소리 내어, (직접) 말로",
+          "time": "04:48",
+          "example": {
+            "en": "First, ask out loud",
+            "ko": "첫째, 직접 말로 물어보라"
+          },
+          "hit": "out loud"
+        },
+        {
+          "id": "ted04-052",
+          "g": "toeic",
+          "word": "complex",
+          "pos": "a",
+          "meaning": "복잡한",
+          "time": "04:48",
+          "ngsl": 1047,
+          "example": {
+            "en": "you won't find the complex barriers to change",
+            "ko": "변화를 막는 복잡한 걸림돌은 찾지 못한다"
+          },
+          "hit": "complex"
+        },
+        {
+          "id": "ted04-053",
+          "g": "toeic",
+          "word": "address",
+          "pos": "v",
+          "meaning": "(문제를) 다루다, 해결하다",
+          "time": "04:48",
+          "example": {
+            "en": "until you've addressed the simple ones",
+            "ko": "단순한 걸림돌을 해결하기 전까지는"
+          },
+          "hit": "addressed"
+        },
+        {
+          "id": "ted04-054",
+          "g": "talk",
+          "word": "moralize",
+          "pos": "v",
+          "meaning": "훈계하다, 도덕적으로 판단하다",
+          "time": "04:48",
+          "example": {
+            "en": "Finally, never moralize",
+            "ko": "마지막으로, 절대 훈계하지 마라"
+          },
+          "hit": "moralize"
+        },
+        {
+          "id": "ted04-055",
+          "g": "toeic",
+          "word": "tempting",
+          "pos": "a",
+          "meaning": "(~하고 싶은) 유혹을 느끼게 하는",
+          "time": "04:48",
+          "example": {
+            "en": "it's tempting to say that they're lazy or resistant",
+            "ko": "그들이 게으르거나 반발한다고 말하고 싶어진다"
+          },
+          "hit": "tempting"
+        },
+        {
+          "id": "ted04-056",
+          "g": "toeic",
+          "word": "resistant",
+          "pos": "a",
+          "meaning": "저항하는, 반발하는",
+          "time": "04:48",
+          "example": {
+            "en": "it's tempting to say that they're lazy or resistant",
+            "ko": "그들이 게으르거나 반발한다고 말하고 싶어진다"
+          },
+          "hit": "resistant"
+        },
+        {
+          "id": "ted04-057",
+          "g": "toeic",
+          "word": "shared",
+          "pos": "a",
+          "meaning": "공유하는, 함께 쓰는",
+          "time": "05:32",
+          "example": {
+            "en": "start using the family's shared calendar",
+            "ko": "가족 공유 달력을 쓰기 시작하다"
+          },
+          "hit": "shared"
+        },
+        {
+          "id": "ted04-058",
+          "g": "toeic",
+          "word": "update",
+          "pos": "n",
+          "meaning": "소식, 최신 정보",
+          "time": "05:32",
+          "ngsl": 1933,
+          "example": {
+            "en": "an old friend to send more life updates",
+            "ko": "오랜 친구가 근황을 더 자주 알려 주는 것"
+          },
+          "hit": "updates"
+        },
+        {
+          "id": "ted04-059",
+          "g": "toeic",
+          "word": "principle",
+          "pos": "n",
+          "meaning": "원칙",
+          "time": "05:32",
+          "ngsl": 1071,
+          "example": {
+            "en": "The same principles apply",
+            "ko": "같은 원칙이 적용된다"
+          },
+          "hit": "principles"
+        },
+        {
+          "id": "ted04-060",
+          "g": "toeic",
+          "word": "apply",
+          "pos": "v",
+          "meaning": "적용되다",
+          "time": "05:32",
+          "mod": "d01 application",
+          "example": {
+            "en": "The same principles apply",
+            "ko": "같은 원칙이 적용된다"
+          },
+          "hit": "apply"
+        }
+      ],
+      "transcript": [
+        {
+          "t": "00:00",
+          "text": "A few years ago, I was speaking with a business leader who was frustrated. He was always pitching new ideas to his team on how they could work together better and faster. But his team didn't seem to take up those ideas very often. At the end of our conversation, he said something that stayed with me. \"I don't understand why they won't just change.\""
+        },
+        {
+          "t": "00:24",
+          "text": "In my work as a consultant, I've watched people ask their colleagues to change in a million different ways. It's \"I want you to change the way you write that report,\" or \"I want you to use these new inputs in your demand forecast.\" Or sometimes, \"I want you to meet with your manager more often.\" They're different in detail, but they're the same in spirit. It's people asking other people to do things differently. Sometimes it works, and sometimes it doesn’t. But why? Why do some asks succeed when other asks fail? What's the secret to getting the people you work with to change? After years of interacting with business leaders, behavioral scientists, thousands of employees, here's what I found."
+        },
+        {
+          "t": "01:11",
+          "text": "There are two types of people who want their coworkers to change, and I call them the dreamers and the detectives. The dreamers mostly ask one question: Why wouldn’t people do it? Dreamers have a passionate belief that the new way of doing things is smarter, faster, fairer than the old way. They think the benefits are self-evident, and they struggle to comprehend that anyone else would see it differently. But often, the dreamers don't get their wish. People don't change because there are too many barriers in their way. The detectives ask a different question. Not “Why wouldn’t people do it?” but instead, “Why won’t people do it?” Detectives don't get caught up in their own feelings about why the new way of doing things is good or important. Instead, they investigate the frictions, the disincentives that will prevent people from changing. And consistently, it's the detectives who get better results. Here's one example."
+        },
+        {
+          "t": "02:14",
+          "text": "A hotel chain wanted its staff members to use a more modern, sophisticated tool to set room prices, one that relied more on automation and machine learning. But through good investigation, leaders learned that staff members were skeptical. They weren't convinced that the new tool could improve on their own pricing instincts. So they pulled together the chain's most skilled, experienced staff members and put them into an early user group for the new tool to signal to the organization it really was valuable. And it worked. Before long, the vast majority of staff members who had access to the tool were using it every week."
+        },
+        {
+          "t": "02:55",
+          "text": "In your own life, I'm sure there are things that you want other people to do differently. As a detective, you can ask, “Why won’t they do it?” in a few different ways. Here's a simple one. What knowledge and skills are people missing? This question roots out gaps in the information people have about the change and gaps in their own ability to play their part. If this is the barrier, you need to give people the information and tools that they need. Here's another variant. What frictions will get in people's way? Sometimes people feel they don't have the time or resources to do things differently. Sometimes other people are quietly encouraging them not to change at all. In these cases, you have to remove the frictions, provide time, provide resources, have hard conversations with those other influential people."
+        },
+        {
+          "t": "03:48",
+          "text": "One more for you to consider. Why won't people want to change? When people feel they don't gain anything by changing, or worse, when they feel that they have something to lose, we shouldn't be surprised when they don't change at all. When this happens, you have to help people see things differently, alleviate their unfounded fears or show how you will personally help prevent the worst of them. When you ask these questions, you learn a lot. You learn that the person you're asking to run the new risk assessment is the very same person who designed the old one. To them, the change represents a loss of status. You learn that your operations manager loves scheduling truck deliveries. To them, the change to an automated system represents the loss of a treasured creative activity. And once you've learned, you can act."
+        },
+        {
+          "t": "04:48",
+          "text": "As you get started, here are a few tips to keep in mind. First, ask out loud. It's good to imagine why people won't change, but it's much better to sit them down in a meeting or over coffee and actually ask them. Second, ask more than once. Often you won't find the complex barriers to change, like deep personal fears, until you've addressed the simple ones, like not having enough time. Finally, never moralize. When people aren't behaving the way you expect, it's tempting to say that they're lazy or resistant, but moralizing doesn’t help you get the thing that you want: a successful, sustained change."
+        },
+        {
+          "t": "05:32",
+          "text": "By the way, you can be a detective outside the workplace as well. Maybe you want your sister to start using the family's shared calendar, or an old friend to send more life updates. The same principles apply. So the next time you want someone to do something differently, remember the magic question. Don’t ask, “Why wouldn’t they do it?” Ask instead, “Why won’t they do it?” You'll be surprised how changing the question can change everything."
+        },
+        {
+          "t": "06:02",
+          "text": "Thank you."
+        }
+      ],
+      "transcriptSrc": "TED 공식 대본 (ted.com) · CC BY-NC-ND 4.0"
+    },
+    {
       "id": "ted02",
       "title": "What we can learn from parents with disabilities",
       "titleKo": "장애가 있는 부모에게서 배울 수 있는 것",
