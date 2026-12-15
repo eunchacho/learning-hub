@@ -1680,13 +1680,15 @@ async function loadTed() {
 }
 const tedTalks = () => (S.ted && S.ted.talks) || [];
 const tedTalk = id => tedTalks().find(t => t.id === id);
+// Talks from earlier years show the year too (a TED.com classic is not a recent release).
+const tedDate = s => s.slice(0, 4) === S.today.slice(0, 4) ? md(s) : s.slice(0, 4) + '/' + md(s);
 function tedCard(t) {
   return `<article class="ccard">
     <a href="#${t.id}" tabindex="-1" aria-hidden="true">${thumb('TED', T('TALK', '강연'), 'ted')}</a>
     <div class="ccard-title"><a class="t" href="#${t.id}">${esc(T(t.title, t.titleKo))}</a><a class="btn sm primary" href="#${t.id}">${T('Open', '보기')}</a></div>
     <div class="meta"><span>${esc(t.speaker)}</span><span class="sep"></span><span>${esc(t.length)}</span><span class="sep"></span><span>${t.words.length} ${T('terms', '단어')}</span></div>
     <p class="desc">${esc(t.summary)}</p>
-    <div class="foot-row"><span class="pill ted">TED</span><span class="small muted">${md(t.published)} ${T('release', '공개')}</span></div>
+    <div class="foot-row"><span class="pill ted">TED</span><span class="small muted">${tedDate(t.published)} ${T('release', '공개')}</span></div>
   </article>`;
 }
 function tedTags(w) {
@@ -1703,7 +1705,7 @@ async function viewTed(id) {
   if (!hasTr) f.tab = 'words';
   view().innerHTML = `<div class="stack">
     <section class="card stack">
-      <span class="eyebrow">${esc(t.show)} · ${md(t.published)} ${T('release', '공개')}</span>
+      <span class="eyebrow">${esc(t.show)} · ${tedDate(t.published)} ${T('release', '공개')}</span>
       <h1 class="ted-title">${esc(t.title)}</h1>
       <p class="muted">${esc(t.titleKo)} · <b>${esc(t.speaker)}</b> (${esc(t.role)})</p>
       <div class="ted-meta small muted"><span>${esc(t.event)}</span><span>${T('Length', '강연 길이')} ${esc(t.length)}</span><span>${T('Terms', '단어')} ${t.words.length}${T('', '개')}</span></div>
