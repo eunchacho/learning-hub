@@ -224,6 +224,8 @@ main.full{padding-block:0 64px}
 .ted-seg .n{opacity:.75;font-size:.85em;margin-left:2px}
 .ted-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;margin-bottom:12px}
 .ted-bar .ted-seg button{min-height:32px}
+/* wide layout: the TED bar sits on the same band as the filter header (.f-head: 12px padding + .8rem button line) */
+@media (min-width:861px){:root:not([data-layout="compact"]) .ted-bar{margin-top:-20px;min-height:calc(.8rem * 1.6 + 32px)}}
 .ccard .foot-row .ted-foot{display:flex;align-items:center;gap:6px}
 .ted-filter input[type=search]{flex:1;min-width:160px}
 .ted-tbl tr[data-id]{cursor:pointer}
