@@ -246,6 +246,16 @@ main.full{padding-block:0 64px}
 .ted-para .ted-who{display:block;font-family:var(--font-ui);font-size:.78rem;font-weight:600;color:var(--accent)}
 .ted-hl{border:0;background:none;padding:0 1px;margin:0;font:inherit;color:inherit;line-height:inherit;cursor:pointer;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:4px;border-radius:3px}
 .ted-hl[aria-expanded="true"],.ted-hl.flash{background:var(--accent-soft);color:var(--accent)}
+.ted-mk{border:0;padding:0 1px;margin:0;font:inherit;color:inherit;line-height:inherit;cursor:pointer;background:var(--warn-soft);border-radius:3px}
+.ted-hl.mk{background:var(--warn-soft)}
+.ted-mk[aria-expanded="true"],.ted-mk.flash,.ted-hl.mk[aria-expanded="true"]{box-shadow:0 0 0 2px var(--warn)}
+.ted-hl,.ted-mk{-webkit-user-select:text;user-select:text}
+.ted-script.pen .ted-txt{cursor:text}
+.ted-pen{position:sticky;bottom:calc(var(--nav-bottom,0px) + env(safe-area-inset-bottom,0px) + 8px);z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:8px 12px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);max-width:72ch}
+.ted-pen [data-pen][aria-pressed="true"]{background:var(--warn-soft);border-color:var(--warn);color:var(--text)}
+.ted-pen .hint{flex-basis:100%}
+.ted-pop-tools{gap:8px;align-items:center}
+.ted-tbl tr.ted-pend td.ted-w{color:var(--muted)}
 .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
 .tbl-wrap{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:.92rem}
@@ -587,6 +597,7 @@ ul.clean{margin:0;padding-left:1.2em;display:grid;gap:4px}
 @media (prefers-reduced-motion:reduce){.fc > .fc-front,.fc > .wcard{animation:none}}
 :root[data-layout="compact"] .fc-nav{position:sticky;bottom:calc(var(--nav-bottom,0px) + env(safe-area-inset-bottom,0px));z-index:5;background:var(--surface);padding-block:10px;margin-inline:-4px;padding-inline:4px}
 :root[data-layout="compact"] body:not(.in-player) .fc-nav{--nav-bottom:66px}
+:root[data-layout="compact"] body:not(.in-player) .ted-pen{--nav-bottom:66px}
 :root[data-layout="compact"] .fc-nav{grid-template-columns:repeat(3,minmax(0,1fr))}
 :root[data-layout="compact"] .fc-nav > *{justify-self:stretch}
 :root[data-layout="compact"] .fc-nav .btn{min-height:52px;width:100%;white-space:normal;line-height:1.25}
@@ -782,7 +793,7 @@ function buildSchedule() {
 /* ---------- state ---------- */
 const S = {
   skin: 'work', today: ds(new Date()), schedule: buildSchedule(), index: null, days: {},
-  srs: {}, wrong: {}, modules: {}, logs: {}, storeMode: 'loading', stale: false, tts: null, busy: false, kbd: null,
+  srs: {}, wrong: {}, modules: {}, logs: {}, marks: {}, sample: null, storeMode: 'loading', stale: false, tts: null, busy: false, kbd: null,
   cat: {type: 'all', q: '', curr: [], status: [], week: [], openGroups: ['curr', 'status'], panel: false, tedTopic: 'all', tedSort: 'date'},
   navOpen: window.innerWidth >= 960, layout: 'auto',
 };
@@ -799,7 +810,7 @@ const clearTimers = () => { timers.forEach(clearInterval); timers = []; };
 function toast(msg) { const t = document.createElement('div'); t.className = 'toast'; t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 3200); }
 
 /* ---------- storage ---------- */
-const COLS = ['srs', 'wrong', 'modules', 'logs', 'diag', 'fixes'];
+const COLS = ['srs', 'wrong', 'modules', 'logs', 'diag', 'fixes', 'marks'];
 const LKEY = 'enablement-hub-v1';
 /* Storage, three modes:
    - db:    inside claude.ai (Artifact database, synced by the Claude account)
@@ -1725,13 +1736,93 @@ function tedTags(w) {
   const mod = w.mod ? w.mod.split(' ') : null;
   return `<span class="ted-tags">${w.tsl ? `<span class="chip ok" title="${T('TOEIC Service List rank', '토익 단어 목록(TSL) 순위')}">TSL ${w.tsl}</span>` : ''}${mod ? `<a class="chip accent" href="#${mod[0]}" title="${esc(T('Taught in module', '모듈에서 배운 단어') + ': ' + mod[1])}">${T('Module', '')} ${+mod[0].slice(1)}${T('', '일차')} ${esc(mod[1])}</a>` : ''}</span>`;
 }
+/* Highlighter (26-12-15 user request): in the transcript the learner marks words they do not know.
+   A mark is a document in `marks`: {talk, p (paragraph index), s, e (offsets in that paragraph), text, t, date, card?}.
+   A mark on a term that already has a card shows that card. Any other mark gets its own card in the same format:
+   inside claude.ai the page asks Claude (`sample`) when the highlighter is turned off; elsewhere the card waits
+   for the next Claude session, which writes `card` into the mark. Removing a mark keeps the document with removed: true. */
+const tedMarks = id => Object.entries(S.marks || {}).filter(([, m]) => m && m.talk === id && !m.removed)
+  .map(([k, m]) => ({...m, id: k})).sort((a, b) => a.p - b.p || a.s - b.s);
+// Where each card term's `hit` sits in its paragraph (searched from where its quoted phrase starts).
+function tedHits(t) {
+  if (t._hits) return t._hits;
+  t._hits = t.transcript.map(p => {
+    const L = p.text.toLowerCase(), rs = [];
+    t.words.filter(w => w.time === p.t && w.hit).forEach(w => {
+      const from = Math.max(0, L.indexOf(w.example.en.toLowerCase())), i = L.indexOf(w.hit.toLowerCase(), from);
+      if (i >= 0) rs.push({i, e: i + w.hit.length, w});
+    });
+    rs.sort((a, b) => a.i - b.i);
+    return rs.filter((r, k) => !k || r.i >= rs[k - 1].e);
+  });
+  return t._hits;
+}
+function markRange(t, m) {
+  const p = t.transcript[m.p]; if (!p) return null;
+  if (p.text.slice(m.s, m.e) === m.text) return {s: m.s, e: m.e};
+  const i = p.text.indexOf(m.text); return i >= 0 ? {s: i, e: i + m.text.length} : null;
+}
+const markHit = (t, m) => { const r = markRange(t, m); return r && (tedHits(t)[m.p] || []).find(h => h.i < r.e && h.e > r.s); };
+// The card a mark shows: the talk's own card when the mark is on one, else the mark's card (null while pending).
+function markCard(t, m) {
+  const h = markHit(t, m); if (h) return h.w;
+  return m.card ? {...m.card, id: 'mk-' + m.id, time: (t.transcript[m.p] || {}).t || ''} : null;
+}
+function sentenceOf(text, s, e) {
+  const re = /[.!?]["”’)]*\s+/g; let a = 0, b = text.length, x;
+  while ((x = re.exec(text))) { const end = x.index + x[0].length; if (end <= s) a = end; else if (x.index >= e) { b = x.index + x[0].trimEnd().length; break; } }
+  return text.slice(a, b).trim();
+}
+async function tedMakeCards(t) {
+  if (!S.sample || S.tedMaking) return 0;
+  const ms = tedMarks(t.id).filter(m => !m.card && !markHit(t, m) && markRange(t, m));
+  if (!ms.length) return 0;
+  S.tedMaking = true; toast(`표시한 단어 ${ms.length}개의 카드를 만드는 중입니다`);
+  const ctx = ms.map(m => { const r = markRange(t, m), text = t.transcript[m.p].text; return {r, text, hit: text.slice(r.s, r.e), sent: sentenceOf(text, r.s, r.e)}; });
+  const prompt = `You write vocabulary cards for a Korean adult preparing for the TOEIC (target score 800). While reading the transcript of the TED talk "${t.title}", the learner highlighted the words below. For each item write one card for the sense used in its sentence.
+Return JSON only: {"cards":[{"k":item number,"word":"dictionary form (verbs in base form, nouns singular); for a multi-word expression its base form","pos":"one of n, v, a, ad, prep, conj, phr (phr for a multi-word expression)","meaning":"Korean meaning of this sense as used in the sentence, short, ending in a noun or -다 form; at most two senses joined by ', '","en":"a short part of the sentence, 4 to 12 words, copied character for character, that contains the highlighted text","ko":"natural Korean translation of en, short, ending in a noun or -다 form","g":"toeic if the word is common in business English or TOEIC passages, otherwise talk"}]}
+Items:
+${ctx.map((c, k) => `${k + 1}. highlighted: ${JSON.stringify(c.hit)} | sentence: ${JSON.stringify(c.sent)}`).join('\n')}`;
+  let n = 0;
+  try {
+    const v = await S.sample.json(prompt, {modelTier: 'default'});
+    const cards = (v && Array.isArray(v.cards)) ? v.cards : [];
+    const mods = Object.values(S.days).flatMap(d => d.words || []);
+    ms.forEach((m, k) => {
+      const c = cards.find(x => +x.k === k + 1), cur = S.marks[m.id];
+      if (!c || !c.word || !c.meaning || !cur || cur.removed) return;
+      const {text, hit, sent} = ctx[k], word = String(c.word).trim();
+      let en = String(c.en || '').trim(), ko = String(c.ko || '').trim();
+      const at = text.toLowerCase().indexOf(en.toLowerCase());
+      if (!en || at < 0 || !en.toLowerCase().includes(hit.toLowerCase())) { en = sent; ko = ''; } else en = text.slice(at, at + en.length);
+      const multi = /\s/.test(word);
+      const card = {word, pos: multi ? 'phr' : (POS[c.pos] ? c.pos : 'n'), meaning: String(c.meaning).trim(), example: {en, ko}, hit, g: multi ? 'phrase' : c.g === 'toeic' ? 'toeic' : 'talk', auto: true};
+      const tw = (S.tsl || []).find(x => x.word.toLowerCase() === word.toLowerCase()); if (tw && !multi) { card.tsl = tw.tsl; card.g = 'toeic'; }
+      const mw = mods.find(x => x.word.toLowerCase() === word.toLowerCase()); if (mw) card.mod = mw.id.slice(0, 3) + ' ' + mw.word;
+      Store.put('marks', m.id, {...cur, card}); n++;
+    });
+    toast(n ? `카드 ${n}개를 만들었습니다` : '카드를 만들지 못했습니다. 잠시 후 다시 시도해 주세요');
+  } catch (e) {
+    if (e && e.code === 'not_granted') { S.sample = null; toast('Claude 호출이 허용되지 않아 카드는 다음 Claude 세션에서 만듭니다'); }
+    else toast(e && e.code === 'rate_limited' ? '요청이 많아 카드를 만들지 못했습니다. 잠시 후 카드 만들기를 다시 눌러 주세요' : '카드를 만들지 못했습니다. 잠시 후 다시 시도해 주세요');
+  } finally { S.tedMaking = false; }
+  return n;
+}
 async function viewTed(id) {
   await loadTed();
   const t = tedTalk(id);
   if (!t) { view().innerHTML = `<div class="empty" style="margin-top:24px">${T('Talk not found.', '없는 강연입니다.')} <a href="#catalog">${T('Catalog', '전체 과정')}</a></div>`; return; }
   const f = S.tedF || (S.tedF = {g: 'all', mod: false, q: '', tab: 'words'});
-  const G = t.groups || [], cnt = k => k === 'all' ? t.words.length : t.words.filter(w => w.g === k).length;
-  const hasTr = !!(t.transcript && t.transcript.length);
+  f.pen = false;
+  const G = t.groups || [], hasTr = !!(t.transcript && t.transcript.length);
+  // Terms: the talk's cards plus the cards made from the learner's marks.
+  const allWords = () => {
+    const own = tedMarks(t.id).filter(m => m.card && !markHit(t, m)).map(m => markCard(t, m));
+    return [...t.words, ...own].map((w, k) => [w, k]).sort((a, b) => (a[0].time < b[0].time ? -1 : a[0].time > b[0].time ? 1 : a[1] - b[1])).map(x => x[0]);
+  };
+  // My marks: one item per mark, the card it shows or the mark itself while its card is pending.
+  const mine = () => { const seen = new Set(); return tedMarks(t.id).map(m => ({m, w: markCard(t, m)})).filter(x => !x.w || !seen.has(x.w.id) && seen.add(x.w.id)); };
+  const cnt = k => k === 'mine' ? mine().length : k === 'all' ? allWords().length : allWords().filter(w => w.g === k).length;
   if (!hasTr) f.tab = 'words';
   view().innerHTML = `<div class="stack">
     <section class="card stack">
@@ -1743,30 +1834,57 @@ async function viewTed(id) {
       <div class="row"><a class="btn" href="${esc(t.talkUrl)}" target="_blank" rel="noopener">${T('Talk page', 'TED 강연 페이지')}</a></div>
       <p class="small muted">${esc(t.range)}</p>
     </section>
-    ${hasTr ? `<div class="ted-seg" role="group" aria-label="${T('View', '보기')}">${[['words', T('Terms', '단어 목록'), t.words.length], ['script', T('Transcript', '대본 전문'), null]].map(([v, l, n]) => `<button type="button" data-tab="${v}" aria-pressed="${f.tab === v}">${l}${n ? `<span class="n">${n}</span>` : ''}</button>`).join('')}</div>` : ''}
+    ${hasTr ? `<div class="ted-seg" role="group" aria-label="${T('View', '보기')}">${[['words', T('Terms', '단어 목록'), allWords().length], ['script', T('Transcript', '대본 전문'), null]].map(([v, l, n]) => `<button type="button" data-tab="${v}" aria-pressed="${f.tab === v}">${l}${n ? `<span class="n">${n}</span>` : ''}</button>`).join('')}</div>` : ''}
     <section class="card stack" id="tedBox"></section>
     ${(t.notes || []).length ? `<details class="disc"><summary>${T('Transcript notes', '대본 메모 (자동 인식 오류)')}</summary><ul class="clean" style="margin-top:10px">${t.notes.map(n => `<li class="small">${esc(n)}</li>`).join('')}</ul></details>` : ''}
     ${footHTML()}</div>`;
   const box = document.getElementById('tedBox');
-  const list = () => t.words.filter(w => (f.g === 'all' || w.g === f.g) && (!f.mod || w.mod)
-    && (!f.q || (w.word + ' ' + w.meaning + ' ' + w.example.en).toLowerCase().includes(f.q.toLowerCase())));
+  const tabCount = () => { const n = view().querySelector('[data-tab="words"] .n'); if (n) n.textContent = allWords().length; };
+  // Pop-up for a mark: its card, or a pending note with a dictionary link; both can remove the mark.
+  const markPop = m => {
+    const w = markCard(t, m);
+    const tools = `<div class="row ted-pop-tools">${w ? tedTags(w) : ''}<button class="btn sm ghost" type="button" data-unmark="${esc(m.id)}">${T('Remove mark', '표시 지우기')}</button></div>`;
+    if (w) return wordCard(w) + tools;
+    return `<article class="wcard"><header class="w-head"><span class="w">${esc(m.text)}</span></header>
+      <p class="muted small">${S.sample ? T('No card yet.', '아직 카드를 만들지 않았어요.') : T('The card will be made at the next Claude session.', '카드 준비 중이에요. claude.ai 학습 사이트에서 열거나 다음 Claude 세션에서 만들어져요.')}</p>
+      <div class="row">${S.sample ? `<button class="btn sm primary" type="button" data-make>${T('Make cards', '카드 만들기')}</button>` : ''}<a class="btn sm" href="https://en.dict.naver.com/#/search?query=${encodeURIComponent(m.text)}" target="_blank" rel="noopener">${T('Dictionary', '사전에서 보기')}</a></div></article>` + tools;
+  };
+  const unmark = mid => { const m = S.marks[mid]; if (m) Store.put('marks', mid, {...m, removed: true}); };
+  const redraw = () => { const y2 = window.scrollY; setTab(f.tab); window.scrollTo(0, y2); };
+  const make = async () => { const n = await tedMakeCards(t); if (n && route() === id) redraw(); };
+  box.addEventListener('click', e => {
+    const u = e.target.closest('[data-unmark]'); if (u) { unmark(u.dataset.unmark); redraw(); return; }
+    if (e.target.closest('[data-make]')) make();
+  });
   const drawList = () => {
     box.innerHTML = `<div class="row ted-filter">
-        <div class="ted-seg" role="group" aria-label="${T('Group', '구분')}">${[['all', T('All', '전체')], ...G.map(x => [x.k, x.title])].map(([v, l]) => `<button type="button" data-g="${v}" aria-pressed="${f.g === v}">${esc(l)}<span class="n">${cnt(v)}</span></button>`).join('')}</div>
+        <div class="ted-seg" role="group" aria-label="${T('Group', '구분')}">${[['all', T('All', '전체')], ...G.map(x => [x.k, x.title]), ['mine', T('My marks', '내가 표시한 단어')]].map(([v, l]) => `<button type="button" data-g="${v}" aria-pressed="${f.g === v}">${esc(l)}<span class="n">${cnt(v)}</span></button>`).join('')}</div>
         <label class="small"><input type="checkbox" id="tedMod" ${f.mod ? 'checked' : ''}> ${T('Module terms only', '모듈에서 배운 단어만')}</label>
         <input type="search" id="tedQ" placeholder="${T('Search terms', '단어 · 뜻 검색')}" value="${esc(f.q)}" autocomplete="off">
       </div>
       <p class="small muted" id="tedDesc"></p>
-      <div class="row"><button class="btn primary" type="button" id="tedGo"></button></div>
+      <div class="row"><button class="btn primary" type="button" id="tedGo"></button><span id="tedMk"></span></div>
       <div class="tbl-wrap"><table class="ted-tbl" id="tedT"></table></div>`;
+    const hitQ = s => !f.q || s.toLowerCase().includes(f.q.toLowerCase());
+    const items = () => (f.g === 'mine' ? mine() : allWords().filter(w => f.g === 'all' || w.g === f.g).map(w => ({w})))
+      .filter(({w, m}) => w ? (!f.mod || w.mod) && hitQ(w.word + ' ' + w.meaning + ' ' + w.example.en) : !f.mod && hitQ(m.text));
+    const cards = () => items().filter(x => x.w).map(x => x.w);
     const rows = () => {
-      const ws = list(), g = G.find(x => x.k === f.g);
-      document.getElementById('tedDesc').textContent = g ? g.desc : (S.ted.intro || '');
+      const its = items(), ws = cards(), g = G.find(x => x.k === f.g), pend = its.filter(x => !x.w).length;
+      document.getElementById('tedDesc').textContent = f.g === 'mine' ? T('Words you marked in the transcript.', '대본 전문 탭에서 형광펜으로 칠한 단어예요. 칠한 단어도 다른 단어처럼 카드로 익힐 수 있어요.') : g ? g.desc : (S.ted.intro || '');
       const go = document.getElementById('tedGo');
       go.textContent = T(`Study ${ws.length} as cards`, `카드로 익히기 (${ws.length}개)`); go.disabled = !ws.length;
+      document.getElementById('tedMk').innerHTML = pend && S.sample ? `<button class="btn" type="button" data-make>${T(`Make ${pend} cards`, `카드 만들기 (${pend}개)`)}</button>` : '';
       document.getElementById('tedT').innerHTML = `<tr><th class="num">${T('Time', '시점')}</th><th>${T('Term', '단어')}</th><th>${T('POS', '품사')}</th><th>${T('Meaning', '뜻')}</th><th>${T('In the talk', '강연 구절')}</th><th></th></tr>` +
-        (ws.map(w => `<tr data-id="${esc(w.id)}"><td class="num small">${hasTr && w.hit ? `<button type="button" class="ted-time" data-jump="${esc(w.id)}" title="${T('Show in transcript', '대본에서 보기')}">${esc(w.time)}</button>` : `<span class="muted">${esc(w.time)}</span>`}</td><td class="ted-w">${esc(w.word)}</td><td class="small">${esc(posLabel(w.pos))}</td><td>${esc(w.meaning)}</td><td class="ted-q">${esc(w.example.en)}<span class="ko">${esc(w.example.ko)}</span></td><td>${tedTags(w)}</td></tr>`).join('')
-        || `<tr><td colspan="6" class="muted">${T('No terms match.', '조건에 맞는 단어가 없습니다.')}</td></tr>`);
+        (its.map(({w, m}) => {
+          if (!w) {
+            const p = t.transcript[m.p] || {}, r = markRange(t, m);
+            return `<tr class="ted-pend" data-m="${esc(m.id)}"><td class="num small">${r ? `<button type="button" class="ted-time" data-jump="mk-${esc(m.id)}" title="${T('Show in transcript', '대본에서 보기')}">${esc(p.t)}</button>` : ''}</td><td class="ted-w">${esc(m.text)}</td><td></td><td class="small muted">${T('Card pending', '카드 준비 중')}</td><td class="ted-q">${r ? esc(sentenceOf(p.text, r.s, r.e)) : ''}</td><td></td></tr>`;
+          }
+          const jump = hasTr && w.hit;
+          return `<tr data-id="${esc(w.id)}"><td class="num small">${jump ? `<button type="button" class="ted-time" data-jump="${esc(w.id)}" title="${T('Show in transcript', '대본에서 보기')}">${esc(w.time)}</button>` : `<span class="muted">${esc(w.time)}</span>`}</td><td class="ted-w">${esc(w.word)}</td><td class="small">${esc(posLabel(w.pos))}</td><td>${esc(w.meaning)}</td><td class="ted-q">${esc(w.example.en)}${w.example.ko ? `<span class="ko">${esc(w.example.ko)}</span>` : ''}</td><td>${tedTags(w)}</td></tr>`;
+        }).join('')
+        || `<tr><td colspan="6" class="muted">${f.g === 'mine' && !f.q && !f.mod ? T('No marks yet. Turn on the highlighter in the transcript.', '아직 표시한 단어가 없어요. 대본 전문 탭에서 형광펜을 켜고 모르는 단어를 칠해 보세요.') : T('No terms match.', '조건에 맞는 단어가 없습니다.')}</td></tr>`);
     };
     rows();
     box.querySelectorAll('[data-g]').forEach(b => b.addEventListener('click', () => { f.g = b.dataset.g; box.querySelectorAll('[data-g]').forEach(x => x.setAttribute('aria-pressed', x === b)); rows(); }));
@@ -1775,16 +1893,20 @@ async function viewTed(id) {
     document.getElementById('tedT').addEventListener('click', e => {
       if (e.target.closest('a')) return;
       const j = e.target.closest('[data-jump]'); if (j) { setTab('script', j.dataset.jump); return; }
-      const tr = e.target.closest('tr[data-id]'); if (!tr) return;
+      if (e.target.closest('.ted-xrow')) return;
+      const tr = e.target.closest('tr[data-id], tr[data-m]'); if (!tr) return;
       // The card opens in a row right under the clicked term (no scrolling); clicking the term again closes it.
       const was = tr.classList.contains('on');
       box.querySelectorAll('tr.ted-xrow').forEach(x => x.remove()); box.querySelectorAll('tr.on').forEach(x => x.classList.remove('on'));
       if (was) return;
-      const w = t.words.find(x => x.id === tr.dataset.id); tr.classList.add('on');
-      tr.insertAdjacentHTML('afterend', `<tr class="ted-xrow"><td colspan="6">${wordCard(w)}</td></tr>`);
+      tr.classList.add('on');
+      const m = tr.dataset.m ? tedMarks(t.id).find(x => x.id === tr.dataset.m) : null;
+      const w = m ? null : allWords().find(x => x.id === tr.dataset.id);
+      const mk = w && f.g === 'mine' ? mine().find(x => x.w && x.w.id === w.id) : null;
+      tr.insertAdjacentHTML('afterend', `<tr class="ted-xrow"><td colspan="6">${m ? markPop(m) : mk ? markPop(mk.m) : wordCard(w)}</td></tr>`);
     });
     document.getElementById('tedGo').addEventListener('click', () => {
-      const ws = list(); if (!ws.length) return;
+      const ws = cards(); if (!ws.length) return;
       box.innerHTML = `<span class="eyebrow">TED · ${esc(t.speaker)}</span><div id="tedC"></div>`;
       cardSession(document.getElementById('tedC'), shuffle(ws), {label: T('TED terms', 'TED 단어'), onDone: r => {
         box.innerHTML = `<div class="summary"><div class="eyebrow">${T('Cards done', '카드 학습 완료')}</div><div class="row"><span class="score">${r.total}</span><span class="muted">${T('terms', '개')}</span></div>${r.again ? `<p class="small muted">${T('Cards repeated', '다시 본 횟수')} ${r.again}</p>` : ''}</div><div class="row"><button class="btn primary" type="button" id="tedBack">${T('Back to list', '목록으로')}</button></div>`;
@@ -1792,37 +1914,113 @@ async function viewTed(id) {
       }});
     });
   };
-  /* transcript: each term's `hit` is underlined in its paragraph (searched from where its quoted phrase starts) */
+  /* transcript: card terms are underlined, marks are highlighted; the two can overlap */
+  const paraHTML = pi => {
+    const text = t.transcript[pi].text, hs = tedHits(t)[pi] || [];
+    const mr = tedMarks(t.id).filter(m => m.p === pi).map(m => ({...markRange(t, m), m})).filter(x => x.s != null);
+    const pts = [...new Set([0, text.length, ...hs.flatMap(h => [h.i, h.e]), ...mr.flatMap(x => [x.s, x.e])])].sort((a, b) => a - b);
+    let out = '';
+    for (let k = 0; k < pts.length - 1; k++) {
+      const a = pts[k], b = pts[k + 1], seg = esc(text.slice(a, b));
+      const h = hs.find(x => x.i <= a && x.e >= b), x = mr.find(r => r.s <= a && r.e >= b);
+      if (h) out += `<button type="button" class="ted-hl${x ? ' mk' : ''}" data-w="${esc(h.w.id)}"${x ? ` data-m="${esc(x.m.id)}"` : ''} aria-expanded="false">${seg}</button>`;
+      else if (x) out += `<button type="button" class="ted-mk" data-m="${esc(x.m.id)}" aria-expanded="false">${seg}</button>`;
+      else out += seg;
+    }
+    return out;
+  };
+  const penBar = () => {
+    const ms = tedMarks(t.id), pend = ms.filter(m => !markCard(t, m)).length;
+    return `<button class="btn sm" type="button" data-pen aria-pressed="${!!f.pen}">${f.pen ? T('Highlighter on', '형광펜 켜짐') : T('Highlighter', '형광펜')}</button>
+      <span class="small muted">${T(`${ms.length} marked`, `표시 ${ms.length}개`)}${pend ? T(` · ${pend} cards pending`, ` · 카드 준비 중 ${pend}개`) : ''}</span>
+      ${pend && S.sample && !f.pen ? `<button class="btn sm" type="button" data-make>${T('Make cards', '카드 만들기')}</button>` : ''}
+      ${f.pen ? `<span class="small muted hint">${T('Tap or drag over words you do not know. Tap a mark again to remove it.', '모르는 단어를 누르거나 끌어서 칠해요. 칠한 곳을 다시 누르면 지워져요. 다 칠했으면 형광펜을 끄세요.')}</span>` : ''}`;
+  };
+  const WCH = /[A-Za-z0-9À-ÿ'’-]/;
+  const snap = (text, s, e) => {
+    while (s < e && !WCH.test(text[s])) s++; while (e > s && !WCH.test(text[e - 1])) e--;
+    if (s >= e) return null;
+    while (s > 0 && WCH.test(text[s - 1])) s--; while (e < text.length && WCH.test(text[e])) e++;
+    while (s < e && /['’-]/.test(text[s])) s++; while (e > s && /['’-]/.test(text[e - 1])) e--;
+    return s < e ? {s, e} : null;
+  };
+  // A new mark joins marks it overlaps or touches (only spaces between), so tapping word by word builds a phrase.
+  const addMark = (pi, s, e) => {
+    const text = t.transcript[pi].text; let ns = s, ne = e, again = true; const gone = new Set();
+    while (again) {
+      again = false;
+      for (const m of tedMarks(t.id).filter(x => x.p === pi && !gone.has(x.id))) {
+        const r = markRange(t, m); if (!r) continue;
+        const gap = r.e <= ns ? text.slice(r.e, ns) : r.s >= ne ? text.slice(ne, r.s) : '';
+        if (/^ *$/.test(gap)) { ns = Math.min(ns, r.s); ne = Math.max(ne, r.e); gone.add(m.id); again = true; }
+      }
+    }
+    gone.forEach(unmark);
+    Store.put('marks', `${t.id}-${pi}-${ns}`, {talk: t.id, p: pi, s: ns, e: ne, text: text.slice(ns, ne), t: t.transcript[pi].t, date: S.today});
+  };
   const drawScript = focusId => {
-    const marked = p => {
-      const L = p.text.toLowerCase(), rs = [];
-      t.words.filter(w => w.time === p.t && w.hit).forEach(w => {
-        const from = Math.max(0, L.indexOf(w.example.en.toLowerCase())), i = L.indexOf(w.hit.toLowerCase(), from);
-        if (i >= 0) rs.push({i, e: i + w.hit.length, w});
-      });
-      rs.sort((a, b) => a.i - b.i);
-      let out = '', at = 0;
-      rs.forEach(r => { if (r.i < at) return; out += esc(p.text.slice(at, r.i)) + `<button type="button" class="ted-hl" data-w="${esc(r.w.id)}" aria-expanded="false">${esc(p.text.slice(r.i, r.e))}</button>`; at = r.e; });
-      return out + esc(p.text.slice(at));
-    };
-    box.innerHTML = `<div class="ted-script">${t.transcript.map(p => `<div class="ted-para"><span class="ted-stamp">${esc(p.t)}</span><p>${p.who ? `<span class="ted-who">${esc(p.who)}</span>` : ''}${marked(p)}</p></div>`).join('')}</div>
+    box.innerHTML = `<div class="ted-script${f.pen ? ' pen' : ''}">${t.transcript.map((p, pi) => `<div class="ted-para"><span class="ted-stamp">${esc(p.t)}</span><p>${p.who ? `<span class="ted-who">${esc(p.who)}</span>` : ''}<span class="ted-txt" data-p="${pi}">${paraHTML(pi)}</span></p></div>`).join('')}</div>
+      <div class="ted-pen" id="tedPen">${penBar()}</div>
       <p class="small muted">${T('Source', '출처')}: ${esc(t.transcriptSrc || '')}</p>`;
-    const close = () => { box.querySelectorAll('.ted-pop').forEach(x => x.remove()); box.querySelectorAll('.ted-hl[aria-expanded="true"]').forEach(x => x.setAttribute('aria-expanded', 'false')); };
+    const sc = box.querySelector('.ted-script');
+    const refresh = pi => { const el = sc.querySelector(`.ted-txt[data-p="${pi}"]`); if (el) el.innerHTML = paraHTML(pi); document.getElementById('tedPen').innerHTML = penBar(); tabCount(); };
+    const close = () => { box.querySelectorAll('.ted-pop').forEach(x => x.remove()); box.querySelectorAll('[aria-expanded="true"]').forEach(x => x.setAttribute('aria-expanded', 'false')); };
     const open = b => {
       const was = b.getAttribute('aria-expanded') === 'true'; close(); if (was) return;
-      const w = t.words.find(x => x.id === b.dataset.w); b.setAttribute('aria-expanded', 'true');
-      b.closest('.ted-para').insertAdjacentHTML('beforeend', `<div class="ted-pop stack" style="gap:6px">${wordCard(w)}${tedTags(w)}</div>`);
+      const m = b.dataset.m ? tedMarks(t.id).find(x => x.id === b.dataset.m) : null;
+      const w = m ? null : t.words.find(x => x.id === b.dataset.w);
+      if (!m && !w) return;
+      b.setAttribute('aria-expanded', 'true');
+      b.closest('.ted-para').insertAdjacentHTML('beforeend', `<div class="ted-pop stack" style="gap:6px">${m ? markPop(m) : wordCard(w) + tedTags(w)}</div>`);
     };
-    box.querySelector('.ted-script').addEventListener('click', e => { const b = e.target.closest('.ted-hl'); if (b) open(b); });
+    const caretAt = (x, y) => {
+      if (document.caretPositionFromPoint) { const c = document.caretPositionFromPoint(x, y); return c && {node: c.offsetNode, off: c.offset}; }
+      if (document.caretRangeFromPoint) { const r = document.caretRangeFromPoint(x, y); return r && {node: r.startContainer, off: r.startOffset}; }
+      return null;
+    };
+    const offIn = (txt, node, off) => { const r = document.createRange(); r.setStart(txt, 0); r.setEnd(node, off); return r.toString().length; };
+    // Drag to mark a phrase (one paragraph at a time). Runs from click, or from pointerup when no click follows a drag.
+    const fromSel = () => {
+      const sel = window.getSelection(); if (!sel || sel.isCollapsed || !sel.rangeCount) return false;
+      const rg = sel.getRangeAt(0), el = rg.startContainer.nodeType === 1 ? rg.startContainer : rg.startContainer.parentElement, txt = el && el.closest('.ted-txt');
+      sel.removeAllRanges();
+      if (!txt || !sc.contains(txt) || !txt.contains(rg.endContainer)) return true;
+      const pi = +txt.dataset.p, r = snap(t.transcript[pi].text, offIn(txt, rg.startContainer, rg.startOffset), offIn(txt, rg.endContainer, rg.endOffset));
+      if (r) { close(); addMark(pi, r.s, r.e); refresh(pi); }
+      return true;
+    };
+    sc.addEventListener('pointerup', () => { if (f.pen) setTimeout(fromSel, 0); });
+    sc.addEventListener('click', e => {
+      if (e.target.closest('.ted-pop')) return;
+      const b = e.target.closest('.ted-hl, .ted-mk');
+      if (!f.pen) { if (b) open(b); return; }
+      if (fromSel() || e.detail > 1) return;
+      const txt = e.target.closest('.ted-txt'); if (!txt) return;
+      const pi = +txt.dataset.p, text = t.transcript[pi].text;
+      close();
+      if (b && b.dataset.m) { unmark(b.dataset.m); refresh(pi); return; }
+      if (b) { const h = (tedHits(t)[pi] || []).find(x => x.w.id === b.dataset.w); if (h) { addMark(pi, h.i, h.e); refresh(pi); } return; }
+      const c = caretAt(e.clientX, e.clientY); if (!c || !txt.contains(c.node)) return;
+      const i = offIn(txt, c.node, c.off), r = WCH.test(text[i] || '') ? snap(text, i, i + 1) : WCH.test(text[i - 1] || '') ? snap(text, i - 1, i) : null;
+      if (r) { addMark(pi, r.s, r.e); refresh(pi); }
+    });
+    box.querySelector('#tedPen').addEventListener('click', e => {
+      if (!e.target.closest('[data-pen]')) return;
+      f.pen = !f.pen; close(); sc.classList.toggle('pen', f.pen);
+      document.getElementById('tedPen').innerHTML = penBar();
+      if (!f.pen) make();
+    });
     if (focusId) {
-      const b = box.querySelector(`.ted-hl[data-w="${focusId}"]`);
+      const b = focusId.startsWith('mk-') ? box.querySelector(`[data-m="${focusId.slice(3)}"]`) : box.querySelector(`.ted-hl[data-w="${focusId}"]`);
       if (b) { b.classList.add('flash'); setTimeout(() => b.classList.remove('flash'), 1600); b.closest('.ted-para').scrollIntoView({block: 'start'}); }
     }
   };
   const setTab = (tab, focusId) => {
+    if (f.pen && tab !== 'script') { f.pen = false; make(); }
     f.tab = tab;
     view().querySelectorAll('[data-tab]').forEach(x => x.setAttribute('aria-pressed', x.dataset.tab === tab));
     if (tab === 'script') drawScript(focusId); else drawList();
+    tabCount();
   };
   view().querySelectorAll('[data-tab]').forEach(b => b.addEventListener('click', () => setTab(b.dataset.tab)));
   setTab(f.tab);
@@ -3038,8 +3236,10 @@ window.addEventListener('hashchange', stopAudio);
   await Promise.all([loadDiag(), loadAllDays(), loadTsl(), loadTed()]);
   let booted = false;
   const ttsP = (async () => { try { return window.claude?.use ? await window.claude.use('tts') : null; } catch (e) { return null; } })();
+  const sampleP = (async () => { try { return window.claude?.use ? await window.claude.use('sample') : null; } catch (e) { return null; } })();
   await Store.init(() => { if (booted) passiveRefresh(); });
   S.tts = await ttsP;
+  S.sample = await sampleP;
   if (S.tts) {
     S.tts.onState(({state}) => { document.getElementById('stopbar').hidden = state === 'idle'; });
   }
