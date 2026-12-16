@@ -769,7 +769,7 @@ const UNITS = [
   {k: 'lc', w: 'Listening Lab', f: 'LC', min: 60},
   {k: 'wrap', w: 'Module Wrap-up', f: '정리', min: 10},
 ];
-const POS = {n: ['noun', '명사'], v: ['verb', '동사'], a: ['adj.', '형용사'], ad: ['adv.', '부사'], prep: ['prep.', '전치사'], conj: ['conj.', '접속사'], phr: ['phrase', '표현']};
+const POS = {n: ['noun', '명사'], v: ['verb', '동사'], a: ['adj.', '형용사'], ad: ['adv.', '부사'], prep: ['prep.', '전치사'], conj: ['conj.', '접속사'], phr: ['phrase', '표현'], pron: ['pron.', '대명사'], det: ['det.', '한정사'], num: ['num.', '수사'], int: ['interj.', '감탄사']};
 
 const ds = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
 const pd = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
@@ -1734,7 +1734,7 @@ function tedCard(t) {
 }
 function tedTags(w) {
   const mod = w.mod ? w.mod.split(' ') : null;
-  return `<span class="ted-tags">${w.tsl ? `<span class="chip ok" title="${T('TOEIC Service List rank', '토익 단어 목록(TSL) 순위')}">TSL ${w.tsl}</span>` : ''}${mod ? `<a class="chip accent" href="#${mod[0]}" title="${esc(T('Taught in module', '모듈에서 배운 단어') + ': ' + mod[1])}">${T('Module', '')} ${+mod[0].slice(1)}${T('', '일차')} ${esc(mod[1])}</a>` : ''}</span>`;
+  return `<span class="ted-tags">${w.mt ? `<span class="chip" title="${T('Machine translation, not checked against the talk yet', '번역기로 만든 뜻이에요. 다음 Claude 세션에서 문맥에 맞게 검토해요')}">${T('Machine', '번역기 뜻')}</span>` : ''}${w.tsl ? `<span class="chip ok" title="${T('TOEIC Service List rank', '토익 단어 목록(TSL) 순위')}">TSL ${w.tsl}</span>` : ''}${mod ? `<a class="chip accent" href="#${mod[0]}" title="${esc(T('Taught in module', '모듈에서 배운 단어') + ': ' + mod[1])}">${T('Module', '')} ${+mod[0].slice(1)}${T('', '일차')} ${esc(mod[1])}</a>` : ''}</span>`;
 }
 /* Highlighter (26-12-15 user request): in the transcript the learner marks words they do not know.
    A mark is a document in `marks`: {talk, p (paragraph index), s, e (offsets in that paragraph), text, t, date, card?}.
@@ -1773,38 +1773,79 @@ function sentenceOf(text, s, e) {
   while ((x = re.exec(text))) { const end = x.index + x[0].length; if (end <= s) a = end; else if (x.index >= e) { b = x.index + x[0].trimEnd().length; break; } }
   return text.slice(a, b).trim();
 }
+// Fields every mark card gets from the site's own lists: TSL rank, module word, group.
+function cardExtras(card) {
+  const multi = card.pos === 'phr';
+  card.g = multi ? 'phrase' : card.g === 'toeic' ? 'toeic' : 'talk';
+  const tw = !multi && (S.tsl || []).find(x => x.word.toLowerCase() === card.word.toLowerCase()); if (tw) { card.tsl = tw.tsl; card.g = 'toeic'; }
+  const mw = Object.values(S.days).flatMap(d => d.words || []).find(x => x.word.toLowerCase() === card.word.toLowerCase()); if (mw) card.mod = mw.id.slice(0, 3) + ' ' + mw.word;
+  return card;
+}
+// The part of the sentence around the mark (up to 5 words each side), used as the card's example.
+function clipAround(sent, hit) {
+  const i = sent.toLowerCase().indexOf(hit.toLowerCase()); if (i < 0) return sent;
+  const pre = sent.slice(0, i).split(/\s+/).filter(Boolean), post = sent.slice(i + hit.length).split(/\s+/).filter(Boolean);
+  if (pre.length + post.length <= 10) return sent;
+  const a = pre.slice(-5).join(' '), b = post.slice(0, 5).join(' ');
+  return ((pre.length > 5 ? '… ' : '') + a + (a ? ' ' : '') + sent.slice(i, i + hit.length) + (b && !/^[,.;:!?]/.test(b) ? ' ' : '') + b + (post.length > 5 ? ' …' : '')).trim();
+}
+/* Machine translation (26-12-16 user decision): outside claude.ai the page cannot ask Claude, so a mark gets its card from
+   Google's free dictionary endpoint (word: senses by part of speech and base form; phrase around it: translation).
+   It knows no context, so these cards carry mt: true and are reviewed at the next Claude session. */
+const GT = 'https://clients5.google.com/translate_a/single?client=dict-chrome-ex&sl=en&tl=ko&hl=en&dj=1';
+const GPOS = {noun: 'n', verb: 'v', adjective: 'a', adverb: 'ad', preposition: 'prep', conjunction: 'conj', pronoun: 'pron', interjection: 'int', article: 'det', abbreviation: 'n', phrase: 'phr',
+  명사: 'n', 동사: 'v', 형용사: 'a', 부사: 'ad', 전치사: 'prep', 접속사: 'conj', 대명사: 'pron', 감탄사: 'int'};
+async function gt(q, dict) {
+  const r = await fetch(GT + (dict ? '&dt=t&dt=bd' : '&dt=t') + '&q=' + encodeURIComponent(q));
+  if (!r.ok) throw {code: r.status};
+  return r.json();
+}
+async function mtCard(hit, sent) {
+  const clip = clipAround(sent, hit), multi = /\s/.test(hit);
+  const a = await gt(hit, true), b = await gt(clip, false);
+  const tr = x => (x.sentences || []).map(s => s.trans || '').join('').trim();
+  const ds = a.dict || [], d = (/(ing|ed)$/i.test(hit) && ds.find(x => GPOS[x.pos] === 'v')) || ds[0];
+  const terms = d ? d.terms.filter(x => x.length <= 10).slice(0, 2) : [];
+  const meaning = [...new Set([...terms, tr(a)].filter(Boolean))].slice(0, 3).join(', ');
+  if (!meaning) return null;
+  return cardExtras({word: multi || !d || !d.base_form || /\s/.test(d.base_form) ? hit.toLowerCase() : d.base_form, pos: multi ? 'phr' : d ? (GPOS[d.pos] || 'n') : 'n',
+    meaning, example: {en: clip, ko: tr(b)}, hit, g: 'talk', mt: true});
+}
 async function tedMakeCards(t) {
-  if (!S.sample || S.tedMaking) return 0;
+  if (S.tedMaking) return 0;
   const ms = tedMarks(t.id).filter(m => !m.card && !markHit(t, m) && markRange(t, m));
   if (!ms.length) return 0;
   S.tedMaking = true; toast(`표시한 단어 ${ms.length}개의 카드를 만드는 중입니다`);
   const ctx = ms.map(m => { const r = markRange(t, m), text = t.transcript[m.p].text; return {r, text, hit: text.slice(r.s, r.e), sent: sentenceOf(text, r.s, r.e)}; });
-  const prompt = `You write vocabulary cards for a Korean adult preparing for the TOEIC (target score 800). While reading the transcript of the TED talk "${t.title}", the learner highlighted the words below. For each item write one card for the sense used in its sentence.
+  let n = 0;
+  const save = (m, card) => { const cur = S.marks[m.id]; if (!cur || cur.removed || cur.card) return; Store.put('marks', m.id, {...cur, card}); n++; };
+  try {
+    if (S.sample) {
+      const prompt = `You write vocabulary cards for a Korean adult preparing for the TOEIC (target score 800). While reading the transcript of the TED talk "${t.title}", the learner highlighted the words below. For each item write one card for the sense used in its sentence.
 Return JSON only: {"cards":[{"k":item number,"word":"dictionary form (verbs in base form, nouns singular); for a multi-word expression its base form","pos":"one of n, v, a, ad, prep, conj, phr (phr for a multi-word expression)","meaning":"Korean meaning of this sense as used in the sentence, short, ending in a noun or -다 form; at most two senses joined by ', '","en":"a short part of the sentence, 4 to 12 words, copied character for character, that contains the highlighted text","ko":"natural Korean translation of en, short, ending in a noun or -다 form","g":"toeic if the word is common in business English or TOEIC passages, otherwise talk"}]}
 Items:
 ${ctx.map((c, k) => `${k + 1}. highlighted: ${JSON.stringify(c.hit)} | sentence: ${JSON.stringify(c.sent)}`).join('\n')}`;
-  let n = 0;
-  try {
-    const v = await S.sample.json(prompt, {modelTier: 'default'});
-    const cards = (v && Array.isArray(v.cards)) ? v.cards : [];
-    const mods = Object.values(S.days).flatMap(d => d.words || []);
-    ms.forEach((m, k) => {
-      const c = cards.find(x => +x.k === k + 1), cur = S.marks[m.id];
-      if (!c || !c.word || !c.meaning || !cur || cur.removed) return;
-      const {text, hit, sent} = ctx[k], word = String(c.word).trim();
-      let en = String(c.en || '').trim(), ko = String(c.ko || '').trim();
-      const at = text.toLowerCase().indexOf(en.toLowerCase());
-      if (!en || at < 0 || !en.toLowerCase().includes(hit.toLowerCase())) { en = sent; ko = ''; } else en = text.slice(at, at + en.length);
-      const multi = /\s/.test(word);
-      const card = {word, pos: multi ? 'phr' : (POS[c.pos] ? c.pos : 'n'), meaning: String(c.meaning).trim(), example: {en, ko}, hit, g: multi ? 'phrase' : c.g === 'toeic' ? 'toeic' : 'talk', auto: true};
-      const tw = (S.tsl || []).find(x => x.word.toLowerCase() === word.toLowerCase()); if (tw && !multi) { card.tsl = tw.tsl; card.g = 'toeic'; }
-      const mw = mods.find(x => x.word.toLowerCase() === word.toLowerCase()); if (mw) card.mod = mw.id.slice(0, 3) + ' ' + mw.word;
-      Store.put('marks', m.id, {...cur, card}); n++;
-    });
+      const v = await S.sample.json(prompt, {modelTier: 'default'});
+      const cards = (v && Array.isArray(v.cards)) ? v.cards : [];
+      ms.forEach((m, k) => {
+        const c = cards.find(x => +x.k === k + 1); if (!c || !c.word || !c.meaning) return;
+        const {text, hit, sent} = ctx[k], word = String(c.word).trim();
+        let en = String(c.en || '').trim(), ko = String(c.ko || '').trim();
+        const at = text.toLowerCase().indexOf(en.toLowerCase());
+        if (!en || at < 0 || !en.toLowerCase().includes(hit.toLowerCase())) { en = clipAround(sent, hit); ko = ''; } else en = text.slice(at, at + en.length);
+        const multi = /\s/.test(word);
+        save(m, cardExtras({word, pos: multi ? 'phr' : (POS[c.pos] ? c.pos : 'n'), meaning: String(c.meaning).trim(), example: {en, ko}, hit, g: c.g, auto: true}));
+      });
+    } else {
+      for (let k = 0; k < ms.length; k++) {
+        const card = await mtCard(ctx[k].hit, ctx[k].sent); if (card) save(ms[k], card);
+        if (k < ms.length - 1) await new Promise(r => setTimeout(r, 250));
+      }
+    }
     toast(n ? `카드 ${n}개를 만들었습니다` : '카드를 만들지 못했습니다. 잠시 후 다시 시도해 주세요');
   } catch (e) {
-    if (e && e.code === 'not_granted') { S.sample = null; toast('Claude 호출이 허용되지 않아 카드는 다음 Claude 세션에서 만듭니다'); }
-    else toast(e && e.code === 'rate_limited' ? '요청이 많아 카드를 만들지 못했습니다. 잠시 후 카드 만들기를 다시 눌러 주세요' : '카드를 만들지 못했습니다. 잠시 후 다시 시도해 주세요');
+    if (e && e.code === 'not_granted') { S.sample = null; toast('Claude 호출이 허용되지 않아 번역기로 만듭니다. 카드 만들기를 다시 눌러 주세요'); }
+    else toast((n ? `카드 ${n}개를 만들었고 나머지는 ` : '카드를 ') + (e && (e.code === 'rate_limited' || e.code === 429) ? '요청이 많아 만들지 못했습니다. 잠시 후 카드 만들기를 다시 눌러 주세요' : '만들지 못했습니다. 인터넷 연결을 확인하고 다시 시도해 주세요'));
   } finally { S.tedMaking = false; }
   return n;
 }
@@ -1846,8 +1887,8 @@ async function viewTed(id) {
     const tools = `<div class="row ted-pop-tools">${w ? tedTags(w) : ''}<button class="btn sm ghost" type="button" data-unmark="${esc(m.id)}">${T('Remove mark', '표시 지우기')}</button></div>`;
     if (w) return wordCard(w) + tools;
     return `<article class="wcard"><header class="w-head"><span class="w">${esc(m.text)}</span></header>
-      <p class="muted small">${S.sample ? T('No card yet.', '아직 카드를 만들지 않았어요.') : T('The card will be made at the next Claude session.', '카드 준비 중이에요. claude.ai 학습 사이트에서 열거나 다음 Claude 세션에서 만들어져요.')}</p>
-      <div class="row">${S.sample ? `<button class="btn sm primary" type="button" data-make>${T('Make cards', '카드 만들기')}</button>` : ''}<a class="btn sm" href="https://en.dict.naver.com/#/search?query=${encodeURIComponent(m.text)}" target="_blank" rel="noopener">${T('Dictionary', '사전에서 보기')}</a></div></article>` + tools;
+      <p class="muted small">${T('No card yet.', '아직 카드를 만들지 않았어요.')}</p>
+      <div class="row"><button class="btn sm primary" type="button" data-make>${T('Make cards', '카드 만들기')}</button><a class="btn sm" href="https://en.dict.naver.com/#/search?query=${encodeURIComponent(m.text)}" target="_blank" rel="noopener">${T('Dictionary', '사전에서 보기')}</a></div></article>` + tools;
   };
   const unmark = mid => { const m = S.marks[mid]; if (m) Store.put('marks', mid, {...m, removed: true}); };
   const redraw = () => { const y2 = window.scrollY; setTab(f.tab); window.scrollTo(0, y2); };
@@ -1874,7 +1915,7 @@ async function viewTed(id) {
       document.getElementById('tedDesc').textContent = f.g === 'mine' ? T('Words you marked in the transcript.', '대본 전문 탭에서 형광펜으로 칠한 단어예요. 칠한 단어도 다른 단어처럼 카드로 익힐 수 있어요.') : g ? g.desc : (S.ted.intro || '');
       const go = document.getElementById('tedGo');
       go.textContent = T(`Study ${ws.length} as cards`, `카드로 익히기 (${ws.length}개)`); go.disabled = !ws.length;
-      document.getElementById('tedMk').innerHTML = pend && S.sample ? `<button class="btn" type="button" data-make>${T(`Make ${pend} cards`, `카드 만들기 (${pend}개)`)}</button>` : '';
+      document.getElementById('tedMk').innerHTML = pend ? `<button class="btn" type="button" data-make>${T(`Make ${pend} cards`, `카드 만들기 (${pend}개)`)}</button>` : '';
       document.getElementById('tedT').innerHTML = `<tr><th class="num">${T('Time', '시점')}</th><th>${T('Term', '단어')}</th><th>${T('POS', '품사')}</th><th>${T('Meaning', '뜻')}</th><th>${T('In the talk', '강연 구절')}</th><th></th></tr>` +
         (its.map(({w, m}) => {
           if (!w) {
@@ -1933,7 +1974,7 @@ async function viewTed(id) {
     const ms = tedMarks(t.id), pend = ms.filter(m => !markCard(t, m)).length;
     return `<button class="btn sm" type="button" data-pen aria-pressed="${!!f.pen}">${f.pen ? T('Highlighter on', '형광펜 켜짐') : T('Highlighter', '형광펜')}</button>
       <span class="small muted">${T(`${ms.length} marked`, `표시 ${ms.length}개`)}${pend ? T(` · ${pend} cards pending`, ` · 카드 준비 중 ${pend}개`) : ''}</span>
-      ${pend && S.sample && !f.pen ? `<button class="btn sm" type="button" data-make>${T('Make cards', '카드 만들기')}</button>` : ''}
+      ${pend && !f.pen ? `<button class="btn sm" type="button" data-make>${T('Make cards', '카드 만들기')}</button>` : ''}
       ${f.pen ? `<span class="small muted hint">${T('Tap or drag over words you do not know. Tap a mark again to remove it.', '모르는 단어를 누르거나 끌어서 칠해요. 칠한 곳을 다시 누르면 지워져요. 다 칠했으면 형광펜을 끄세요.')}</span>` : ''}`;
   };
   const WCH = /[A-Za-z0-9À-ÿ'’-]/;
