@@ -1800,6 +1800,16 @@ async function gt(q, dict) {
   if (!r.ok) throw {code: r.status};
   return r.json();
 }
+// 번역기 사전에 품목이 없을 때: 영어 접미사 → 한국어 번역 어미 순서로 품사를 추정한다
+function guessPos(hit, ko) {
+  const w = hit.toLowerCase(), k = (ko || '').trim();
+  const last = k.charCodeAt(k.length - 1) - 0xAC00, koAd = /(게|히|로|이)$/.test(k), koV = /다$/.test(k), koA = !koAd && (/적$/.test(k) || (last >= 0 && last < 11172 && last % 28 === 4));
+  if (/ly$/.test(w) && (koAd || !k)) return 'ad';
+  if (/(tion|sion|ment|ness|ity|ance|ence|ism|ship|hood)s?$/.test(w)) return 'n';
+  if (/(ous|ful|ive|able|ible|less|ish|ic|al)$/.test(w) && !koV) return 'a';
+  if (/(ize|ise|ify)$/.test(w)) return 'v';
+  return koAd ? 'ad' : koA ? 'a' : koV ? 'v' : 'n';
+}
 async function mtCard(hit, sent) {
   const clip = clipAround(sent, hit), multi = /\s/.test(hit);
   const a = await gt(hit, true), b = await gt(clip, false);
@@ -1808,7 +1818,7 @@ async function mtCard(hit, sent) {
   const terms = d ? d.terms.filter(x => x.length <= 10).slice(0, 2) : [];
   const meaning = [...new Set([...terms, tr(a)].filter(Boolean))].slice(0, 3).join(', ');
   if (!meaning) return null;
-  return cardExtras({word: multi || !d || !d.base_form || /\s/.test(d.base_form) ? hit.toLowerCase() : d.base_form, pos: multi ? 'phr' : d ? (GPOS[d.pos] || 'n') : 'n',
+  return cardExtras({word: multi || !d || !d.base_form || /\s/.test(d.base_form) ? hit.toLowerCase() : d.base_form, pos: multi ? 'phr' : (d && GPOS[d.pos]) || guessPos(hit, tr(a)),
     meaning, example: {en: clip, ko: tr(b)}, hit, g: 'talk', mt: true});
 }
 async function tedMakeCards(t) {
