@@ -252,7 +252,6 @@ main.full{padding-block:0 64px}
 .ted-hl,.ted-mk{-webkit-user-select:text;user-select:text}
 .ted-script.pen .ted-txt{cursor:text}
 .ted-pen{position:sticky;bottom:calc(var(--nav-bottom,0px) + env(safe-area-inset-bottom,0px) + 8px);z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:8px 12px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);max-width:72ch}
-.ted-pen [data-pen][aria-pressed="true"]{background:var(--warn-soft);border-color:var(--warn);color:var(--text)}
 .ted-pen .hint{flex-basis:100%}
 .ted-pop-tools{gap:8px;align-items:center}
 .ted-tbl tr.ted-pend td.ted-w{color:var(--muted)}
@@ -1790,8 +1789,9 @@ function clipAround(sent, hit) {
   return ((pre.length > 5 ? '… ' : '') + a + (a ? ' ' : '') + sent.slice(i, i + hit.length) + (b && !/^[,.;:!?]/.test(b) ? ' ' : '') + b + (post.length > 5 ? ' …' : '')).trim();
 }
 /* Machine translation (26-12-16 user decision): outside claude.ai the page cannot ask Claude, so a mark gets its card from
-   Google's free dictionary endpoint (word: senses by part of speech and base form; phrase around it: translation).
-   It knows no context, so these cards carry mt: true and are reviewed at the next Claude session. */
+   Google's free endpoint. 26-12-17 user decision: the meaning is the translation of the marked words inside their sentence
+   (the clip is sent with the mark in [brackets] and the bracketed Korean is read back), not the dictionary's sense list.
+   The dictionary call gives only the part of speech and base form. Cards carry mt: true and are reviewed at the next Claude session. */
 const GT = 'https://clients5.google.com/translate_a/single?client=dict-chrome-ex&sl=en&tl=ko&hl=en&dj=1';
 const GPOS = {noun: 'n', verb: 'v', adjective: 'a', adverb: 'ad', preposition: 'prep', conjunction: 'conj', pronoun: 'pron', interjection: 'int', article: 'det', abbreviation: 'n', phrase: 'phr',
   명사: 'n', 동사: 'v', 형용사: 'a', 부사: 'ad', 전치사: 'prep', 접속사: 'conj', 대명사: 'pron', 감탄사: 'int'};
@@ -1812,14 +1812,19 @@ function guessPos(hit, ko) {
 }
 async function mtCard(hit, sent) {
   const clip = clipAround(sent, hit), multi = /\s/.test(hit);
-  const a = await gt(hit, true), b = await gt(clip, false);
+  const at = clip.toLowerCase().indexOf(hit.toLowerCase());
+  const a = await gt(hit, true), b = await gt(at < 0 ? clip : clip.slice(0, at) + '[' + clip.slice(at, at + hit.length) + ']' + clip.slice(at + hit.length), false);
   const tr = x => (x.sentences || []).map(s => s.trans || '').join('').trim();
   const ds = a.dict || [], d = (/(ing|ed)$/i.test(hit) && ds.find(x => GPOS[x.pos] === 'v')) || ds[0];
-  const terms = d ? d.terms.filter(x => x.length <= 10).slice(0, 2) : [];
-  const meaning = [...new Set([...terms, tr(a)].filter(Boolean))].slice(0, 3).join(', ');
+  const pos = multi ? 'phr' : (d && GPOS[d.pos]) || guessPos(hit, tr(a));
+  const ko = tr(b), m = ko.match(/\[([^\[\]]{1,30})\]\s*(.?)/);
+  let inCtx = m ? m[1].trim() : '';
+  if (inCtx && /^[가-힣]+$/.test(inCtx) && /[하합했해한할]/.test(m[2])) inCtx += pos === 'v' ? '하다' : pos === 'a' ? '한' : '';
+  // 여러 단어 구절은 문장 속 괄호 번역이 일부만 잡히기 쉬워 구절만 따로 번역한 것을 쓴다
+  const meaning = (multi ? tr(a) : inCtx) || inCtx || tr(a);
   if (!meaning) return null;
-  return cardExtras({word: multi || !d || !d.base_form || /\s/.test(d.base_form) ? hit.toLowerCase() : d.base_form, pos: multi ? 'phr' : (d && GPOS[d.pos]) || guessPos(hit, tr(a)),
-    meaning, example: {en: clip, ko: tr(b)}, hit, g: 'talk', mt: true});
+  return cardExtras({word: multi || !d || !d.base_form || /\s/.test(d.base_form) ? hit.toLowerCase() : d.base_form, pos,
+    meaning, example: {en: clip, ko: ko.replace(/[\[\]]/g, '')}, hit, g: 'talk', mt: true});
 }
 async function tedMakeCards(t) {
   if (S.tedMaking) return 0;
@@ -1982,10 +1987,10 @@ async function viewTed(id) {
   };
   const penBar = () => {
     const ms = tedMarks(t.id), pend = ms.filter(m => !markCard(t, m)).length;
-    return `<button class="btn sm" type="button" data-pen aria-pressed="${!!f.pen}">${f.pen ? T('Highlighter on', '형광펜 켜짐') : T('Highlighter', '형광펜')}</button>
+    return `${f.pen ? `<button class="btn sm primary" type="button" data-pen>${T('Done', '완료')}</button>` : `<button class="btn sm" type="button" data-pen>${T('Highlighter', '형광펜')}</button>`}
       <span class="small muted">${T(`${ms.length} marked`, `표시 ${ms.length}개`)}${pend ? T(` · ${pend} cards pending`, ` · 카드 준비 중 ${pend}개`) : ''}</span>
       ${pend && !f.pen ? `<button class="btn sm" type="button" data-make>${T('Make cards', '카드 만들기')}</button>` : ''}
-      ${f.pen ? `<span class="small muted hint">${T('Tap or drag over words you do not know. Tap a mark again to remove it.', '모르는 단어를 누르거나 끌어서 칠해요. 칠한 곳을 다시 누르면 지워져요. 다 칠했으면 형광펜을 끄세요.')}</span>` : ''}`;
+      ${f.pen ? `<span class="small muted hint">${T('Tap or drag over words you do not know. Tap a mark again to remove it. Press Done to make cards.', '모르는 단어를 누르거나 끌어서 칠해요. 칠한 곳을 다시 누르면 지워져요. 다 칠했으면 「완료」를 누르세요. 칠한 부분을 문장 안에서 번역해 카드를 만들어요.')}</span>` : ''}`;
   };
   const WCH = /[A-Za-z0-9À-ÿ'’-]/;
   const snap = (text, s, e) => {
