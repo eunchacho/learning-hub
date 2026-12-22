@@ -8808,6 +8808,1247 @@
    "level": 1
   },
   {
+   "id": "ted12",
+   "title": "What countries with young democracies can teach the world",
+   "titleKo": "젊은 민주주의 국가들이 세계에 가르쳐 줄 수 있는 것",
+   "speaker": "Janelle A.N. Persaud",
+   "role": "기자 · 칼럼니스트 (가이아나)",
+   "event": "TED Democracy Philadelphia (2026년 6월)",
+   "published": "2026-12-17",
+   "length": "11:43",
+   "show": "TED Talks Daily",
+   "talkUrl": "https://www.ted.com/talks/janelle_a_n_persaud_what_countries_with_young_democracies_can_teach_the_world",
+   "range": "시점은 TED 강연 영상 기준이에요. 09:41 부터는 사회자 Kelly Stoetzl 과의 질의응답이에요.",
+   "summary": "가이아나 출신 기자 Persaud 는 민주주의가 원칙만으로 돌아가지 않고, 정부보다 오래가는 제도 · 경제적 안정 · 사회적 신뢰 같은 조건 위에서 작동한다고 말해요. 정부 광고에 기대는 언론, 선거 직전 현금 지원금 같은 가이아나 사례와, 투명성 · 정당 공적 자금이 완충 장치가 되는 북유럽 사례를 비교해요. 민주주의가 흔들리는 것은 체계를 더 분명히 보게 되는 계기이고, 사람들이 직접 다듬고 실험할 수 있어야 한다고 주장해요. 강연 뒤에는 원격으로 참여한 사정과 희망에 대한 질의응답이 이어져요.",
+   "notes": [
+    "TED 공식 한국어 번역이 아직 없어요. 한국어 번역은 Claude 가 했고, 강연 이용 조건(CC BY-NC-ND 4.0) 때문에 공개 사이트 파일에는 넣지 않았어요. GitHub 접근 키를 입력한 기기와 claude.ai 사이트에서만 보여요. 공식 번역이 나오면 그것으로 바꿔요.",
+    "질의응답 문단 앞의 화자 표시(Kelly Stoetzl: · Janelle Persaud: · KS: · JP:)는 문장에서 빼고 화자 칸으로 옮겼어요."
+   ],
+   "groups": [
+    {
+     "k": "toeic",
+     "title": "토익 빈출 단어",
+     "desc": "TSL(토익 단어 목록) · NGSL 상위 단어 중 비즈니스 지문에 자주 나오는 단어예요. 먼저 보세요."
+    },
+    {
+     "k": "talk",
+     "title": "강연 이해용 단어",
+     "desc": "토익에는 덜 나오지만 이 강연을 이해하는 데 필요한 단어예요."
+    },
+    {
+     "k": "phrase",
+     "title": "표현",
+     "desc": "두 단어 이상이 묶여 한 뜻이 되는 표현이에요."
+    }
+   ],
+   "words": [
+    {
+     "id": "ted12-001",
+     "g": "toeic",
+     "word": "refine",
+     "pos": "v",
+     "meaning": "다듬다, 개선하다",
+     "time": "00:00",
+     "example": {
+      "en": "countless attempts at refining it around the world",
+      "ko": "전 세계에서 그것을 다듬으려는 수많은 시도"
+     },
+     "hit": "refining"
+    },
+    {
+     "id": "ted12-002",
+     "g": "talk",
+     "word": "settled",
+     "pos": "a",
+     "meaning": "안정된, 마음이 놓이는",
+     "time": "00:00",
+     "example": {
+      "en": "we'd feel a little more settled about democracy by now",
+      "ko": "지금쯤이면 민주주의에 대해 좀 더 마음이 놓일 것이다"
+     },
+     "hit": "settled",
+     "ngsl": 1303
+    },
+    {
+     "id": "ted12-003",
+     "g": "talk",
+     "word": "constitution",
+     "pos": "n",
+     "meaning": "헌법",
+     "time": "00:00",
+     "example": {
+      "en": "We've rewritten constitutions, expanded rights",
+      "ko": "우리는 헌법을 다시 쓰고 권리를 넓혔다"
+     },
+     "hit": "constitutions"
+    },
+    {
+     "id": "ted12-004",
+     "g": "toeic",
+     "word": "institution",
+     "pos": "n",
+     "meaning": "기관, 제도",
+     "time": "00:00",
+     "example": {
+      "en": "built institutions, reinvented systems",
+      "ko": "기관을 세우고 제도를 새로 만들었다"
+     },
+     "hit": "institutions",
+     "ngsl": 1137
+    },
+    {
+     "id": "ted12-005",
+     "g": "toeic",
+     "word": "fragile",
+     "pos": "a",
+     "meaning": "취약한, 깨지기 쉬운",
+     "time": "00:00",
+     "example": {
+      "en": "feels a little less certain. Fragile, even.",
+      "ko": "조금 덜 확실하게 느껴진다. 취약하기까지 하다."
+     },
+     "hit": "Fragile"
+    },
+    {
+     "id": "ted12-006",
+     "g": "talk",
+     "word": "postcolonial",
+     "pos": "a",
+     "meaning": "식민지에서 벗어난",
+     "time": "00:35",
+     "example": {
+      "en": "for smaller, postcolonial countries",
+      "ko": "식민지에서 벗어난 더 작은 나라들에게는"
+     },
+     "hit": "postcolonial"
+    },
+    {
+     "id": "ted12-007",
+     "g": "talk",
+     "word": "fragility",
+     "pos": "n",
+     "meaning": "취약함",
+     "time": "00:35",
+     "example": {
+      "en": "this fragility that you're feeling is the only way we've experienced democracy",
+      "ko": "여러분이 느끼는 이 취약함이 우리가 겪어 온 유일한 민주주의다"
+     },
+     "hit": "fragility"
+    },
+    {
+     "id": "ted12-008",
+     "g": "toeic",
+     "word": "former",
+     "pos": "a",
+     "meaning": "이전의, 전(前)",
+     "time": "00:56",
+     "example": {
+      "en": "a small former British colony on the northern coast of South America",
+      "ko": "남아메리카 북쪽 해안의 작은 옛 영국 식민지"
+     },
+     "hit": "former",
+     "ngsl": 599
+    },
+    {
+     "id": "ted12-009",
+     "g": "talk",
+     "word": "colony",
+     "pos": "n",
+     "meaning": "식민지",
+     "time": "00:56",
+     "example": {
+      "en": "a small former British colony",
+      "ko": "작은 옛 영국 식민지"
+     },
+     "hit": "colony"
+    },
+    {
+     "id": "ted12-010",
+     "g": "phrase",
+     "word": "work in progress",
+     "pos": "phr",
+     "meaning": "진행 중인 일, 아직 완성되지 않은 것",
+     "time": "00:56",
+     "example": {
+      "en": "a democracy that is still very much a work in progress",
+      "ko": "아직 한참 진행 중인 민주주의"
+     },
+     "hit": "work in progress"
+    },
+    {
+     "id": "ted12-011",
+     "g": "toeic",
+     "word": "alongside",
+     "pos": "prep",
+     "meaning": "~와 함께, ~와 나란히",
+     "time": "01:25",
+     "example": {
+      "en": "someone who has worked both in and alongside government",
+      "ko": "정부 안에서도, 정부와 함께도 일해 본 사람"
+     },
+     "hit": "alongside",
+     "ngsl": 2766
+    },
+    {
+     "id": "ted12-012",
+     "g": "talk",
+     "word": "polarized",
+     "pos": "a",
+     "meaning": "양극화된",
+     "time": "01:25",
+     "example": {
+      "en": "in a small, polarized society",
+      "ko": "작고 양극화된 사회에서"
+     },
+     "hit": "polarized"
+    },
+    {
+     "id": "ted12-013",
+     "g": "toeic",
+     "word": "column",
+     "pos": "n",
+     "meaning": "(신문 · 잡지의) 칼럼",
+     "time": "01:25",
+     "example": {
+      "en": "I write a column about these tensions",
+      "ko": "나는 이런 갈등에 대한 칼럼을 쓴다"
+     },
+     "hit": "column",
+     "ngsl": 1721
+    },
+    {
+     "id": "ted12-014",
+     "g": "talk",
+     "word": "tension",
+     "pos": "n",
+     "meaning": "긴장, 갈등",
+     "time": "01:25",
+     "example": {
+      "en": "I write a column about these tensions",
+      "ko": "나는 이런 갈등에 대한 칼럼을 쓴다"
+     },
+     "hit": "tensions",
+     "ngsl": 2075
+    },
+    {
+     "id": "ted12-015",
+     "g": "toeic",
+     "word": "convinced",
+     "pos": "a",
+     "meaning": "확신하는",
+     "time": "01:25",
+     "example": {
+      "en": "though I'm not entirely convinced anybody is reading it",
+      "ko": "누가 읽는지 확신은 없지만"
+     },
+     "hit": "convinced",
+     "ngsl": 1358
+    },
+    {
+     "id": "ted12-016",
+     "g": "phrase",
+     "word": "wrestle with",
+     "pos": "phr",
+     "meaning": "~와 씨름하다",
+     "time": "01:53",
+     "example": {
+      "en": "the countries that are still wrestling with it",
+      "ko": "아직 그것과 씨름하는 나라들"
+     },
+     "hit": "wrestling with"
+    },
+    {
+     "id": "ted12-017",
+     "g": "toeic",
+     "word": "adopt",
+     "pos": "v",
+     "meaning": "채택하다, 도입하다",
+     "time": "02:07",
+     "example": {
+      "en": "something that can simply be adopted",
+      "ko": "그냥 도입할 수 있는 것"
+     },
+     "hit": "adopted",
+     "ngsl": 1243
+    },
+    {
+     "id": "ted12-018",
+     "g": "toeic",
+     "word": "implement",
+     "pos": "v",
+     "meaning": "시행하다, 실행하다",
+     "time": "02:07",
+     "example": {
+      "en": "rules, elections or institutions that countries are expected to implement",
+      "ko": "나라들이 시행해야 하는 규칙 · 선거 · 제도"
+     },
+     "hit": "implement",
+     "ngsl": 1740
+    },
+    {
+     "id": "ted12-019",
+     "g": "phrase",
+     "word": "run on",
+     "pos": "phr",
+     "meaning": "~으로 돌아가다, ~에 따라 움직이다",
+     "time": "02:07",
+     "example": {
+      "en": "Democracy doesn’t just run on principles",
+      "ko": "민주주의는 원칙만으로 돌아가지 않는다"
+     },
+     "hit": "run on"
+    },
+    {
+     "id": "ted12-020",
+     "g": "toeic",
+     "word": "principle",
+     "pos": "n",
+     "meaning": "원칙",
+     "time": "02:07",
+     "example": {
+      "en": "Democracy doesn’t just run on principles",
+      "ko": "민주주의는 원칙만으로 돌아가지 않는다"
+     },
+     "hit": "principles",
+     "ngsl": 1071
+    },
+    {
+     "id": "ted12-021",
+     "g": "toeic",
+     "word": "appreciate",
+     "pos": "v",
+     "meaning": "(제대로) 인식하다, 이해하다",
+     "time": "02:07",
+     "example": {
+      "en": "it's important for us to appreciate that countries are not identical",
+      "ko": "나라마다 다르다는 것을 제대로 인식하는 것이 중요하다"
+     },
+     "hit": "appreciate",
+     "ngsl": 1274
+    },
+    {
+     "id": "ted12-022",
+     "g": "toeic",
+     "word": "identical",
+     "pos": "a",
+     "meaning": "동일한",
+     "time": "02:07",
+     "example": {
+      "en": "countries are not identical",
+      "ko": "나라들은 똑같지 않다"
+     },
+     "hit": "identical"
+    },
+    {
+     "id": "ted12-023",
+     "g": "toeic",
+     "word": "flawed",
+     "pos": "a",
+     "meaning": "결함이 있는, 잘못된",
+     "time": "02:44",
+     "example": {
+      "en": "the flawed expectation is that it should function the same way",
+      "ko": "잘못된 기대는 그것이 똑같이 작동해야 한다는 것이다"
+     },
+     "hit": "flawed",
+     "tsl": 1049
+    },
+    {
+     "id": "ted12-024",
+     "g": "talk",
+     "word": "outlast",
+     "pos": "v",
+     "meaning": "~보다 오래가다",
+     "time": "02:44",
+     "example": {
+      "en": "strong institutions that outlast governments",
+      "ko": "정부보다 오래가는 튼튼한 제도"
+     },
+     "hit": "outlast"
+    },
+    {
+     "id": "ted12-025",
+     "g": "toeic",
+     "word": "security",
+     "pos": "n",
+     "meaning": "안정, 보장",
+     "time": "02:44",
+     "example": {
+      "en": "economic security that allows people to speak freely",
+      "ko": "사람들이 자유롭게 말할 수 있게 해 주는 경제적 안정"
+     },
+     "hit": "security",
+     "mod": "d02 security",
+     "ngsl": 541
+    },
+    {
+     "id": "ted12-026",
+     "g": "talk",
+     "word": "independence",
+     "pos": "n",
+     "meaning": "독립성",
+     "time": "03:46",
+     "example": {
+      "en": "our institutions don't always function with full independence of political power",
+      "ko": "우리 제도는 정치권력에서 완전히 독립해 움직이지 못할 때가 있다"
+     },
+     "hit": "independence",
+     "ngsl": 2233
+    },
+    {
+     "id": "ted12-027",
+     "g": "talk",
+     "word": "constitutionally",
+     "pos": "ad",
+     "meaning": "헌법상",
+     "time": "03:46",
+     "example": {
+      "en": "freedom of expression is constitutionally protected",
+      "ko": "표현의 자유는 헌법으로 보호된다"
+     },
+     "hit": "constitutionally"
+    },
+    {
+     "id": "ted12-028",
+     "g": "toeic",
+     "word": "safeguard",
+     "pos": "n",
+     "meaning": "보호 장치",
+     "time": "03:46",
+     "example": {
+      "en": "there are limited safeguards that support the freedom of the press",
+      "ko": "언론의 자유를 받쳐 주는 보호 장치가 부족하다"
+     },
+     "hit": "safeguards"
+    },
+    {
+     "id": "ted12-029",
+     "g": "toeic",
+     "word": "advertiser",
+     "pos": "n",
+     "meaning": "광고주",
+     "time": "03:46",
+     "example": {
+      "en": "where the state is a major advertiser",
+      "ko": "정부가 주요 광고주인 곳에서"
+     },
+     "hit": "advertiser",
+     "tsl": 657
+    },
+    {
+     "id": "ted12-030",
+     "g": "toeic",
+     "word": "withdrawal",
+     "pos": "n",
+     "meaning": "철회, 중단",
+     "time": "03:46",
+     "example": {
+      "en": "withdrawal of state advertising could significantly affect",
+      "ko": "정부 광고 중단이 크게 영향을 줄 수 있다"
+     },
+     "hit": "withdrawal",
+     "tsl": 455
+    },
+    {
+     "id": "ted12-031",
+     "g": "toeic",
+     "word": "significantly",
+     "pos": "ad",
+     "meaning": "크게, 상당히",
+     "time": "03:46",
+     "example": {
+      "en": "withdrawal of state advertising could significantly affect",
+      "ko": "정부 광고 중단이 크게 영향을 줄 수 있다"
+     },
+     "hit": "significantly",
+     "mod": "d03 significant",
+     "ngsl": 1669
+    },
+    {
+     "id": "ted12-032",
+     "g": "phrase",
+     "word": "play out",
+     "pos": "phr",
+     "meaning": "(일이) 벌어지다, 전개되다",
+     "time": "03:46",
+     "example": {
+      "en": "we've seen this play out",
+      "ko": "우리는 이런 일이 벌어지는 것을 봤다"
+     },
+     "hit": "play out"
+    },
+    {
+     "id": "ted12-033",
+     "g": "toeic",
+     "word": "regard",
+     "pos": "v",
+     "meaning": "(~로) 여기다, 평가하다",
+     "time": "04:23",
+     "example": {
+      "en": "one of Guyana's longest-standing and widely regarded independent newspapers",
+      "ko": "가이아나에서 가장 오래되고 널리 인정받는 독립 신문 중 하나"
+     },
+     "hit": "regarded",
+     "ngsl": 511
+    },
+    {
+     "id": "ted12-034",
+     "g": "toeic",
+     "word": "operation",
+     "pos": "n",
+     "meaning": "운영",
+     "time": "04:23",
+     "example": {
+      "en": "was forced to close after nearly four decades of operation",
+      "ko": "40년 가까이 운영한 끝에 문을 닫아야 했다"
+     },
+     "hit": "operation",
+     "ngsl": 849
+    },
+    {
+     "id": "ted12-035",
+     "g": "toeic",
+     "word": "incentive",
+     "pos": "n",
+     "meaning": "동기, 보상",
+     "time": "04:23",
+     "example": {
+      "en": "people learn very quickly where the incentives lie",
+      "ko": "사람들은 이득이 어디에 있는지 빨리 알게 된다"
+     },
+     "hit": "incentives",
+     "ngsl": 2385
+    },
+    {
+     "id": "ted12-036",
+     "g": "talk",
+     "word": "electoral",
+     "pos": "a",
+     "meaning": "선거의",
+     "time": "04:47",
+     "example": {
+      "en": "Or consider electoral systems.",
+      "ko": "또는 선거 제도를 보자."
+     },
+     "hit": "electoral"
+    },
+    {
+     "id": "ted12-037",
+     "g": "talk",
+     "word": "incumbent",
+     "pos": "n",
+     "meaning": "현직자, 현 집권 세력",
+     "time": "04:47",
+     "example": {
+      "en": "as the incumbent can, and has spent billions on cash handouts",
+      "ko": "현 집권 세력은 현금 지원금에 수십억을 쓸 수 있고 실제로 썼다"
+     },
+     "hit": "incumbent"
+    },
+    {
+     "id": "ted12-038",
+     "g": "talk",
+     "word": "handout",
+     "pos": "n",
+     "meaning": "(정부의) 지원금, 배급",
+     "time": "04:47",
+     "example": {
+      "en": "spent billions on cash handouts and massive projects",
+      "ko": "현금 지원금과 대형 사업에 수십억을 썼다"
+     },
+     "hit": "handouts"
+    },
+    {
+     "id": "ted12-039",
+     "g": "toeic",
+     "word": "absence",
+     "pos": "n",
+     "meaning": "부재, 없음",
+     "time": "04:47",
+     "example": {
+      "en": "The absence of strong, independent structures",
+      "ko": "튼튼하고 독립적인 구조의 부재"
+     },
+     "hit": "absence",
+     "ngsl": 1758
+    },
+    {
+     "id": "ted12-040",
+     "g": "phrase",
+     "word": "regardless of",
+     "pos": "phr",
+     "meaning": "~와 관계없이",
+     "time": "04:47",
+     "example": {
+      "en": "structures that could function regardless of who holds power",
+      "ko": "누가 권력을 쥐든 작동할 수 있는 구조"
+     },
+     "hit": "regardless of"
+    },
+    {
+     "id": "ted12-041",
+     "g": "toeic",
+     "word": "routinely",
+     "pos": "ad",
+     "meaning": "일상적으로, 정기적으로",
+     "time": "05:26",
+     "example": {
+      "en": "ordinary citizens can routinely request government records and documents",
+      "ko": "일반 시민도 정부 기록과 문서를 일상적으로 요청할 수 있다"
+     },
+     "hit": "routinely"
+    },
+    {
+     "id": "ted12-042",
+     "g": "toeic",
+     "word": "transparency",
+     "pos": "n",
+     "meaning": "투명성",
+     "time": "05:26",
+     "example": {
+      "en": "Transparency is such a normal part of everyday life",
+      "ko": "투명성이 일상의 평범한 일부다"
+     },
+     "hit": "Transparency"
+    },
+    {
+     "id": "ted12-043",
+     "g": "talk",
+     "word": "scrutiny",
+     "pos": "n",
+     "meaning": "감시, 면밀한 조사",
+     "time": "05:26",
+     "example": {
+      "en": "public scrutiny is not seen as confrontation",
+      "ko": "대중의 감시가 대립으로 여겨지지 않는다"
+     },
+     "hit": "scrutiny"
+    },
+    {
+     "id": "ted12-044",
+     "g": "talk",
+     "word": "confrontation",
+     "pos": "n",
+     "meaning": "대립, 충돌",
+     "time": "05:26",
+     "example": {
+      "en": "public scrutiny is not seen as confrontation",
+      "ko": "대중의 감시가 대립으로 여겨지지 않는다"
+     },
+     "hit": "confrontation"
+    },
+    {
+     "id": "ted12-045",
+     "g": "toeic",
+     "word": "funding",
+     "pos": "n",
+     "meaning": "자금 지원",
+     "time": "05:26",
+     "example": {
+      "en": "political parties receive significant government funding",
+      "ko": "정당이 정부 자금을 상당히 지원받는다"
+     },
+     "hit": "funding",
+     "ngsl": 527
+    },
+    {
+     "id": "ted12-046",
+     "g": "toeic",
+     "word": "fundraising",
+     "pos": "n",
+     "meaning": "모금",
+     "time": "05:26",
+     "example": {
+      "en": "campaigns rely less heavily on massive fundraising",
+      "ko": "선거 운동이 대규모 모금에 덜 기댄다"
+     },
+     "hit": "fundraising",
+     "tsl": 772
+    },
+    {
+     "id": "ted12-047",
+     "g": "talk",
+     "word": "buffer",
+     "pos": "n",
+     "meaning": "완충 장치",
+     "time": "06:13",
+     "example": {
+      "en": "And here's why that buffer matters.",
+      "ko": "그 완충 장치가 중요한 이유는 이렇다."
+     },
+     "hit": "buffer"
+    },
+    {
+     "id": "ted12-048",
+     "g": "phrase",
+     "word": "playing field",
+     "pos": "phr",
+     "meaning": "(경쟁의) 조건, 판",
+     "time": "06:13",
+     "example": {
+      "en": "when people feel like the playing field is fair",
+      "ko": "사람들이 경쟁 조건이 공정하다고 느끼면"
+     },
+     "hit": "playing field"
+    },
+    {
+     "id": "ted12-049",
+     "g": "toeic",
+     "word": "outcome",
+     "pos": "n",
+     "meaning": "결과",
+     "time": "06:13",
+     "example": {
+      "en": "they are more likely to accept the outcome even when their side loses",
+      "ko": "자기편이 져도 결과를 받아들일 가능성이 더 크다"
+     },
+     "hit": "outcome",
+     "ngsl": 1626
+    },
+    {
+     "id": "ted12-050",
+     "g": "talk",
+     "word": "heated",
+     "pos": "a",
+     "meaning": "과열된, 격해진",
+     "time": "06:13",
+     "example": {
+      "en": "campaigns still get heated",
+      "ko": "선거 운동은 여전히 과열된다"
+     },
+     "hit": "heated",
+     "ngsl": 1141
+    },
+    {
+     "id": "ted12-051",
+     "g": "phrase",
+     "word": "a matter of",
+     "pos": "phr",
+     "meaning": "~의 문제",
+     "time": "06:13",
+     "example": {
+      "en": "it doesn't usually feel like a matter of survival",
+      "ko": "보통 생존의 문제처럼 느껴지지는 않는다"
+     },
+     "hit": "a matter of"
+    },
+    {
+     "id": "ted12-052",
+     "g": "talk",
+     "word": "strain",
+     "pos": "n",
+     "meaning": "압박, 부담",
+     "time": "06:13",
+     "example": {
+      "en": "until it comes under strain",
+      "ko": "압박을 받기 전까지는"
+     },
+     "hit": "strain",
+     "ngsl": 2179
+    },
+    {
+     "id": "ted12-053",
+     "g": "toeic",
+     "word": "stability",
+     "pos": "n",
+     "meaning": "안정",
+     "time": "07:00",
+     "example": {
+      "en": "a model of democratic stability",
+      "ko": "민주적 안정의 본보기"
+     },
+     "hit": "stability",
+     "ngsl": 2576
+    },
+    {
+     "id": "ted12-054",
+     "g": "toeic",
+     "word": "underlying",
+     "pos": "a",
+     "meaning": "근본적인, 밑에 깔린",
+     "time": "07:00",
+     "example": {
+      "en": "we have seen those underlying conditions begin to fray",
+      "ko": "그 밑바탕 조건이 약해지기 시작하는 것을 봤다"
+     },
+     "hit": "underlying",
+     "ngsl": 2130
+    },
+    {
+     "id": "ted12-055",
+     "g": "talk",
+     "word": "fray",
+     "pos": "v",
+     "meaning": "(천이) 해지다, 약해지다",
+     "time": "07:00",
+     "example": {
+      "en": "those underlying conditions begin to fray",
+      "ko": "그 밑바탕 조건이 약해지기 시작한다"
+     },
+     "hit": "fray"
+    },
+    {
+     "id": "ted12-056",
+     "g": "talk",
+     "word": "polarization",
+     "pos": "n",
+     "meaning": "양극화",
+     "time": "07:00",
+     "example": {
+      "en": "Rising polarization, distrust in institutions",
+      "ko": "커지는 양극화, 제도에 대한 불신"
+     },
+     "hit": "polarization"
+    },
+    {
+     "id": "ted12-057",
+     "g": "talk",
+     "word": "distrust",
+     "pos": "n",
+     "meaning": "불신",
+     "time": "07:00",
+     "example": {
+      "en": "distrust in institutions",
+      "ko": "제도에 대한 불신"
+     },
+     "hit": "distrust"
+    },
+    {
+     "id": "ted12-058",
+     "g": "talk",
+     "word": "legitimacy",
+     "pos": "n",
+     "meaning": "정당성",
+     "time": "07:00",
+     "example": {
+      "en": "a growing anxiety about the legitimacy of elections",
+      "ko": "선거의 정당성에 대한 커지는 불안"
+     },
+     "hit": "legitimacy"
+    },
+    {
+     "id": "ted12-059",
+     "g": "talk",
+     "word": "long-standing",
+     "pos": "a",
+     "meaning": "오래된, 오래 이어진",
+     "time": "07:00",
+     "example": {
+      "en": "even long-standing democracies begin to feel more fragile",
+      "ko": "오래된 민주주의 국가도 더 취약하게 느껴지기 시작한다"
+     },
+     "hit": "long-standing"
+    },
+    {
+     "id": "ted12-060",
+     "g": "toeic",
+     "word": "exposure",
+     "pos": "n",
+     "meaning": "드러남, 노출",
+     "time": "07:00",
+     "example": {
+      "en": "But what if failure is also exposure?",
+      "ko": "그런데 실패가 드러남이기도 하다면?"
+     },
+     "hit": "exposure",
+     "ngsl": 2307
+    },
+    {
+     "id": "ted12-061",
+     "g": "toeic",
+     "word": "reflect",
+     "pos": "v",
+     "meaning": "반영하다",
+     "time": "07:00",
+     "example": {
+      "en": "actually reflects the reality of the people it is meant to serve",
+      "ko": "그것이 섬기려는 사람들의 현실을 실제로 반영한다"
+     },
+     "hit": "reflects",
+     "ngsl": 916
+    },
+    {
+     "id": "ted12-062",
+     "g": "talk",
+     "word": "deviation",
+     "pos": "n",
+     "meaning": "일탈, 벗어남",
+     "time": "07:00",
+     "example": {
+      "en": "is seen as deviation",
+      "ko": "일탈로 여겨진다"
+     },
+     "hit": "deviation"
+    },
+    {
+     "id": "ted12-063",
+     "g": "toeic",
+     "word": "declare",
+     "pos": "v",
+     "meaning": "선언하다",
+     "time": "08:26",
+     "example": {
+      "en": "an African leader declared",
+      "ko": "한 아프리카 지도자가 선언했다"
+     },
+     "hit": "declared",
+     "ngsl": 1634
+    },
+    {
+     "id": "ted12-064",
+     "g": "toeic",
+     "word": "urge",
+     "pos": "v",
+     "meaning": "촉구하다, 강력히 권하다",
+     "time": "08:26",
+     "example": {
+      "en": "he urged other leaders to forget about implementing it altogether",
+      "ko": "그는 다른 지도자들에게 그것을 시행할 생각을 아예 버리라고 촉구했다"
+     },
+     "hit": "urged",
+     "ngsl": 1786
+    },
+    {
+     "id": "ted12-065",
+     "g": "talk",
+     "word": "altogether",
+     "pos": "ad",
+     "meaning": "완전히, 아예",
+     "time": "08:26",
+     "example": {
+      "en": "to forget about implementing it altogether",
+      "ko": "그것을 시행할 생각을 아예 버리다"
+     },
+     "hit": "altogether",
+     "ngsl": 2678
+    },
+    {
+     "id": "ted12-066",
+     "g": "phrase",
+     "word": "speak for",
+     "pos": "phr",
+     "meaning": "~을 대변하다",
+     "time": "08:26",
+     "example": {
+      "en": "I won’t pretend to speak for him",
+      "ko": "그를 대변하는 척하지는 않겠다"
+     },
+     "hit": "speak for"
+    },
+    {
+     "id": "ted12-067",
+     "g": "talk",
+     "word": "sentiment",
+     "pos": "n",
+     "meaning": "정서, 심정",
+     "time": "08:26",
+     "example": {
+      "en": "but I understood the sentiment",
+      "ko": "하지만 그 심정은 이해했다"
+     },
+     "hit": "sentiment"
+    },
+    {
+     "id": "ted12-068",
+     "g": "phrase",
+     "word": "finished product",
+     "pos": "phr",
+     "meaning": "완제품",
+     "time": "08:26",
+     "example": {
+      "en": "democracy arrives as a finished product",
+      "ko": "민주주의가 완제품으로 들어온다"
+     },
+     "hit": "finished product"
+    },
+    {
+     "id": "ted12-069",
+     "g": "toeic",
+     "word": "impose",
+     "pos": "v",
+     "meaning": "(억지로) 강요하다, 부과하다",
+     "time": "08:26",
+     "example": {
+      "en": "will always feel imposed",
+      "ko": "늘 강요된 것처럼 느껴진다"
+     },
+     "hit": "imposed",
+     "ngsl": 1723
+    },
+    {
+     "id": "ted12-070",
+     "g": "toeic",
+     "word": "reject",
+     "pos": "v",
+     "meaning": "거부하다",
+     "time": "08:26",
+     "example": {
+      "en": "it will almost always be rejected",
+      "ko": "거의 언제나 거부당한다"
+     },
+     "hit": "rejected",
+     "ngsl": 1703
+    },
+    {
+     "id": "ted12-071",
+     "g": "toeic",
+     "word": "responsibly",
+     "pos": "ad",
+     "meaning": "책임감 있게",
+     "time": "08:26",
+     "example": {
+      "en": "to carefully and responsibly experiment with it",
+      "ko": "신중하고 책임감 있게 그것을 실험하다"
+     },
+     "hit": "responsibly"
+    },
+    {
+     "id": "ted12-072",
+     "g": "phrase",
+     "word": "go to great lengths",
+     "pos": "phr",
+     "meaning": "(~하려고) 무슨 일이든 하다",
+     "time": "10:01",
+     "example": {
+      "en": "government goes to great lengths to silence dissenting voices",
+      "ko": "정부는 반대 목소리를 막으려고 무슨 일이든 한다"
+     },
+     "hit": "goes to great lengths"
+    },
+    {
+     "id": "ted12-073",
+     "g": "talk",
+     "word": "dissenting",
+     "pos": "a",
+     "meaning": "반대하는",
+     "time": "10:01",
+     "example": {
+      "en": "to silence dissenting voices",
+      "ko": "반대 목소리를 잠재우다"
+     },
+     "hit": "dissenting"
+    },
+    {
+     "id": "ted12-074",
+     "g": "toeic",
+     "word": "unique",
+     "pos": "a",
+     "meaning": "(~에만) 있는, 고유한",
+     "time": "10:01",
+     "example": {
+      "en": "this situation is not unique to Guyana",
+      "ko": "이런 상황은 가이아나에만 있는 것이 아니다"
+     },
+     "hit": "unique",
+     "ngsl": 1594
+    },
+    {
+     "id": "ted12-075",
+     "g": "toeic",
+     "word": "attain",
+     "pos": "v",
+     "meaning": "얻다, 달성하다",
+     "time": "10:01",
+     "example": {
+      "en": "hope is something that is very difficult to attain",
+      "ko": "희망은 얻기 매우 어려운 것이다"
+     },
+     "hit": "attain",
+     "tsl": 890
+    },
+    {
+     "id": "ted12-076",
+     "g": "toeic",
+     "word": "organizer",
+     "pos": "n",
+     "meaning": "주최자",
+     "time": "10:01",
+     "example": {
+      "en": "as a TEDx organizer here in Guyana",
+      "ko": "이곳 가이아나의 TEDx 주최자로서"
+     },
+     "hit": "organizer",
+     "mod": "d04 organize",
+     "tsl": 347
+    },
+    {
+     "id": "ted12-077",
+     "g": "toeic",
+     "word": "venue",
+     "pos": "n",
+     "meaning": "(행사) 장소",
+     "time": "10:01",
+     "example": {
+      "en": "our venue was pulled",
+      "ko": "행사 장소가 취소됐다"
+     },
+     "hit": "venue",
+     "tsl": 175
+    },
+    {
+     "id": "ted12-078",
+     "g": "toeic",
+     "word": "optimistic",
+     "pos": "a",
+     "meaning": "낙관적인",
+     "time": "10:01",
+     "example": {
+      "en": "as someone who is generally very optimistic",
+      "ko": "평소 매우 낙관적인 사람으로서"
+     },
+     "hit": "optimistic",
+     "tsl": 550
+    },
+    {
+     "id": "ted12-079",
+     "g": "toeic",
+     "word": "physically",
+     "pos": "ad",
+     "meaning": "직접, 몸으로",
+     "time": "10:53",
+     "example": {
+      "en": "even though I could not physically be there",
+      "ko": "내가 직접 그 자리에 갈 수는 없었지만"
+     },
+     "hit": "physically"
+    },
+    {
+     "id": "ted12-080",
+     "g": "toeic",
+     "word": "committed",
+     "pos": "a",
+     "meaning": "헌신하는, 전념하는",
+     "time": "10:53",
+     "example": {
+      "en": "who are still very much committed to the principles of democratic stability",
+      "ko": "민주적 안정의 원칙에 여전히 전념하는"
+     },
+     "hit": "committed",
+     "ngsl": 1322
+    },
+    {
+     "id": "ted12-081",
+     "g": "phrase",
+     "word": "in good hands",
+     "pos": "phr",
+     "meaning": "믿을 만한 사람들에게 맡겨진",
+     "time": "10:53",
+     "example": {
+      "en": "It's in good hands.",
+      "ko": "믿을 만한 사람들 손에 있다."
+     },
+     "hit": "in good hands"
+    }
+   ],
+   "transcript": [
+    {
+     "t": "00:00",
+     "text": "You would think that after centuries of practice and countless attempts at refining it around the world, we'd feel a little more settled about democracy by now. I mean, here we are, nearly 250 years since the great American experiment began. We've rewritten constitutions, expanded rights, built institutions, reinvented systems, made progress, and yet, lately, something we thought we understood feels a little less certain. Fragile, even."
+    },
+    {
+     "t": "00:35",
+     "text": "Now for many of you, this may seem new because for much of your lives, you have lived in what was considered one of the strongest democratic traditions. But for smaller, postcolonial countries, this fragility that you're feeling is the only way we've experienced democracy."
+    },
+    {
+     "t": "00:56",
+     "text": "I come from Guyana, a small former British colony on the northern coast of South America with fewer than a million people, and a democracy that is still very much a work in progress. In 1992, with the help of the Carter Center, we held our first free and fair elections in decades. And we've held elections every five years since, but our democracy remains, well, unevolved."
+    },
+    {
+     "t": "01:25",
+     "text": "As a journalist and someone who has worked both in and alongside government, I have spent years watching how democratic systems actually function in a small, polarized society. I write a column about these tensions, though I'm not entirely convinced anybody is reading it, which obviously makes me the perfect person to come here and tell you how to fix your democracy."
+    },
+    {
+     "t": "01:52",
+     "text": "(Laughter)"
+    },
+    {
+     "t": "01:53",
+     "text": "But seriously, when we think about or talk about the future of democracy, we should listen to the countries that are still wrestling with it because they understand exactly what can go wrong."
+    },
+    {
+     "t": "02:07",
+     "text": "And here is where I think we need to be a little more honest about the way we talk about democracy, because too often it is treated as something that can simply be adopted, a set of rules, elections or institutions that countries are expected to implement. But that's not how it works. Democracy doesn’t just run on principles -- it runs on conditions. And I think it's important for us to appreciate that countries are not identical and therefore, democracy cannot be seen as context-free."
+    },
+    {
+     "t": "02:44",
+     "text": "Democracy as we know it today was built on very specific historical and social contexts. And when we attempt to implement it without attention to the local realities, the flawed expectation is that it should function the same way. And it won’t, because democracy doesn't just work because it is implemented. It works because the conditions to support it have been built, and sometimes over decades. Conditions like strong institutions that outlast governments, economic security that allows people to speak freely and social trust among groups that don't always agree. In many cases, those conditions did not exist in countries like ours when democracy was introduced, and in some cases, they still don't. So oftentimes what we describe as failure is sometimes a system operating exactly as its conditions allow."
+    },
+    {
+     "t": "03:46",
+     "text": "For example, in Guyana, our institutions don't always function with full independence of political power. Take the media environment, for example. While freedom of expression is constitutionally protected, there are limited safeguards that support the freedom of the press or the full financial independence of the media. And so in a small economy, where the state is a major advertiser, withdrawal of state advertising could significantly affect a media house’s ability to operate -- and we've seen this play out."
+    },
+    {
+     "t": "04:23",
+     "text": "Just a few months ago, one of Guyana's longest-standing and widely regarded independent newspapers was forced to close after nearly four decades of operation. And this dynamic doesn't just stop with the newspaper. When so much opportunity flows through the state, people learn very quickly where the incentives lie."
+    },
+    {
+     "t": "04:47",
+     "text": "Or consider electoral systems. Elections here are free, but they're not always fair. There are limited controls in the use of state resources, as the incumbent can, and has spent billions on cash handouts and massive projects just days before an election. And I don't believe that we just woke up and decided to be undemocratic. What this is, is the result of missing conditions. The absence of strong, independent structures that could function regardless of who holds power."
+    },
+    {
+     "t": "05:26",
+     "text": "Now when people talk about strong democracies, they often look at countries like Norway and Sweden and Finland. In Sweden, journalists and even ordinary citizens can routinely request government records and documents. Transparency is such a normal part of everyday life that public scrutiny is not seen as confrontation. And elections work a little differently there, too. In many Nordic countries, political parties receive significant government funding, and campaigns rely less heavily on massive fundraising. The goal there is to create a little more distance between wealth and political influence and outcome."
+    },
+    {
+     "t": "06:13",
+     "text": "And here's why that buffer matters. Because when people feel like the playing field is fair, they are more likely to accept the outcome even when their side loses. So people still disagree, of course, and campaigns still get heated. But even if governments change, they don't usually feel like they will lose access or opportunity or their place in society. And so losing may very well feel disappointing, but it doesn't usually feel like a matter of survival. In those environments, democracy feels stable because the conditions underneath them are strong. That is, of course, until it comes under strain."
+    },
+    {
+     "t": "07:00",
+     "text": "Now for much of the 20th century, the United States was seen as a model of democratic stability. But in recent times, we have seen those underlying conditions begin to fray. Rising polarization, distrust in institutions and a growing anxiety about the legitimacy of elections. And when those pressures build, even long-standing democracies begin to feel more fragile. And for a long time, the global conversation has treated that fragility as failure. But what if failure is also exposure? What if living without those buffers forces you to see the system a little more clearly? What it depends on, where it bends and where it breaks. Because once you begin to see it more clearly, you begin to question it. To ask whether the way it is structured actually reflects the reality of the people it is meant to serve. And in many parts of the world, that questioning is not always welcomed, because experimentation, even when it is necessary, is seen as deviation, as something to be corrected rather than understood."
+    },
+    {
+     "t": "08:26",
+     "text": "A few weeks ago, an African leader declared, “Democracy kills,” and he urged other leaders to forget about implementing it altogether. Now I won’t pretend to speak for him, but I understood the sentiment, because across many African, Caribbean and South American countries, democracy arrives as a finished product, as something we were meant to perform rather than shape. But you know what I've come to appreciate? That a democracy that cannot be shaped by the people it serves will always feel imposed. And when something feels imposed, it will almost always be rejected. And so maybe the challenge is not whether democracy should exist. Perhaps the future of democracy relies on us, all of us, having the courage to keep refining it, to question it, and yes, to carefully and responsibly experiment with it."
+    },
+    {
+     "t": "09:32",
+     "text": "Thank you."
+    },
+    {
+     "t": "09:33",
+     "text": "(Applause)"
+    },
+    {
+     "t": "09:41",
+     "who": "Kelly Stoetzl",
+     "text": "Janelle, thank you so much. I want to ask you a question. So you spent the last few minutes talking about the fragility of democracy and some of the conditions that make it work. As someone who has experienced some of these challenges yourself, what gives you hope?"
+    },
+    {
+     "t": "10:01",
+     "who": "Janelle Persaud",
+     "text": "I mean, thanks, Kelly. As we speak -- I am not there because of a challenge that I've experienced. You know, in my country, government goes to great lengths to silence dissenting voices. And I mean, I'm sure this situation is not unique to Guyana, and so hope is something that is very difficult to attain. Last year, as a TEDx organizer here in Guyana, just one week before we held our event, our venue was pulled. And so these are the types of challenges that we experience. And so for me, as someone who is generally very optimistic when these situations occur, and when I read about what takes place in other countries, in your country and other parts of the world, where those were examples or models of democratic stability, it's difficult."
+    },
+    {
+     "t": "10:53",
+     "who": "Janelle Persaud",
+     "text": "But you know what gives me hope? The fact that even though I could not physically be there, you guys found a way for my idea to still be shared and that so many of us continue to gather. And even if it's ideas or conversations, that we still have thousands of us who are still very much committed to the principles of democratic stability. And you guys, all of you in this room and joining online, is what gives me hope about the future of democracy. It's in good hands."
+    },
+    {
+     "t": "11:25",
+     "who": "Kelly Stoetzl",
+     "text": "Well, thank you so much for joining us. We wish you were here with us. And thank you, thank you, thank you."
+    },
+    {
+     "t": "11:32",
+     "who": "Janelle Persaud",
+     "text": "You’re welcome."
+    },
+    {
+     "t": "11:33",
+     "who": "Janelle Persaud",
+     "text": "Thank you guys."
+    }
+   ],
+   "transcriptSrc": "TED 공식 대본 (ted.com) · CC BY-NC-ND 4.0",
+   "topic": "daily",
+   "stats": {
+    "wpm": 128,
+    "rare": 7.5
+   },
+   "level": 1
+  },
+  {
    "id": "ted10",
    "title": "Why your best investment choice is to go clean",
    "titleKo": "최고의 투자 선택이 친환경인 이유",
@@ -11156,6 +12397,1399 @@
     "rare": 9.2
    },
    "level": 3
+  },
+  {
+   "id": "ted13",
+   "title": "4 relationship traps that lead to burnout",
+   "titleKo": "번아웃으로 이어지는 관계 함정 4가지",
+   "speaker": "Eric Quintane",
+   "role": "조직 행동론 교수",
+   "event": "TEDxESMTBerlin (2025년 2월)",
+   "published": "2026-12-21",
+   "length": "16:31",
+   "show": "TED Talks Daily",
+   "talkUrl": "https://www.ted.com/talks/eric_quintane_4_relationship_traps_that_lead_to_burnout",
+   "range": "시점은 TED 강연 영상 기준이에요.",
+   "summary": "조직 행동론 교수 Quintane 는 동료끼리 서로 잘 아는 결속형 네트워크(Kelly)와 동료끼리 서로 모르는 개방형 네트워크(Alex)로 번아웃을 80% 넘는 정확도로 예측할 수 있다고 말해요. 결속형에서는 얽매는 규범과 감정 전염이, 개방형에서는 통제할 수 없는 상호 의존과 과도한 요구가 함정이 돼요. 6개월마다 관계 건강 검진을 하고, 결속형이면 새 동료와 교류해 네트워크를 넓히고, 개방형이면 나에게 요구하는 사람들을 서로 이어 주라고 권해요.",
+   "notes": [
+    "TED 공식 한국어 번역이 아직 없어요. 한국어 번역은 Claude 가 했고, 강연 이용 조건(CC BY-NC-ND 4.0) 때문에 공개 사이트 파일에는 넣지 않았어요. GitHub 접근 키를 입력한 기기와 claude.ai 사이트에서만 보여요. 공식 번역이 나오면 그것으로 바꿔요."
+   ],
+   "groups": [
+    {
+     "k": "toeic",
+     "title": "토익 빈출 단어",
+     "desc": "TSL(토익 단어 목록) · NGSL 상위 단어 중 비즈니스 지문에 자주 나오는 단어예요. 먼저 보세요."
+    },
+    {
+     "k": "talk",
+     "title": "강연 이해용 단어",
+     "desc": "토익에는 덜 나오지만 이 강연을 이해하는 데 필요한 단어예요."
+    },
+    {
+     "k": "phrase",
+     "title": "표현",
+     "desc": "두 단어 이상이 묶여 한 뜻이 되는 표현이에요."
+    }
+   ],
+   "words": [
+    {
+     "id": "ted13-001",
+     "g": "toeic",
+     "word": "organizational",
+     "pos": "a",
+     "meaning": "조직의",
+     "time": "00:00",
+     "example": {
+      "en": "I'm a professor of organizational behavior",
+      "ko": "나는 조직 행동론 교수다"
+     },
+     "hit": "organizational",
+     "tsl": 833
+    },
+    {
+     "id": "ted13-002",
+     "g": "toeic",
+     "word": "perspective",
+     "pos": "n",
+     "meaning": "관점",
+     "time": "00:00",
+     "example": {
+      "en": "I study them with a very specific perspective",
+      "ko": "나는 아주 구체적인 관점으로 그들을 연구한다"
+     },
+     "hit": "perspective",
+     "ngsl": 1496
+    },
+    {
+     "id": "ted13-003",
+     "g": "toeic",
+     "word": "represent",
+     "pos": "v",
+     "meaning": "나타내다",
+     "time": "00:30",
+     "example": {
+      "en": "You see people represented by circles",
+      "ko": "사람들이 원으로 표시돼 있다"
+     },
+     "hit": "represented",
+     "mod": "d02 representative",
+     "ngsl": 658
+    },
+    {
+     "id": "ted13-004",
+     "g": "phrase",
+     "word": "belong to",
+     "pos": "phr",
+     "meaning": "~에 속하다",
+     "time": "00:30",
+     "example": {
+      "en": "departments that they belong to",
+      "ko": "그들이 속한 부서"
+     },
+     "hit": "belong to"
+    },
+    {
+     "id": "ted13-005",
+     "g": "talk",
+     "word": "interconnected",
+     "pos": "a",
+     "meaning": "서로 연결된",
+     "time": "00:55",
+     "example": {
+      "en": "these departments are much more interconnected than what we thought before",
+      "ko": "이 부서들은 전에 생각한 것보다 훨씬 더 서로 연결돼 있다"
+     },
+     "hit": "interconnected"
+    },
+    {
+     "id": "ted13-006",
+     "g": "talk",
+     "word": "disconnected",
+     "pos": "a",
+     "meaning": "단절된, 떨어진",
+     "time": "00:55",
+     "example": {
+      "en": "it's almost completely disconnected from the organization",
+      "ko": "조직에서 거의 완전히 떨어져 있다"
+     },
+     "hit": "disconnected",
+     "tsl": 859
+    },
+    {
+     "id": "ted13-007",
+     "g": "toeic",
+     "word": "statistical",
+     "pos": "a",
+     "meaning": "통계의",
+     "time": "01:08",
+     "example": {
+      "en": "mathematical, statistical tools",
+      "ko": "수학적 · 통계적 도구"
+     },
+     "hit": "statistical"
+    },
+    {
+     "id": "ted13-008",
+     "g": "toeic",
+     "word": "precisely",
+     "pos": "ad",
+     "meaning": "정확히",
+     "time": "01:08",
+     "example": {
+      "en": "to understand precisely the position of individuals in organizations",
+      "ko": "조직 안 개인의 위치를 정확히 이해하다"
+     },
+     "hit": "precisely",
+     "ngsl": 2342
+    },
+    {
+     "id": "ted13-009",
+     "g": "toeic",
+     "word": "promote",
+     "pos": "v",
+     "meaning": "승진시키다",
+     "time": "01:08",
+     "example": {
+      "en": "their ability to be promoted",
+      "ko": "승진할 수 있는 능력"
+     },
+     "hit": "promoted",
+     "mod": "d01 promotion",
+     "ngsl": 1292
+    },
+    {
+     "id": "ted13-010",
+     "g": "toeic",
+     "word": "accumulate",
+     "pos": "v",
+     "meaning": "축적하다, 쌓다",
+     "time": "01:37",
+     "example": {
+      "en": "we've accumulated a vast body of empirical evidence",
+      "ko": "우리는 방대한 실증 증거를 쌓았다"
+     },
+     "hit": "accumulated",
+     "tsl": 563
+    },
+    {
+     "id": "ted13-011",
+     "g": "talk",
+     "word": "empirical",
+     "pos": "a",
+     "meaning": "실증적인, 경험에 근거한",
+     "time": "01:37",
+     "example": {
+      "en": "a vast body of empirical evidence",
+      "ko": "방대한 실증 증거"
+     },
+     "hit": "empirical"
+    },
+    {
+     "id": "ted13-012",
+     "g": "phrase",
+     "word": "a body of",
+     "pos": "phr",
+     "meaning": "다량의, 많은 양의",
+     "time": "01:37",
+     "example": {
+      "en": "a vast body of empirical evidence",
+      "ko": "방대한 실증 증거"
+     },
+     "hit": "body of"
+    },
+    {
+     "id": "ted13-013",
+     "g": "talk",
+     "word": "cohesive",
+     "pos": "a",
+     "meaning": "결속력 있는, 응집력 있는",
+     "time": "02:00",
+     "example": {
+      "en": "Kelly is in what we call a cohesive network structure",
+      "ko": "Kelly 는 결속형 네트워크 구조에 있다"
+     },
+     "hit": "cohesive"
+    },
+    {
+     "id": "ted13-014",
+     "g": "phrase",
+     "word": "rely on",
+     "pos": "phr",
+     "meaning": "~에 의지하다",
+     "time": "02:00",
+     "example": {
+      "en": "she can rely on support from her coworkers",
+      "ko": "그녀는 동료들의 지원에 의지할 수 있다"
+     },
+     "hit": "rely on"
+    },
+    {
+     "id": "ted13-015",
+     "g": "phrase",
+     "word": "count on",
+     "pos": "phr",
+     "meaning": "~을 믿다, ~에 기대다",
+     "time": "02:00",
+     "example": {
+      "en": "she can count on them",
+      "ko": "그녀는 그들을 믿을 수 있다"
+     },
+     "hit": "count on"
+    },
+    {
+     "id": "ted13-016",
+     "g": "toeic",
+     "word": "recognition",
+     "pos": "n",
+     "meaning": "인정",
+     "time": "02:00",
+     "example": {
+      "en": "they actually have a lot of recognition at work",
+      "ko": "그들은 직장에서 인정을 많이 받는다"
+     },
+     "hit": "recognition",
+     "ngsl": 2013
+    },
+    {
+     "id": "ted13-017",
+     "g": "talk",
+     "word": "validation",
+     "pos": "n",
+     "meaning": "인정, 확인",
+     "time": "02:00",
+     "example": {
+      "en": "a lot of recognition at work and validation at work",
+      "ko": "직장에서의 많은 인정과 확인"
+     },
+     "hit": "validation"
+    },
+    {
+     "id": "ted13-018",
+     "g": "toeic",
+     "word": "coordinate",
+     "pos": "v",
+     "meaning": "조정하다, 협력하다",
+     "time": "02:00",
+     "example": {
+      "en": "Kelly is able to coordinate quickly",
+      "ko": "Kelly 는 빠르게 조정할 수 있다"
+     },
+     "hit": "coordinate",
+     "tsl": 221
+    },
+    {
+     "id": "ted13-019",
+     "g": "toeic",
+     "word": "awareness",
+     "pos": "n",
+     "meaning": "인식, 앎",
+     "time": "02:56",
+     "example": {
+      "en": "They have little awareness of each other.",
+      "ko": "그들은 서로를 거의 모른다."
+     },
+     "hit": "awareness",
+     "mod": "d02 awareness",
+     "ngsl": 2423
+    },
+    {
+     "id": "ted13-020",
+     "g": "toeic",
+     "word": "function",
+     "pos": "n",
+     "meaning": "직무, 기능",
+     "time": "02:56",
+     "example": {
+      "en": "different functions, different departments in the organizations",
+      "ko": "조직 안의 다른 직무, 다른 부서"
+     },
+     "hit": "functions",
+     "ngsl": 702
+    },
+    {
+     "id": "ted13-021",
+     "g": "phrase",
+     "word": "be exposed to",
+     "pos": "phr",
+     "meaning": "~에 노출되다, ~을 접하다",
+     "time": "02:56",
+     "example": {
+      "en": "Alex is exposed to very different information",
+      "ko": "Alex 는 매우 다른 정보를 접한다"
+     },
+     "hit": "exposed to"
+    },
+    {
+     "id": "ted13-022",
+     "g": "toeic",
+     "word": "translate",
+     "pos": "v",
+     "meaning": "옮기다, 전환하다",
+     "time": "02:56",
+     "example": {
+      "en": "how to translate a solution, an idea, from one context to another",
+      "ko": "해결책이나 아이디어를 한 맥락에서 다른 맥락으로 옮기는 방법"
+     },
+     "hit": "translate",
+     "ngsl": 2310
+    },
+    {
+     "id": "ted13-023",
+     "g": "phrase",
+     "word": "bring to the table",
+     "pos": "phr",
+     "meaning": "(아이디어 등을) 내놓다",
+     "time": "03:54",
+     "example": {
+      "en": "she brings different solutions to the table",
+      "ko": "그녀는 다른 해결책을 내놓는다"
+     },
+     "hit": "to the table"
+    },
+    {
+     "id": "ted13-024",
+     "g": "toeic",
+     "word": "combine",
+     "pos": "v",
+     "meaning": "결합하다",
+     "time": "03:54",
+     "example": {
+      "en": "she's able to combine them together",
+      "ko": "그녀는 그것들을 결합할 수 있다"
+     },
+     "hit": "combine",
+     "ngsl": 1244
+    },
+    {
+     "id": "ted13-025",
+     "g": "toeic",
+     "word": "decade",
+     "pos": "n",
+     "meaning": "10년",
+     "time": "04:12",
+     "example": {
+      "en": "over the last three decades",
+      "ko": "지난 30년 동안"
+     },
+     "hit": "decades",
+     "ngsl": 1130
+    },
+    {
+     "id": "ted13-026",
+     "g": "phrase",
+     "word": "be associated with",
+     "pos": "phr",
+     "meaning": "~와 관련되다",
+     "time": "04:12",
+     "example": {
+      "en": "problems that can be associated with them",
+      "ko": "그것들과 관련될 수 있는 문제"
+     },
+     "hit": "associated with"
+    },
+    {
+     "id": "ted13-027",
+     "g": "talk",
+     "word": "leap",
+     "pos": "n",
+     "meaning": "비약, 도약",
+     "time": "04:36",
+     "example": {
+      "en": "it's not a big leap",
+      "ko": "큰 비약이 아니다"
+     },
+     "hit": "leap",
+     "ngsl": 2730
+    },
+    {
+     "id": "ted13-028",
+     "g": "toeic",
+     "word": "domestic",
+     "pos": "a",
+     "meaning": "가정의, 국내의",
+     "time": "04:46",
+     "example": {
+      "en": "my wife did her PhD in domestic violence",
+      "ko": "아내는 가정 폭력으로 박사 학위를 받았다"
+     },
+     "hit": "domestic",
+     "ngsl": 1454
+    },
+    {
+     "id": "ted13-029",
+     "g": "talk",
+     "word": "quantitative",
+     "pos": "a",
+     "meaning": "양적인, 정량적인",
+     "time": "04:46",
+     "example": {
+      "en": "I'm a quantitative researcher",
+      "ko": "나는 정량 연구자다"
+     },
+     "hit": "quantitative"
+    },
+    {
+     "id": "ted13-030",
+     "g": "talk",
+     "word": "strike",
+     "pos": "v",
+     "meaning": "(생각이) 들다, 인상을 주다",
+     "time": "04:46",
+     "example": {
+      "en": "what struck me is that",
+      "ko": "내가 인상 깊었던 점은"
+     },
+     "hit": "struck",
+     "ngsl": 776
+    },
+    {
+     "id": "ted13-031",
+     "g": "talk",
+     "word": "abusive",
+     "pos": "a",
+     "meaning": "학대하는",
+     "time": "04:46",
+     "example": {
+      "en": "some of those victims will stay in abusive relationships for years",
+      "ko": "피해자 중 일부는 학대하는 관계에 몇 년씩 머문다"
+     },
+     "hit": "abusive"
+    },
+    {
+     "id": "ted13-032",
+     "g": "phrase",
+     "word": "break free",
+     "pos": "phr",
+     "meaning": "(구속에서) 벗어나다",
+     "time": "04:46",
+     "example": {
+      "en": "escape from the relationship and break free",
+      "ko": "관계에서 빠져나와 벗어나다"
+     },
+     "hit": "break free"
+    },
+    {
+     "id": "ted13-033",
+     "g": "talk",
+     "word": "consciousness",
+     "pos": "n",
+     "meaning": "의식, 인식",
+     "time": "06:22",
+     "example": {
+      "en": "there was a big rise in consciousness of burnout",
+      "ko": "번아웃에 대한 인식이 크게 높아졌다"
+     },
+     "hit": "consciousness"
+    },
+    {
+     "id": "ted13-034",
+     "g": "talk",
+     "word": "epidemic",
+     "pos": "n",
+     "meaning": "유행병, (급속한) 확산",
+     "time": "06:22",
+     "example": {
+      "en": "the next epidemic in the workplace",
+      "ko": "직장의 다음 유행병"
+     },
+     "hit": "epidemic"
+    },
+    {
+     "id": "ted13-035",
+     "g": "toeic",
+     "word": "occupational",
+     "pos": "a",
+     "meaning": "직업의",
+     "time": "06:22",
+     "example": {
+      "en": "recognized burnout as an occupational syndrome",
+      "ko": "번아웃을 직업 관련 증후군으로 인정했다"
+     },
+     "hit": "occupational"
+    },
+    {
+     "id": "ted13-036",
+     "g": "toeic",
+     "word": "characterize",
+     "pos": "v",
+     "meaning": "특징짓다",
+     "time": "06:22",
+     "example": {
+      "en": "It's characterized by exhaustion, by cynicism",
+      "ko": "탈진과 냉소가 특징이다"
+     },
+     "hit": "characterized",
+     "ngsl": 2325
+    },
+    {
+     "id": "ted13-037",
+     "g": "talk",
+     "word": "exhaustion",
+     "pos": "n",
+     "meaning": "탈진, 극심한 피로",
+     "time": "06:22",
+     "example": {
+      "en": "It's characterized by exhaustion",
+      "ko": "탈진이 특징이다"
+     },
+     "hit": "exhaustion"
+    },
+    {
+     "id": "ted13-038",
+     "g": "talk",
+     "word": "cynicism",
+     "pos": "n",
+     "meaning": "냉소",
+     "time": "06:22",
+     "example": {
+      "en": "by exhaustion, by cynicism",
+      "ko": "탈진과 냉소로"
+     },
+     "hit": "cynicism"
+    },
+    {
+     "id": "ted13-039",
+     "g": "toeic",
+     "word": "excessive",
+     "pos": "a",
+     "meaning": "과도한",
+     "time": "06:22",
+     "example": {
+      "en": "it's typically caused by excessive stress at work",
+      "ko": "보통 직장의 과도한 스트레스 때문에 생긴다"
+     },
+     "hit": "excessive",
+     "tsl": 634
+    },
+    {
+     "id": "ted13-040",
+     "g": "toeic",
+     "word": "conduct",
+     "pos": "v",
+     "meaning": "(조사 등을) 실시하다",
+     "time": "06:22",
+     "example": {
+      "en": "There have been many surveys that have been conducted since then",
+      "ko": "그 뒤로 많은 조사가 실시됐다"
+     },
+     "hit": "conducted",
+     "ngsl": 1054
+    },
+    {
+     "id": "ted13-041",
+     "g": "toeic",
+     "word": "widespread",
+     "pos": "a",
+     "meaning": "널리 퍼진",
+     "time": "06:22",
+     "example": {
+      "en": "it's a widespread phenomenon",
+      "ko": "널리 퍼진 현상이다"
+     },
+     "hit": "widespread"
+    },
+    {
+     "id": "ted13-042",
+     "g": "toeic",
+     "word": "phenomenon",
+     "pos": "n",
+     "meaning": "현상",
+     "time": "06:22",
+     "example": {
+      "en": "it's a widespread phenomenon",
+      "ko": "널리 퍼진 현상이다"
+     },
+     "hit": "phenomenon",
+     "ngsl": 2096
+    },
+    {
+     "id": "ted13-043",
+     "g": "talk",
+     "word": "toxic",
+     "pos": "a",
+     "meaning": "유해한, 해로운",
+     "time": "06:22",
+     "example": {
+      "en": "a toxic work environment will typically cause this burnout",
+      "ko": "해로운 업무 환경이 보통 이 번아웃을 일으킨다"
+     },
+     "hit": "toxic"
+    },
+    {
+     "id": "ted13-044",
+     "g": "toeic",
+     "word": "vague",
+     "pos": "a",
+     "meaning": "모호한",
+     "time": "07:10",
+     "example": {
+      "en": "That was vague, that was a bit ambiguous.",
+      "ko": "그건 모호하고 좀 애매했다."
+     },
+     "hit": "vague"
+    },
+    {
+     "id": "ted13-045",
+     "g": "talk",
+     "word": "ambiguous",
+     "pos": "a",
+     "meaning": "애매한",
+     "time": "07:10",
+     "example": {
+      "en": "that was a bit ambiguous",
+      "ko": "좀 애매했다"
+     },
+     "hit": "ambiguous"
+    },
+    {
+     "id": "ted13-046",
+     "g": "toeic",
+     "word": "predictive",
+     "pos": "a",
+     "meaning": "예측하는",
+     "time": "07:10",
+     "example": {
+      "en": "using predictive models",
+      "ko": "예측 모형을 써서"
+     },
+     "hit": "predictive"
+    },
+    {
+     "id": "ted13-047",
+     "g": "toeic",
+     "word": "highlight",
+     "pos": "v",
+     "meaning": "강조하다, 소개하다",
+     "time": "08:10",
+     "example": {
+      "en": "I wanted to highlight a few of the insights",
+      "ko": "몇 가지 통찰을 소개하고 싶었다"
+     },
+     "hit": "highlight",
+     "ngsl": 1904
+    },
+    {
+     "id": "ted13-048",
+     "g": "toeic",
+     "word": "insight",
+     "pos": "n",
+     "meaning": "통찰, 깨달음",
+     "time": "08:10",
+     "example": {
+      "en": "a few of the insights that we've already been able to identify",
+      "ko": "우리가 이미 찾아낸 몇 가지 통찰"
+     },
+     "hit": "insights",
+     "ngsl": 2505
+    },
+    {
+     "id": "ted13-049",
+     "g": "phrase",
+     "word": "correspond to",
+     "pos": "phr",
+     "meaning": "~에 해당하다, ~와 일치하다",
+     "time": "08:10",
+     "example": {
+      "en": "they correspond to the two network structures",
+      "ko": "그것들은 두 네트워크 구조에 해당한다"
+     },
+     "hit": "correspond to"
+    },
+    {
+     "id": "ted13-050",
+     "g": "talk",
+     "word": "embedded",
+     "pos": "a",
+     "meaning": "깊이 속한, 박혀 있는",
+     "time": "08:35",
+     "example": {
+      "en": "The cohesive network structure that Kelly is embedded in",
+      "ko": "Kelly 가 깊이 속한 결속형 네트워크 구조"
+     },
+     "hit": "embedded",
+     "tsl": 1044
+    },
+    {
+     "id": "ted13-051",
+     "g": "talk",
+     "word": "norm",
+     "pos": "n",
+     "meaning": "규범",
+     "time": "08:35",
+     "example": {
+      "en": "norms of behavior start to emerge",
+      "ko": "행동 규범이 생겨나기 시작한다"
+     },
+     "hit": "norms"
+    },
+    {
+     "id": "ted13-052",
+     "g": "toeic",
+     "word": "emerge",
+     "pos": "v",
+     "meaning": "생겨나다, 나타나다",
+     "time": "08:35",
+     "example": {
+      "en": "norms of behavior start to emerge",
+      "ko": "행동 규범이 생겨나기 시작한다"
+     },
+     "hit": "emerge",
+     "ngsl": 1211
+    },
+    {
+     "id": "ted13-053",
+     "g": "toeic",
+     "word": "appropriate",
+     "pos": "a",
+     "meaning": "적절한",
+     "time": "08:35",
+     "example": {
+      "en": "what is appropriate, what is not appropriate to do or to think",
+      "ko": "무엇을 하거나 생각하는 것이 적절하고 적절하지 않은지"
+     },
+     "hit": "appropriate",
+     "ngsl": 1019
+    },
+    {
+     "id": "ted13-054",
+     "g": "toeic",
+     "word": "binding",
+     "pos": "a",
+     "meaning": "구속력 있는, 얽매는",
+     "time": "08:35",
+     "example": {
+      "en": "they can actually feel very binding",
+      "ko": "실제로 매우 얽매는 것처럼 느껴질 수 있다"
+     },
+     "hit": "binding",
+     "ngsl": 1411
+    },
+    {
+     "id": "ted13-055",
+     "g": "talk",
+     "word": "diverge",
+     "pos": "v",
+     "meaning": "갈라지다, 달라지다",
+     "time": "08:35",
+     "example": {
+      "en": "the interest of the person diverged substantially from the interests of the group",
+      "ko": "개인의 이익이 집단의 이익과 크게 달라졌다"
+     },
+     "hit": "diverged"
+    },
+    {
+     "id": "ted13-056",
+     "g": "toeic",
+     "word": "substantially",
+     "pos": "ad",
+     "meaning": "상당히, 크게",
+     "time": "08:35",
+     "example": {
+      "en": "diverged substantially from the interests of the group",
+      "ko": "집단의 이익과 크게 달라졌다"
+     },
+     "hit": "substantially",
+     "tsl": 794
+    },
+    {
+     "id": "ted13-057",
+     "g": "talk",
+     "word": "contagion",
+     "pos": "n",
+     "meaning": "전염",
+     "time": "09:25",
+     "example": {
+      "en": "The second trap is called emotional contagion",
+      "ko": "두 번째 함정은 감정 전염이라고 한다"
+     },
+     "hit": "contagion"
+    },
+    {
+     "id": "ted13-058",
+     "g": "talk",
+     "word": "frustration",
+     "pos": "n",
+     "meaning": "좌절감, 답답함",
+     "time": "09:25",
+     "example": {
+      "en": "they feel frustration",
+      "ko": "그들은 답답함을 느낀다"
+     },
+     "hit": "frustration"
+    },
+    {
+     "id": "ted13-059",
+     "g": "phrase",
+     "word": "echo chamber",
+     "pos": "phr",
+     "meaning": "반향실(같은 의견만 되울리는 공간)",
+     "time": "09:25",
+     "example": {
+      "en": "the cohesive structure acts like an echo chamber",
+      "ko": "결속형 구조가 반향실처럼 작동한다"
+     },
+     "hit": "echo chamber"
+    },
+    {
+     "id": "ted13-060",
+     "g": "talk",
+     "word": "amplify",
+     "pos": "v",
+     "meaning": "증폭시키다, 키우다",
+     "time": "09:25",
+     "example": {
+      "en": "It amplifies those negative emotions",
+      "ko": "그것은 부정적인 감정을 키운다"
+     },
+     "hit": "amplifies"
+    },
+    {
+     "id": "ted13-061",
+     "g": "phrase",
+     "word": "be subject to",
+     "pos": "phr",
+     "meaning": "~을 겪기 쉽다, ~의 대상이 되다",
+     "time": "10:17",
+     "example": {
+      "en": "it's still subject to a couple of those relational traps",
+      "ko": "그래도 그 관계 함정 몇 가지를 겪기 쉽다"
+     },
+     "hit": "subject to"
+    },
+    {
+     "id": "ted13-062",
+     "g": "talk",
+     "word": "interdependency",
+     "pos": "n",
+     "meaning": "상호 의존",
+     "time": "10:33",
+     "example": {
+      "en": "we call it uncontrollable interdependencies",
+      "ko": "우리는 그것을 통제할 수 없는 상호 의존이라 부른다"
+     },
+     "hit": "interdependencies"
+    },
+    {
+     "id": "ted13-063",
+     "g": "toeic",
+     "word": "administrative",
+     "pos": "a",
+     "meaning": "행정의",
+     "time": "10:33",
+     "example": {
+      "en": "the legal experts, the administrative people",
+      "ko": "법률 전문가, 행정 직원"
+     },
+     "hit": "administrative",
+     "tsl": 212
+    },
+    {
+     "id": "ted13-064",
+     "g": "phrase",
+     "word": "end up",
+     "pos": "phr",
+     "meaning": "결국 ~하게 되다",
+     "time": "10:33",
+     "example": {
+      "en": "they ended up having no control about the quality of their work",
+      "ko": "그들은 결국 자기 업무의 질을 통제하지 못하게 됐다"
+     },
+     "hit": "ended up"
+    },
+    {
+     "id": "ted13-065",
+     "g": "talk",
+     "word": "inordinate",
+     "pos": "a",
+     "meaning": "지나친, 과도한",
+     "time": "10:33",
+     "example": {
+      "en": "experience inordinate amount of stress",
+      "ko": "지나친 스트레스를 겪다"
+     },
+     "hit": "inordinate"
+    },
+    {
+     "id": "ted13-066",
+     "g": "toeic",
+     "word": "demand",
+     "pos": "n",
+     "meaning": "요구",
+     "time": "11:22",
+     "example": {
+      "en": "The last trap, we call it excessive demands.",
+      "ko": "마지막 함정은 과도한 요구라고 부른다."
+     },
+     "hit": "demands",
+     "ngsl": 570
+    },
+    {
+     "id": "ted13-067",
+     "g": "toeic",
+     "word": "requirement",
+     "pos": "n",
+     "meaning": "요구 사항",
+     "time": "11:22",
+     "example": {
+      "en": "they have different requirements",
+      "ko": "그들은 요구 사항이 서로 다르다"
+     },
+     "hit": "requirements",
+     "mod": "d01 requirement",
+     "ngsl": 1204
+    },
+    {
+     "id": "ted13-068",
+     "g": "toeic",
+     "word": "workload",
+     "pos": "n",
+     "meaning": "업무량",
+     "time": "11:22",
+     "example": {
+      "en": "this increases the workload on Alex so much",
+      "ko": "이것이 Alex 의 업무량을 크게 늘린다"
+     },
+     "hit": "workload"
+    },
+    {
+     "id": "ted13-069",
+     "g": "toeic",
+     "word": "demonstrate",
+     "pos": "v",
+     "meaning": "입증하다, 보여 주다",
+     "time": "11:22",
+     "example": {
+      "en": "we demonstrate that individuals who are placed in these positions",
+      "ko": "이런 위치에 놓인 개인이 ~라는 것을 입증한다"
+     },
+     "hit": "demonstrate",
+     "ngsl": 1272
+    },
+    {
+     "id": "ted13-070",
+     "g": "talk",
+     "word": "constraining",
+     "pos": "a",
+     "meaning": "제약하는, 답답하게 하는",
+     "time": "12:09",
+     "example": {
+      "en": "you start to feel that it's constraining",
+      "ko": "그것이 답답하다고 느끼기 시작한다"
+     },
+     "hit": "constraining"
+    },
+    {
+     "id": "ted13-071",
+     "g": "phrase",
+     "word": "stretch too thin",
+     "pos": "phr",
+     "meaning": "(일이 많아) 힘이 분산되다, 너무 무리하다",
+     "time": "12:09",
+     "example": {
+      "en": "you might feel that you stretch too thin",
+      "ko": "너무 무리하고 있다고 느낄 수 있다"
+     },
+     "hit": "stretch too thin"
+    },
+    {
+     "id": "ted13-072",
+     "g": "toeic",
+     "word": "recommendation",
+     "pos": "n",
+     "meaning": "권고, 추천",
+     "time": "12:58",
+     "example": {
+      "en": "we have a simple recommendation",
+      "ko": "간단한 권고가 있다"
+     },
+     "hit": "recommendation",
+     "ngsl": 1534
+    },
+    {
+     "id": "ted13-073",
+     "g": "toeic",
+     "word": "dismiss",
+     "pos": "v",
+     "meaning": "묵살하다, 일축하다",
+     "time": "13:15",
+     "example": {
+      "en": "without fearing that you're going to be rejected or dismissed too quickly",
+      "ko": "거절당하거나 너무 쉽게 묵살될까 걱정하지 않고"
+     },
+     "hit": "dismissed",
+     "ngsl": 2392
+    },
+    {
+     "id": "ted13-074",
+     "g": "talk",
+     "word": "energize",
+     "pos": "v",
+     "meaning": "활력을 주다",
+     "time": "13:32",
+     "example": {
+      "en": "if people around you still energize you",
+      "ko": "주변 사람들이 여전히 활력을 주는지"
+     },
+     "hit": "energize"
+    },
+    {
+     "id": "ted13-075",
+     "g": "phrase",
+     "word": "on the contrary",
+     "pos": "phr",
+     "meaning": "반대로",
+     "time": "13:32",
+     "example": {
+      "en": "on the contrary, do you feel that you’re exhausted",
+      "ko": "반대로, 지쳤다고 느끼는가"
+     },
+     "hit": "on the contrary"
+    },
+    {
+     "id": "ted13-076",
+     "g": "talk",
+     "word": "gossip",
+     "pos": "n",
+     "meaning": "험담, 뒷말",
+     "time": "13:32",
+     "example": {
+      "en": "because there is so much gossip",
+      "ko": "험담이 너무 많아서"
+     },
+     "hit": "gossip",
+     "tsl": 1137
+    },
+    {
+     "id": "ted13-077",
+     "g": "toeic",
+     "word": "ensure",
+     "pos": "v",
+     "meaning": "보장하다, 확실히 하다",
+     "time": "13:51",
+     "example": {
+      "en": "you can't ensure the quality or the timeliness of your outcomes",
+      "ko": "결과물의 질이나 기한 준수를 보장할 수 없다"
+     },
+     "hit": "ensure",
+     "ngsl": 1153
+    },
+    {
+     "id": "ted13-078",
+     "g": "toeic",
+     "word": "timeliness",
+     "pos": "n",
+     "meaning": "적시성, 기한 준수",
+     "time": "13:51",
+     "example": {
+      "en": "the quality or the timeliness of your outcomes",
+      "ko": "결과물의 질이나 기한 준수"
+     },
+     "hit": "timeliness"
+    },
+    {
+     "id": "ted13-079",
+     "g": "toeic",
+     "word": "constantly",
+     "pos": "ad",
+     "meaning": "끊임없이",
+     "time": "14:04",
+     "example": {
+      "en": "do you feel that you're actually constantly pulled in different directions?",
+      "ko": "끊임없이 여러 방향으로 끌려다닌다고 느끼는가?"
+     },
+     "hit": "constantly",
+     "ngsl": 2154
+    },
+    {
+     "id": "ted13-080",
+     "g": "toeic",
+     "word": "diversify",
+     "pos": "v",
+     "meaning": "다양화하다",
+     "time": "14:15",
+     "example": {
+      "en": "what you need to do is diversify your network",
+      "ko": "해야 할 일은 네트워크를 다양화하는 것이다"
+     },
+     "hit": "diversify"
+    },
+    {
+     "id": "ted13-081",
+     "g": "phrase",
+     "word": "a breath of fresh air",
+     "pos": "phr",
+     "meaning": "새로운 활력, 신선한 바람",
+     "time": "14:15",
+     "example": {
+      "en": "It gives you a breath of fresh air",
+      "ko": "그것은 신선한 바람을 불어넣는다"
+     },
+     "hit": "a breath of fresh air"
+    },
+    {
+     "id": "ted13-082",
+     "g": "toeic",
+     "word": "interaction",
+     "pos": "n",
+     "meaning": "상호 작용, 교류",
+     "time": "14:15",
+     "example": {
+      "en": "reduce the interactions with your very close group of colleagues",
+      "ko": "아주 가까운 동료 집단과의 교류를 줄이다"
+     },
+     "hit": "interactions",
+     "ngsl": 1877
+    },
+    {
+     "id": "ted13-083",
+     "g": "talk",
+     "word": "refocus",
+     "pos": "v",
+     "meaning": "다시 집중하다",
+     "time": "14:52",
+     "example": {
+      "en": "you need to refocus on your core group",
+      "ko": "핵심 집단에 다시 집중해야 한다"
+     },
+     "hit": "refocus"
+    },
+    {
+     "id": "ted13-084",
+     "g": "toeic",
+     "word": "core",
+     "pos": "a",
+     "meaning": "핵심의",
+     "time": "14:52",
+     "example": {
+      "en": "you need to refocus on your core group",
+      "ko": "핵심 집단에 다시 집중해야 한다"
+     },
+     "hit": "core",
+     "ngsl": 1830
+    },
+    {
+     "id": "ted13-085",
+     "g": "talk",
+     "word": "bypass",
+     "pos": "v",
+     "meaning": "거치지 않다, 우회하다",
+     "time": "14:52",
+     "example": {
+      "en": "that's going to bypass you to some extent",
+      "ko": "그러면 어느 정도는 당신을 거치지 않게 된다"
+     },
+     "hit": "bypass"
+    },
+    {
+     "id": "ted13-086",
+     "g": "phrase",
+     "word": "to some extent",
+     "pos": "phr",
+     "meaning": "어느 정도",
+     "time": "14:52",
+     "example": {
+      "en": "that's going to bypass you to some extent",
+      "ko": "그러면 어느 정도는 당신을 거치지 않게 된다"
+     },
+     "hit": "to some extent"
+    },
+    {
+     "id": "ted13-087",
+     "g": "toeic",
+     "word": "synergy",
+     "pos": "n",
+     "meaning": "시너지, 상승효과",
+     "time": "14:52",
+     "example": {
+      "en": "create synergies where you're not needed to satisfy their demands",
+      "ko": "당신 없이도 그들의 요구를 충족하는 시너지를 만들다"
+     },
+     "hit": "synergies"
+    },
+    {
+     "id": "ted13-088",
+     "g": "toeic",
+     "word": "satisfy",
+     "pos": "v",
+     "meaning": "충족시키다",
+     "time": "14:52",
+     "example": {
+      "en": "you're not needed to satisfy their demands",
+      "ko": "그들의 요구를 충족하는 데 당신이 필요 없다"
+     },
+     "hit": "satisfy",
+     "mod": "d05 satisfied",
+     "ngsl": 1154
+    },
+    {
+     "id": "ted13-089",
+     "g": "phrase",
+     "word": "close in",
+     "pos": "phr",
+     "meaning": "(포위하듯) 조여 오다",
+     "time": "15:38",
+     "example": {
+      "en": "it's starting to close in",
+      "ko": "그것이 조여 오기 시작한다"
+     },
+     "hit": "close in"
+    },
+    {
+     "id": "ted13-090",
+     "g": "talk",
+     "word": "fascinated",
+     "pos": "a",
+     "meaning": "매료된",
+     "time": "16:08",
+     "example": {
+      "en": "fascinated and excited by everything we can learn about those networks",
+      "ko": "그 네트워크에 대해 배울 수 있는 모든 것에 매료되고 들뜬"
+     },
+     "hit": "fascinated",
+     "ngsl": 2124
+    }
+   ],
+   "transcript": [
+    {
+     "t": "00:00",
+     "text": "I'm a professor of organizational behavior, and as my students very well know, it means that I study people in organizations. Now I study them with a very specific perspective. I focus on their relationships. I focus on networks, the pattern of relationships people build with each other inside organizations. And when we do that, we have a different image of organizations that start to appear in front of our eyes."
+    },
+    {
+     "t": "00:30",
+     "text": "So let me give you an example. This is an organization I've studied. You see people represented by circles, and their colors represent departments that they belong to. Now when we apply this network perspective to this organization, we start to see another image of the organization that appears. We start to see some things that were not visible at first and they become obvious."
+    },
+    {
+     "t": "00:55",
+     "text": "For example, these departments are much more interconnected than what we thought before. Or this purple department all the way at the top, feels like it's almost completely disconnected from the organization."
+    },
+    {
+     "t": "01:08",
+     "text": "Now the network perspective gives us many more tools, mathematical, statistical tools to understand precisely the position of individuals in organizations and how those positions, the network that surrounds them, actually affect how they think. And this has been related in the world of organizations to many important outcomes like their performance, their creativity, their ability to be promoted, or whether they're going to leave the organization."
+    },
+    {
+     "t": "01:37",
+     "text": "And over the last 30 years, we've accumulated a vast body of empirical evidence showing that these networks matter, and they matter across cultural contexts, they matter across industries, across types of organizations. And we've learned that there are two typical network structures that particularly matter. And I'll tell you a little bit more about them."
+    },
+    {
+     "t": "02:00",
+     "text": "Meet Kelly. Kelly is in what we call a cohesive network structure. That means Kelly has strong relationships with her colleagues, but also all of her colleagues know each other, they trust each other, they talk with each other frequently. And without knowing anything else about Kelly or her colleagues, we can actually know a few things about her. We know that she can rely on support from her coworkers. When there is a crisis, something goes wrong, she can count on them. And because people talk often, they exchange information about each other's work, they actually have a lot of recognition at work and validation at work. We also know that they talk frequently, that means communication spreads quickly and effectively, it means that Kelly is able to coordinate quickly. She's able to solve problems fast, and she is able to implement her ideas pretty quickly as well."
+    },
+    {
+     "t": "02:56",
+     "text": "Alex is in a very different type of network structure. Alex is in an open network structure, which means that her colleagues don't know each other. They don't talk to each other. They have little awareness of each other. What we’ve learned is that this means, well, they come from different social groups, different functions, different departments in the organizations, they might work in different countries. And that's important because what we've identified with this is that Alex is exposed to very different information, different perspectives, different ways to think about problems. What this gives Alex is a source of information, but also it gives her skills that are developed over time about how to think differently about problems, how to translate a solution, an idea, from one context to another. She has translation skills that have been developed. Alex also has control over that information, which gives her quite a lot of power."
+    },
+    {
+     "t": "03:54",
+     "text": "So with this network structure, we know that Alex tends to be recognized for creativity. She tends to be recognized because she brings different solutions to the table. She sees things from different perspectives, and she's able to combine them together. It's a very powerful position."
+    },
+    {
+     "t": "04:12",
+     "text": "Now as mentioned, we’ve learned a lot about those network structures. And there's a big body of work over the last three decades that has accumulated evidence, mine included, about all the positive benefits that we can get from belonging to some of those structures. But we have very little understanding of any negative outcomes, problems that can be associated with them."
+    },
+    {
+     "t": "04:36",
+     "text": "Now, it might [be] surprising, it's not a big leap. You know, positive, negative. But it took us, or it took me, years to realize we don't know those negative aspects."
+    },
+    {
+     "t": "04:46",
+     "text": "In fact, and it's interesting because there were a few seeds that were planted very early on, a long time ago, when I was doing my PhD. And I did my PhD in management, but I did my PhD at the same time as my wife, and my wife did her PhD in domestic violence. She was studying victims of domestic violence. And unlike me, I'm a quantitative researcher, that means I use large data sets. I look at statistics, mathematics. My wife actually talks to people. She hears, she listens to the stories. And when she was telling me about some of the stories of victims of domestic violence, what struck me is that some of those victims will stay in abusive relationships for years, decades, even. One of the main reasons was that the family and friends of the victims of domestic violence had strong views, in particular, views about what it means to be in a relationship, about what it means to be married. And they wouldn't let the victims of domestic violence escape from the relationship and break free."
+    },
+    {
+     "t": "06:05",
+     "text": "Now in the world of organizations, there are negative relationships. We can have a difficult coworker, we can have a bad boss and we can identify them, but we don't know or we did not know about the potential negative impacts of those network structures."
+    },
+    {
+     "t": "06:22",
+     "text": "About six years ago, there was a big rise in consciousness of burnout as the next epidemic in the workplace. In 2019, the World Health Organization recognized burnout as an occupational syndrome. It's characterized by exhaustion, by cynicism, and it's typically caused by excessive stress at work. There have been many surveys that have been conducted since then, and this one shows that it's a widespread phenomenon, with 49 percent of employees, in this survey done by McKinsey, reporting that they were experiencing some sort, some type of burnout. One interesting element is that they identify that a toxic work environment will typically cause this burnout."
+    },
+    {
+     "t": "07:10",
+     "text": "Now what is a typical work environment? How do you measure it, what does it actually mean? That was vague, that was a bit ambiguous. It's not very precise. And so that's where I thought that network analysis, with its ability to make visible things that are hidden, to characterize networks very precisely, could be helpful. So I started research projects. And research projects, for the last 5 to 6 years, we've been studying and working with seven organizations, different sizes, different industries, over 5,000 employees in total we've worked with and we've been doing interviews, surveys to capture their experience of burnout, but also collecting email traffic to understand their positions in social structures. And we've tried to associate that, using predictive models, with burnout. And we found that actually, those network structures can predict the experience of burnout with a fair amount of precisions, over 80 percent precisions."
+    },
+    {
+     "t": "08:10",
+     "text": "Now this is still a work in progress. Some papers have been published, but a lot of them have not, and I'm still working on them. But I wanted to highlight a few of the insights that we've already been able to identify. And these insights, I’m calling them now the four relational traps. So those four traps, they correspond to the two network structures that we discussed before."
+    },
+    {
+     "t": "08:35",
+     "text": "The cohesive network structure that Kelly is embedded in has the characteristics that people know each other. Kelly's coworkers know each other, they talk with each other, they trust each other, which means that over time, norms of behavior start to emerge. And those norms of behavior, they start to say what is appropriate, what is not appropriate to do or to think, and the type of topics that you can raise in the context of the group. And when those norms become too strong, they can actually feel very binding. And this is the example of domestic violence I was giving before. These norms can become so strong that when the interest of the person diverged substantially from the interests of the group, it becomes very difficult to break free and to escape from those norms."
+    },
+    {
+     "t": "09:25",
+     "text": "The second trap is called emotional contagion, or we call it emotional contagion, and it's based on the research projects I'm conducting right now with one of my former PhD students. And we're studying communications and spread of emotions at the university. And what we find is that when people communicate frequently with each other, like in Kelly's cohesive structure, well, they also share emotions. They share how they feel. And when they feel good, then everything's fine, no problem. But when they start complaining, they feel frustration, they start to have negative thoughts about the organizations, then the cohesive structure acts like an echo chamber. It amplifies those negative emotions, which generates stress. It generates a fair amount of exhaustion and burnout."
+    },
+    {
+     "t": "10:17",
+     "text": "So the open structure is very different. You don't have strong norms in an open structure. You don't have an echo chamber in an open structure, but it's still subject to a couple of those relational traps."
+    },
+    {
+     "t": "10:33",
+     "text": "The first one, we call it uncontrollable interdependencies. And it comes from a study we did with a former student in a hospital. In the hospital, we identified that nurses who were exposed, or who had to rely on very different people, in order to deliver their job, to deliver their care, will actually experience higher levels of burnout. That means when they need to coordinate between the doctors, the radiologists, the legal experts, the administrative people, they will depend on so many people to deliver the care to the patients, that they ended up having no control about the quality of their work, or when they could do their work. And this led them to experience inordinate amount of stress which led to burnout."
+    },
+    {
+     "t": "11:22",
+     "text": "The last trap, we call it excessive demands. And the idea is that here is not that they depend on other people, but that many people depend on Alex. And if there are many people who depend on Alex in these open structures, that means they come from different perspectives, different departments, they have different requirements. And this increases the workload on Alex so much that it can become excessive. And we have a paper we just published based on a research project where we demonstrate that individuals who are placed in these positions, where they are receiving those demands from disconnected individuals, disconnected coworkers, are significantly more likely to experience burnout."
+    },
+    {
+     "t": "12:09",
+     "text": "Now what you need to realize is that these traps are not easy to identify. You can see that you have a bad boss, you can see that you have difficult coworkers, but it's not easy to identify if you are part of those traps. You know, it can feel comfortable to be in Kelly's position, surrounded by close colleagues. You feel well in this group until at some point you start to feel that it's constraining, that it's a little bit too tight. When you are in Alex's position, you actually feel great. It's very exciting to be exposed to all those different perspectives, these different ideas. But at some point you might feel that you stretch too thin, you're pulled into different directions, and that's the moment where you might want to stop and think."
+    },
+    {
+     "t": "12:58",
+     "text": "So what can you do about it? Well, we have a simple recommendation, which would be a first step, is to do a regular relationship health check every six months, for example. And in that check, you ask yourself very simple questions."
+    },
+    {
+     "t": "13:15",
+     "text": "If you want to identify trap one, do you actually learn from your coworkers? Are there new ideas that you're getting from them? And importantly, can you discuss new ideas and perspective? Can you propose something new without fearing that you're going to be rejected or dismissed too quickly?"
+    },
+    {
+     "t": "13:32",
+     "text": "For trap two, you want to ask yourself if people around you still energize you. If you feel that there is a vibe that you're excited to go to work and to meet your colleagues. Or, on the contrary, do you feel that you’re exhausted because there is so much gossip, so much frustration that's swirling around you?"
+    },
+    {
+     "t": "13:51",
+     "text": "For trap three, the question is, are you still in control over your work? Or do you feel that your work depends on so many different people that you can't ensure the quality or the timeliness of your outcomes?"
+    },
+    {
+     "t": "14:04",
+     "text": "And for trap four, do you feel that you're actually constantly pulled in different directions? Are you stretched too thin by all the demands and requests that come to your desk?"
+    },
+    {
+     "t": "14:15",
+     "text": "OK, so now if you have identified those traps, the question is, what do you do about them? If you are in traps one or two, if you are like Kelly in that cohesive structure and you start to feel the pressure that's coming to you, what you need to do is diversify your network. You need to identify new coworkers that you could interact with. Simply having lunch or coffee once per month with a new coworker is enough. It gives you a breath of fresh air, different perspectives that you can rely on. You can also try to reduce the interactions with your very close group of colleagues."
+    },
+    {
+     "t": "14:52",
+     "text": "When you are in traps three or four, in Alex's position, you start to feel stretched too thin, well you need to refocus on your core group. You need to actually build support in your group. What this might mean is bringing those people together, creating opportunities that they meet each other, a lunch, an event where they can actually know each other and start to build those connections, because that's going to bypass you to some extent, but create synergies where you're not needed to satisfy their demands."
+    },
+    {
+     "t": "15:24",
+     "text": "So as a summary, networks are great. They are really powerful. They are really important. They have many strong benefits. But there’s also a negative side that you should be careful with."
+    },
+    {
+     "t": "15:38",
+     "text": "And if there are two things I want you to remember from this talk, it's, one, if you are in a position like Kelly, where you have a cohesive network and it's starting to close in, you need to break free. You need actually to identify new people, create new connections. If you are in Alex's position and you see that you have these disconnected contacts that start to pull you in different directions, bring them in, start to close, and create a more cohesive network."
+    },
+    {
+     "t": "16:08",
+     "text": "For me, that's not the end of the journey. I'm still as I was when I started my PhD, fascinated and excited by everything we can learn about those networks, and I hope I shared some of the excitement today with you."
+    },
+    {
+     "t": "16:22",
+     "text": "Thank you very much."
+    },
+    {
+     "t": "16:24",
+     "text": "(Applause)"
+    }
+   ],
+   "transcriptSrc": "TED 공식 대본 (ted.com) · CC BY-NC-ND 4.0",
+   "topic": "productivity",
+   "stats": {
+    "wpm": 153,
+    "rare": 7.6
+   },
+   "level": 2
   }
  ]
 }
