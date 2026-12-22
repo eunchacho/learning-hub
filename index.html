@@ -243,6 +243,9 @@ main.full{padding-block:0 64px}
 .ted-para .ted-pop{grid-column:2}
 .ted-tbl tr.ted-xrow td{padding:4px 8px 14px;background:transparent}
 .ted-tbl tr.ted-xrow td > *{max-width:640px}
+.ted-ko{display:none}
+.ted-script.ko .ted-ko{display:block;margin-top:4px;font-family:var(--font-ui);font-size:.92rem;line-height:1.6;color:var(--muted)}
+.ted-pen [data-ko][aria-pressed="true"]{background:var(--accent-soft,var(--surface));border-color:var(--accent)}
 .ted-para .ted-who{display:block;font-family:var(--font-ui);font-size:.78rem;font-weight:600;color:var(--accent)}
 .ted-hl{border:0;background:none;padding:0 1px;margin:0;font:inherit;color:inherit;line-height:inherit;cursor:pointer;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:4px;border-radius:3px}
 .ted-hl[aria-expanded="true"],.ted-hl.flash{background:var(--accent-soft);color:var(--accent)}
@@ -1695,7 +1698,26 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-curr
 async function loadTed() {
   if (S.ted) return S.ted;
   try { const r = await fetch('content/ted.json', {cache: 'no-cache'}); S.ted = r.ok ? await r.json() : {talks: []}; } catch (e) { S.ted = {talks: []}; }
+  await loadTedKo();
   return S.ted;
+}
+/* Korean transcript (26-12-22 user request). An official TED Korean translation sits in ted.json (transcript[].ko).
+   A translation Claude made is a derivative of a CC BY-NC-ND talk, so it is kept out of the public site:
+   content/ted-ko.json exists only in the private claude.ai artifact, and on GitHub Pages it is read from the
+   private progress repository with the device's own GitHub key. */
+async function loadTedKo() {
+  const add = j => Object.entries(j || {}).forEach(([id, v]) => {
+    const t = (S.ted.talks || []).find(x => x.id === id);
+    if (!t || !v || !Array.isArray(v.paras) || v.paras.length !== t.transcript.length) return;
+    t.transcript.forEach((p, i) => { if (!p.ko && v.paras[i]) p.ko = v.paras[i]; });
+    if (!t.transcriptKoSrc) t.transcriptKoSrc = v.src;
+  });
+  try { const r = await fetch('content/ted-ko.json', {cache: 'no-cache'}); if (r.ok) { add(await r.json()); return; } } catch (e) { /* not in this copy */ }
+  const c = GH.cfg || GH.load(); if (!c || !c.token) return;
+  try {
+    const r = await fetch(`https://api.github.com/repos/${c.repo}/contents/ted-ko.json?ref=${encodeURIComponent(c.branch || 'main')}`, {cache: 'no-store', headers: {'Authorization': 'Bearer ' + c.token, 'Accept': 'application/vnd.github.raw+json', 'X-GitHub-Api-Version': '2022-11-28'}});
+    if (r.ok) add(JSON.parse(await r.text()));
+  } catch (e) { /* offline or no access */ }
 }
 const tedTalks = () => (S.ted && S.ted.talks) || [];
 const tedTalk = id => tedTalks().find(t => t.id === id);
@@ -1985,9 +2007,10 @@ async function viewTed(id) {
     }
     return out;
   };
+  const hasKo = t.transcript.some(p => p.ko);
   const penBar = () => {
     const ms = tedMarks(t.id), pend = ms.filter(m => !markCard(t, m)).length;
-    return `${f.pen ? `<button class="btn sm primary" type="button" data-pen>${T('Done', '완료')}</button>` : `<button class="btn sm" type="button" data-pen>${T('Highlighter', '형광펜')}</button>`}
+    return `${hasKo ? `<button class="btn sm" type="button" data-ko aria-pressed="${!!f.ko}">${T('Korean', '한글 번역')}</button>` : ''}${f.pen ? `<button class="btn sm primary" type="button" data-pen>${T('Done', '완료')}</button>` : `<button class="btn sm" type="button" data-pen>${T('Highlighter', '형광펜')}</button>`}
       <span class="small muted">${T(`${ms.length} marked`, `표시 ${ms.length}개`)}${pend ? T(` · ${pend} cards pending`, ` · 카드 준비 중 ${pend}개`) : ''}</span>
       ${pend && !f.pen ? `<button class="btn sm" type="button" data-make>${T('Make cards', '카드 만들기')}</button>` : ''}
       ${f.pen ? `<span class="small muted hint">${T('Tap or drag over words you do not know. Tap a mark again to remove it. Press Done to make cards.', '모르는 단어를 누르거나 끌어서 칠해요. 칠한 곳을 다시 누르면 지워져요. 다 칠했으면 「완료」를 누르세요. 칠한 부분을 문장 안에서 번역해 카드를 만들어요.')}</span>` : ''}`;
@@ -2015,9 +2038,9 @@ async function viewTed(id) {
     Store.put('marks', `${t.id}-${pi}-${ns}`, {talk: t.id, p: pi, s: ns, e: ne, text: text.slice(ns, ne), t: t.transcript[pi].t, date: S.today});
   };
   const drawScript = focusId => {
-    box.innerHTML = `<div class="ted-script${f.pen ? ' pen' : ''}">${t.transcript.map((p, pi) => `<div class="ted-para"><span class="ted-stamp">${esc(p.t)}</span><p>${p.who ? `<span class="ted-who">${esc(p.who)}</span>` : ''}<span class="ted-txt" data-p="${pi}">${paraHTML(pi)}</span></p></div>`).join('')}</div>
+    box.innerHTML = `<div class="ted-script${f.pen ? ' pen' : ''}${f.ko && hasKo ? ' ko' : ''}">${t.transcript.map((p, pi) => `<div class="ted-para"><span class="ted-stamp">${esc(p.t)}</span><p>${p.who ? `<span class="ted-who">${esc(p.who)}</span>` : ''}<span class="ted-txt" data-p="${pi}">${paraHTML(pi)}</span>${p.ko ? `<span class="ted-ko">${esc(p.ko)}</span>` : ''}</p></div>`).join('')}</div>
       <div class="ted-pen" id="tedPen">${penBar()}</div>
-      <p class="small muted">${T('Source', '출처')}: ${esc(t.transcriptSrc || '')}</p>`;
+      <p class="small muted">${T('Source', '출처')}: ${esc(t.transcriptSrc || '')}${hasKo && t.transcriptKoSrc ? `<br>${T('Korean', '한국어 번역')}: ${esc(t.transcriptKoSrc)}` : ''}</p>`;
     const sc = box.querySelector('.ted-script');
     const refresh = pi => { const el = sc.querySelector(`.ted-txt[data-p="${pi}"]`); if (el) el.innerHTML = paraHTML(pi); document.getElementById('tedPen').innerHTML = penBar(); tabCount(); };
     const close = () => { box.querySelectorAll('.ted-pop').forEach(x => x.remove()); box.querySelectorAll('[aria-expanded="true"]').forEach(x => x.setAttribute('aria-expanded', 'false')); };
@@ -2061,6 +2084,7 @@ async function viewTed(id) {
       if (r) { addMark(pi, r.s, r.e); refresh(pi); }
     });
     box.querySelector('#tedPen').addEventListener('click', e => {
+      if (e.target.closest('[data-ko]')) { f.ko = !f.ko; sc.classList.toggle('ko', f.ko); document.getElementById('tedPen').innerHTML = penBar(); return; }
       if (!e.target.closest('[data-pen]')) return;
       f.pen = !f.pen; close(); sc.classList.toggle('pen', f.pen);
       document.getElementById('tedPen').innerHTML = penBar();
